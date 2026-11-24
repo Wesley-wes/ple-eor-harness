@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.env
+.env*
+!.env.example
+# 注意：绝不能忽略 artifacts/，提交时 kit check 要求完整提交 artifacts/
