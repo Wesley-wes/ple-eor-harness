@@ -1,0 +1,328 @@
+{
+ "memo": {
+  "to": "Adrian Vance, Project Engineer",
+  "to_org": "Thelbridge Project Management Services",
+  "from": "Rahul Nimkar, Geotechnical Reviewer",
+  "from_org": "Thelbridge Project Management Services",
+  "cc": "Rachel Marlbeck, University Program Director, Thornbury State University (Owner)",
+  "date": "July 17, 2026",
+  "subject": "Item 051 — Block C spread footings: long-term settlement of the underlying CL clay — NOT VERIFIED",
+  "register_item": "051",
+  "raised": "07/10/2026",
+  "due": "07/20/2026",
+  "docname": "Thelbridge_Verification_Memo_Item051_BlockC.docx"
+ },
+ "params": {
+  "Cc": 0.28,
+  "Cr": 0.045,
+  "e0": 0.92,
+  "H_ft": 18.0,
+  "sigma0_psf": 1850,
+  "sigmap_psf": 1900,
+  "cv_ft2day": 0.042,
+  "Hdr_ft": 9.0,
+  "gamma_sand": 118,
+  "gamma_clay": 120,
+  "gamma_w": 62.4,
+  "clay_top": 738.0,
+  "clay_base": 720.0,
+  "mid_depth": 729.0,
+  "wt": 742.0,
+  "deep_head": 738.0
+ },
+ "criteria": {
+  "total_in": 1.0,
+  "diff_in": 0.5,
+  "gauge_ft": 30.0
+ },
+ "calc": {
+  "Sc_900": 5.42,
+  "immediate": 0.9,
+  "total_900": 6.32,
+  "utilisation": 6.3,
+  "coef": 2.625,
+  "logterm": 0.17216,
+  "Sc_ocr": 5.12,
+  "sig_v_729": 2496.0,
+  "u_hydro": 811.2,
+  "u_two": 686.4,
+  "sig0_two": 1809.6,
+  "sig0_hydro": 1684.8,
+  "Sc_sig0_two": 5.52,
+  "Sc_sig0_hydro": 5.86,
+  "ds_allow": 140,
+  "t90_days": 1636,
+  "t90_yr": 4.5,
+  "t50_days": 379,
+  "U_196": 36,
+  "t740": {
+   "min": 777,
+   "max": 1191,
+   "gov": "F-C6"
+  },
+  "t746": {
+   "min": 455,
+   "max": 768,
+   "gov": "F-C6"
+  },
+  "Sc740": {
+   "lo": 4.8,
+   "hi": 6.8
+  },
+  "Sc746": {
+   "lo": 3.01,
+   "hi": 4.75
+  },
+  "diff740": 2.0,
+  "diff746": 1.74,
+  "C1": 0.86,
+  "C2_01": 1.0,
+  "C2_10": 1.4,
+  "imm_C2_10": 1.26,
+  "report_diff_in": 0.2,
+  "report_diff_ft": 35.8,
+  "report_adj_diff_in": 0.08,
+  "report_distortion": "1/2,150",
+  "table81": [
+   [
+    100,
+    0.72
+   ],
+   [
+    300,
+    2.06
+   ],
+   [
+    600,
+    3.84
+   ],
+   [
+    900,
+    5.42
+   ],
+   [
+    1000,
+    5.91
+   ],
+   [
+    1200,
+    6.84
+   ]
+  ],
+  "bouss": {
+   "own740": 1100,
+   "grp740": 91,
+   "own746": 586,
+   "grp746": 182,
+   "agree_pct": 0.01,
+   "Icentre740": 0.295,
+   "Icentre746": 0.157,
+   "table2_values": {
+    "El.740.5": [
+     807,
+     1006,
+     984,
+     785,
+     1135,
+     1191,
+     1136,
+     1071,
+     971,
+     968,
+     814,
+     777
+    ],
+    "El.746.0": [
+     479,
+     620,
+     607,
+     465,
+     694,
+     768,
+     734,
+     651,
+     572,
+     600,
+     510,
+     455
+    ]
+   }
+  }
+ },
+ "footings": {
+  "F-C1": {
+   "B": 8.5,
+   "q": 3590,
+   "ds740": 807,
+   "ds746": 479,
+   "Sc740": 4.95,
+   "Sc746": 3.15
+  },
+  "F-C2": {
+   "B": 9.5,
+   "q": 3720,
+   "ds740": 1006,
+   "ds746": 620,
+   "Sc740": 5.94,
+   "Sc746": 3.95
+  },
+  "F-C3": {
+   "B": 9.5,
+   "q": 3635,
+   "ds740": 984,
+   "ds746": 607,
+   "Sc740": 5.83,
+   "Sc746": 3.88
+  },
+  "F-C4": {
+   "B": 8.5,
+   "q": 3495,
+   "ds740": 785,
+   "ds746": 465,
+   "Sc740": 4.84,
+   "Sc746": 3.07
+  },
+  "F-C5": {
+   "B": 10.5,
+   "q": 3650,
+   "ds740": 1135,
+   "ds746": 694,
+   "Sc740": 6.54,
+   "Sc746": 4.36
+  },
+  "F-C6": {
+   "B": 10.5,
+   "q": 3730,
+   "ds740": 1191,
+   "ds746": 768,
+   "Sc740": 6.8,
+   "Sc746": 4.75
+  },
+  "F-C7": {
+   "B": 10.5,
+   "q": 3555,
+   "ds740": 1136,
+   "ds746": 734,
+   "Sc740": 6.55,
+   "Sc746": 4.57
+  },
+  "F-C8": {
+   "B": 10.5,
+   "q": 3450,
+   "ds740": 1071,
+   "ds746": 651,
+   "Sc740": 6.25,
+   "Sc746": 4.12
+  },
+  "F-C9": {
+   "B": 9.5,
+   "q": 3660,
+   "ds740": 971,
+   "ds746": 572,
+   "Sc740": 5.77,
+   "Sc746": 3.69
+  },
+  "F-C10": {
+   "B": 9.5,
+   "q": 3570,
+   "ds740": 968,
+   "ds746": 600,
+   "Sc740": 5.76,
+   "Sc746": 3.84
+  },
+  "F-C11": {
+   "B": 8.5,
+   "q": 3540,
+   "ds740": 814,
+   "ds746": 510,
+   "Sc740": 4.99,
+   "Sc746": 3.33
+  },
+  "F-C12": {
+   "B": 8.5,
+   "q": 3480,
+   "ds740": 777,
+   "ds746": 455,
+   "Sc740": 4.8,
+   "Sc746": 3.01
+  }
+ },
+ "monitor": {
+  "rounds": 15,
+  "start": "12/12/2025",
+  "end": "06/26/2026",
+  "days": 196,
+  "mp7": 0.61,
+  "mp7_series": [
+   0,
+   0.03,
+   0.06,
+   0.09,
+   0.13,
+   0.16,
+   0.2,
+   0.24,
+   0.28,
+   0.32,
+   0.37,
+   0.42,
+   0.48,
+   0.54,
+   0.61
+  ],
+  "inc_last": [
+   0.03,
+   0.03,
+   0.03,
+   0.04,
+   0.03,
+   0.04,
+   0.04,
+   0.04,
+   0.04,
+   0.05,
+   0.05,
+   0.06,
+   0.06,
+   0.07
+  ],
+  "rate_early": 0.0024,
+  "rate_late": 0.0038,
+  "rate_last3": 0.0045,
+  "rate_last14": 0.005,
+  "rate_factor": 1.5,
+  "days_last3": 86,
+  "days_last14": 78,
+  "days_early": 159,
+  "date_last3": "09/20/2026",
+  "date_last14": "09/12/2026",
+  "date_early": "12/02/2026",
+  "U_obs": 0.112,
+  "remaining": 4.81,
+  "diff30": 0.23,
+  "diff30_pair": "MP-8 / MP-12 (24 ft)",
+  "diff30_pct": 46,
+  "distortion": "1/1,250",
+  "diff30_rate": 0.00167,
+  "diff30_days": 162,
+  "diff30_date": "12/05/2026",
+  "worst_point": "MP-7 (FTG-C7)",
+  "min_point": "MP-12",
+  "min_val": 0.31,
+  "max_val": 0.61,
+  "max_point": "MP-7",
+  "prec_in": 0.06,
+  "bm_recovery_ft": 0.003,
+  "mp6": 0.58,
+  "loads": {
+   "F-C6": 432,
+   "F-C7": 412
+  },
+  "diff30_pairs": [
+   "MP-7 / MP-3 (grid C/1–C/2)",
+   "MP-8 / MP-12 (grid D/2–D/3)"
+  ],
+  "distortion24": "1/1,250",
+  "distortion26": "1/1,360"
+ }
+}

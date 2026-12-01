@@ -1,0 +1,59 @@
+{
+  "doc": {
+    "doc_id": "CFDME-2025-041-TN-01",
+    "rev": "rev B",
+    "date": "10/10/2025",
+    "title": "Transient Solve Disposition — Steady-Solve Attempt 3 and Authorization of the Case 3.1-B Transient Run",
+    "project": "CFDME-2025-041 — Ocotillo WUI Wildfire, Phase 1",
+    "sow": "CFDME-2025-041-SOW-01, executed 10/08/2025"
+  },
+  "plume": {
+    "D_m": 3.0,
+    "f_Hz": 0.87,
+    "f_exact": 0.866,
+    "T_s": 1.15,
+    "T_exact": 1.1547,
+    "Q_MW": 30.1,
+    "Dstar_m": 3.76,
+    "dx_m": 0.5,
+    "Dstar_dx": 7.52,
+    "pope": 0.84,
+    "writeInterval_s": 0.0462,
+    "window20_s": 23.09,
+    "startup_s": 8.0,
+    "endTime_s": 31.09,
+    "run_f_Hz": 0.87,
+    "run_T_s": 1.15,
+    "pct_T": 0.41,
+    "pct_f": 0.41
+  },
+  "cost": {
+    "t_sim_s": 40.0,
+    "wall_h": 5,
+    "wall_min": 45,
+    "min_per_sim_s": 8.63,
+    "case_min": 268.2,
+    "matrix_min": 1609.1,
+    "att3_min": 401.0,
+    "ratio": 1.5,
+    "naive_case_min": 1558.6,
+    "naive_matrix_min": 9351.7,
+    "pilot_min": 43
+  },
+  "numbers": {
+    "dt_avg_s": 0.0022,
+    "co_max": 0.9,
+    "dt_ratio": 4.55,
+    "co_at_001": 4.09,
+    "steps": 14134,
+    "writes": 673,
+    "deliv_wi_s": 1.0,
+    "spp_deliv": 1.15,
+    "coarse_factor": 21.7,
+    "cells": 11214862,
+    "cells_study": 11196000,
+    "cores": 64,
+    "cores_rec": 192,
+    "cpu_h": 424.3
+  }
+}

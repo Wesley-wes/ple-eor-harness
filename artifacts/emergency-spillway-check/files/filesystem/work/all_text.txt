@@ -1,0 +1,662 @@
+SUNDIAL ENGINEERING & SURVEY
+4720 South Rainbow Boulevard, Suite 210  ·  Las Vegas, Nevada 89103  ·  (702) 555-0142  ·  NV COA #C-3874
+
+MEMORANDUM
+
+1.  PURPOSE AND DETERMINATIONS
+Design-Drafting has asked whether the emergency spillway on Sheet C-9 holds up as drawn, and has held the drainage lead pending that answer. This memorandum records the engineering determination on five questions and fixes the content of the revised Sheet C-9. It is based solely on the project record listed in Section 2; every value below carries its units and the record it comes from. The independent arithmetic is in Section 4 and in the calculation summary at Section 6.6, and reproduces the storage tabulation on Sheet C-9 to within 0.0015 acre-feet.
+Table 1 — Determinations. Sources for every figure are given in the body sections; record tags are defined in Table 2.
+Two of the five determinations are adverse to the schedule. The spillway cannot be made to work by re-drawing the existing detail: the controlling defect is geometric. Between the spillway crest at 2,858.50 ft and the top of berm at 2,859.20 ft there is only 0.70 ft of head [C-9], and 0.70 ft of head will not pass the overflow that the basin’s own peak inflow of record demands of it. The fix therefore has to add height to the embankment as well as length to the weir, and both are set out in Section 6.
+2.  RECORDS RELIED ON
+The following documents were read in full. Bracketed tags are used throughout this memorandum.
+Table 2 — Source-to-constraint traceability ledger. Documents reviewed and not relied on for the spillway determination are noted in Section 10.
+3.  QUESTION 1 — CAN COMMENT G-4 BE ANSWERED FROM THE SHEET AS IT STANDS?  —  NO
+G-4 asks for three deliverables: (i) sizing calculations, (ii) a spillway section, and (iii) erosion protection. Sheet C-9 as issued on 08/21/2026 contains none of the three. What it contains is one prose paragraph in the basin notes, one detail block with six unpopulated or inconsistent fields, and one line of apron text.
+3.1  The design discharge is missing, and the sheet says so itself
+Detail 4/C-9 lists “Design overflow discharge (routing check under storm exceeding 100-year, 24-hour input)” with no value against it [C-9]. Every other quantity that follows from it — required weir length, head on the crest, water surface at the design overflow, freeboard at the design overflow — is therefore undetermined on the sheet. A weir that has not been given a discharge has not been sized; it has only been drawn. G-4’s first deliverable cannot be met until the discharge is stated.
+3.2  There is no spillway section
+Sheet C-9 draws Section A-A (longitudinal, through the outlet control structure) and Section B-B (transverse, at the basin midpoint) [C-9, QA/QC items 28 and 32]. Neither passes through the emergency spillway: Section A-A is on the outlet and Section B-B is taken transversely through the basin midpoint, so neither passes through the east berm. Section B-B shows interior side slopes of 4H:1V from a 129-ft bottom to a 195-ft top over 8.20 ft of depth, which reproduces exactly (8.20 ft × 4 = 32.80 ft per side; 129.00 ft + 65.60 ft = 194.60 ft against the 195 ft stated) and confirms that B-B is a basin section, not a spillway section. There is no section through the crest, the downstream face, the toe or the apron anywhere in the set, and no plan or profile of the spillway discharge path. G-4’s second deliverable is absent.
+3.3  The freeboard is stated but not dimensioned — and one of the two crest callouts is wrong
+The basin notes state the static freeboard correctly. The spillway detail does not agree with the basin notes on the same sheet, and neither agrees with the arithmetic. Three values for one dimension appear in the record:
+Table 3 — Freeboard and crest dimensioning, Sheet C-9. The 0.71 ft callout corresponds to nothing on the sheet; 0.72 acre-feet is the storage volume between 2,857.91 ft and 2,858.50 ft (Table 5), which is a likely origin.
+The freeboard statement itself is sound: 1.29 ft between the 100-year water surface and the top of berm satisfies the 1.0 ft minimum, and I have no quarrel with it. The defect is that the sheet dimensions the wrong freeboard. The number that governs a spillway is not the static freeboard above the design water surface; it is the head between the crest and the top of berm, because that is all the depth the spillway has to work with before the embankment itself becomes the spillway. On this sheet that head is 0.70 ft, it is nowhere dimensioned, and Section 4 shows it is not enough.
+3.4  The apron cannot be built as described
+Detail 4/C-9 calls for a “15′ × 20′ grouted rip-rap, D50 = 12″ … extending from weir toe to natural grade beyond the berm at elevation 2,853.00′” [C-9]. The exterior berm slope is 3H:1V [C-6]. From the crest at 2,858.50 ft down to natural grade at 2,853.00 ft the drop is 5.50 ft, so the downstream face is 16.50 ft horizontally and 17.3925 ft along the slope; measured from the top of berm at 2,859.20 ft the face is 19.6061 ft. A 15-ft apron cannot reach the toe it is said to reach on either measure: from the crest it stops 2.3925 ft up the face, leaving the lowest 2.39 ft of the 3H:1V slope unprotected. If the 15-ft dimension is instead read across the flow, the apron is 15 ft wide against a 20-ft weir and leaves 2.50 ft of weir width unprotected at each end. Neither reading is buildable as written, and the callout carries no discharge, no velocity, no stone size derivation and no thickness.
+Separately, the material called for cannot do the work. At the unit discharge the 20-ft weir produces (2.345 cfs/ft) the arrival velocity at the toe is 20.01 ft/s on the frictionless energy bound and 11.73 ft/s on a Manning normal-depth estimate for articulated block at n = 0.025 [Section 4.5]. The riprap size those velocities require is 4.65 ft and 1.60 ft of D50 respectively (55.8 in and 19.2 in). The 12-in D50 drawn is undersized even on the more favourable of the two.
+3.5  The QA/QC checklist signed these items through without testing them
+The internal checklist records every detail reference as verified and closes Tab 3 with “No open items” [QA/QC]. Three of its entries are contradicted by the sheet:
+Table 4 — Cross-reference items initialled as verified [QA/QC Tab 3]. The reviewer’s signature block records the checker’s discipline as “Civil — Senior QC Reviewer”; the checker’s credentials as recorded in project correspondence are Engineer-in-Training. The initialled items therefore carry no professional-engineer review of the spillway design, and they cannot be used to close G-4.
+Determination: Comment G-4 cannot be answered with what is on Sheet C-9 today. The sheet must be revised. Because the deficiency is geometric rather than clerical — 0.70 ft of available head against a requirement of 0.79 ft — the revision must change the embankment and the weir, not just the annotation.
+
+4.  QUESTION 2 — DOES THE SPILLWAY AS DRAWN HOLD UP?  —  NO
+4.1  Basis of the check
+The emergency spillway has to do one thing: pass the flow that arrives above the 100-year design event without the water surface reaching the top of the embankment. Two inputs are needed — the inflow to the basin and the discharge the outlet works is already taking at the spillway crest — and both are in the accepted record.
+•  Peak inflow to the basin: 88.4 cfs, the combined Phase 3 peak inflow at the shared basin after timing and attenuation along the trunk [HYD Peak Flows, row B13; HGL Pipe Schedule row R14, S-14 to S-15, 240 ft of 60-in at 1.608 percent]. This is the only basin inflow of record and it is the same 88.4 cfs the MDS uses to size the Phase 3 basin [MDS Appendix C-2].
+•  Outlet discharge at the spillway crest: 41.5 cfs at elevation 2,858.50 ft [MDS Appendix D-2, the “emergency spillway crest” row]. At the 100-year water surface of 2,857.91 ft the outlet takes 27.9 cfs [MDS Appendix D-2; MDS Appendix C-2, Phase 3 peak outflow].
+•  Required spillway flow: 88.4 cfs − 41.5 cfs = 46.9 cfs.
+The sheet’s own design event — “a storm exceeding 100-year, 24-hour input” — is not defined anywhere in the record, so no larger inflow can be computed. Using the 88.4 cfs peak inflow directly, with no increase for a storm above the 100-year, is therefore the least conservative of the conventional definitions; if the spillway fails on that basis it fails on every basis. I have also checked the case in which the outlet works is not credited at all, because an emergency spillway must not depend on the primary outlet continuing to function. Both cases are reported.
+4.2  The storage the basin actually provides
+Before testing capacity I recomputed the storage tabulation on Sheet C-9 by average end area, because the whole argument turns on the elevations. It reproduces the sheet:
+Table 5 — Recomputation of the Sheet C-9 Storage Summary by average end area. Provided volume to the 100-year water surface = 6.4015 acre-feet against the 6.40 acre-foot Phase 3 allocation [MDS Table 4-1]; the tabulated 6.40 acre-feet is correct. Storage between the spillway crest and the top of berm = 0.8972 acre-feet.
+The allocation is fully provided and I make no finding against it. The point of the tabulation for the spillway is the last line: there are only 0.90 acre-feet of storage between the spillway crest and the top of berm. The spillway is not a backstop against a large volume; it is the only thing standing between 88.4 cfs of inflow and the crest of the embankment, over a range of 0.70 ft.
+4.3  Weir capacity as drawn
+The weir is 20 ft long along the berm and 6 ft wide in the direction of flow, over compacted fill [C-9; C-6]. I have used the standard U.S. customary broad-crested weir relation Q = Cw · L · H^1.5 and carried three values of Cw so that the conclusion does not depend on one coefficient: 3.33, which is the most favourable value in common use for a broad-crested weir, and 3.00 and 2.60 as the lower end of the accepted range.
+Table 6 — Emergency spillway capacity as drawn (L = 20 ft, crest 2,858.50 ft, available head 0.70 ft, top of berm 2,859.20 ft). Positive overtopping means the water surface is above the top of berm.
+Every entry in Table 6 fails. With Cw = 3.33 the weir passes 39.005 cfs at the 0.70 ft of head available; the design overflow is 46.9 cfs. The head needed to pass 46.9 cfs is 0.7915 ft, so the water surface rises to 2,859.2915 ft — 0.0915 ft above the top of berm. With the outlet works not credited the head needed is 1.2078 ft and the overtopping is 0.5078 ft. Two further measures make the same point independently of the routing:
+•  Total outflow capacity at the top of berm. 41.5 cfs through the outlet plus 39.005 cfs over the weir = 80.505 cfs, against a design peak inflow of 88.4 cfs. The basin cannot pass its own design inflow at any stage below the top of berm, so it meets that inflow with storage alone and has nothing left for a larger storm.
+•  The spillway adds less than the outlet it backs up. At the crest the outlet alone passes 41.5 cfs; the weir at full available head passes 39.005 cfs. Over the whole 0.70 ft of head the weir is the smaller of the two outlets, which is the opposite of the relationship an emergency spillway is supposed to have.
+•  Weir length that would be needed at the existing berm. 46.9 cfs at 0.70 ft of head requires 24.0481 ft of weir at Cw = 3.33, and 88.4 cfs requires 45.3274 ft. A weir of that length at the existing top of berm leaves zero freeboard at the design flow, which is not a design.
+A third reading of the same case is the outlet as it is actually drawn. Detail 3/C-9 shows a single 12-in high × 18-in wide orifice plate (1.50 sf) in a 4-ft × 4-ft headwall, invert 2,851.00 ft. At a discharge coefficient of 0.60 it passes 19.78 cfs at the 7.50 ft of head between its invert and the spillway crest, not the 41.5 cfs credited from Appendix D-2. The residual spillway flow then becomes 68.62 cfs, the required head on the 20-ft weir is 1.0201 ft, the water surface is 2,859.5201 ft, and the overtopping is 0.32 ft. On the outlet as drawn the as-built spillway fails by three tenths of a foot.
+One further check, in fairness to the design: if the outlet rating in MDS Appendix D-2 is extrapolated linearly above the crest (23.05 cfs per foot, from 27.9 cfs at 2,857.91 ft and 41.5 cfs at 2,858.50 ft) rather than held at its last rated value, the combination passes 88.4 cfs at a water surface of 2,859.12 ft. That is 0.08 ft below the top of berm. It is not a passing result: it means that at the basin’s design inflow the entire freeboard of the embankment is 0.08 ft, and any storm larger than the 100-year — which is the only condition an emergency spillway exists for — overtops the berm. It also depends on a rating that has no support above 2,858.50 ft in the record. I do not rely on it, but it should be noted that the conclusion is the same on either reading.
+4.4  Freeboard at the condition that governs
+Static freeboard is 1.29 ft and satisfies the 1.0 ft criterion. Freeboard at the emergency condition is the number that matters, and it is negative: the water surface at the design overflow is 0.09 ft above the top of berm on the primary case. Sheet C-9 also puts the top of berm at 2,859.20 ft, which is the rim of the basin inflow structure S-15 [HGL Inputs, S-15]. The same water surface therefore submerges S-15 by 0.09 ft, and the 1.29 ft of clearance that the HGL workbook claims at S-15 becomes a negative number under the condition it is supposed to be protected against. The HGL workbook’s sensitivity run checks a raised tailwater of 2,858.50 ft and describes it as “the highest water surface the basin can physically hold” [HGL Inputs]. That is incorrect by 0.70 ft: the basin holds water to 2,859.20 ft before the berm is overtopped, and the sensitivity case understates the tailwater it was written to test.
+4.5  Apron and energy dissipation as drawn
+Using the as-drawn 20-ft weir, the unit discharge is 2.345 cfs/ft. Falling 5.50 ft from the crest to natural grade at 2,853.00 ft, the flow reaches the toe at 20.01 ft/s on the frictionless energy bound (Froude number 10.30) and 11.73 ft/s on a Manning normal-depth estimate for articulated block at n = 0.025. The sequent depth of the jump is 1.65 ft and the jump is 9.90 ft long on the conservative case. Three consequences:
+•  The stone size is not achievable. D50 required at 20.01 ft/s is 4.6502 ft (55.8 in) by the Isbash relation with C = 0.9 and a specific gravity of 2.65; at 11.73 ft/s it is 1.5991 ft (19.2 in). The 12-in D50 grouted riprap specified is below both. Grouting raises the tolerable velocity but not by a factor of four, and it removes the flexibility that lets riprap self-heal under scour.
+•  There is no dissipator. The apron is a lining on the 3H:1V slope, not a stilling structure. It has no end sill, no depressed floor, no tailwater control and no wingwalls, and it terminates at natural grade with no downstream channel. The jump that would form is nearly 9.90 ft long on the conservative case — longer than the reach of the apron even if the apron reached the toe.
+•  The geometry is short. As set out in Section 3.4, the 15-ft apron stops 2.39 ft short of the toe on the 3H:1V face, so the last 2.39 ft of the slope, where the velocity is highest, is unprotected.
+4.6  Determination
+The spillway as drawn does not hold up. It is undersized against the only inflow of record by a margin of 0.0915 ft of head, it overtops the embankment by 0.09 ft with the outlet credited and by 0.51 ft with the outlet blocked, its crest callout is wrong by 0.12 ft, its apron is geometrically short of the toe and materially undersized for the velocity it would see, and none of it is backed by a calculation. The sheet cannot be made to work by re-annotation, because the 0.70 ft of head between the crest and the top of berm is the controlling constraint and no weir length can pass 46.9 cfs within it while retaining freeboard.
+
+5.  QUESTION 3 — DO THE REVISIONS TRIGGER AN AMENDMENT TO THE ACCEPTED MASTER STUDY?  —  NO
+The accepted study and the District’s acceptance letter define the events that require a formal amendment. I have tested the revisions required by G-4 against each of them.
+5.1  The triggers, and why none of them is engaged
+The District’s acceptance letter of 02/28/2022 accepts the study “as the basis of drainage design for the phased development of the 140-acre Desert Sage Ranch subdivision” and states that “changes to the accepted detention allocations, outfall allowance, or the tributary area assumptions require a formal amendment to the study and district re-review prior to construction plan approval”, including “any proposed revision of phase tributary area, impervious cover assumption, hydrologic methodology, storage-indication input, phase boundary, detention basin location, or shared outfall discharge cap” [FCD]. The MDS says the same at Sections 4.4 and 7.3 [MDS Sections 4.4 and 7.3]. Dale Yeoman made the same point at the pre-application meeting on 06/22/2026: “so long as the Phase 3 improvement plans match the volumes and outfall configuration in the district-approved master drainage study, no fresh hydrology submittal to Regional Flood Control is required — a narrative-level reconciliation in the drainage report is sufficient” [PREAPP].
+Table 7 — Amendment-trigger test. The C-9 spillway revisions do not engage any trigger.
+Determination: the revisions required to answer G-4 do not trigger an amendment to the accepted master drainage study. They are a weir length, a 0.50-ft berm raise, a stilling basin and a small outflow swale, all inside the existing parcel and all downstream of a 100-year water surface that does not move. The basin summary block will be revised to reference the governing accepted study by title and date, which also closes Comment G-3 [G-4 companion comment G-3]. Outstanding item 8 in the resubmittal tracker — District confirmation of no change to the accepted Phase 3 detention allocation, due 11/13/2026 — should be actioned on the basis of this determination [RST item 8].
+5.2  The one way this revision could trigger an amendment
+If the overflow were discharged at the Windmill Lane gutter line, as the current C-9 note proposes, the project would acquire a second point of discharge. That is a change to the outfall allowance and it would require an amendment, a new County right-of-way outfall and a District approval that does not exist. Section 7 directs the discharge to the existing shared outfall for that reason, and the revised C-9 must prohibit discharge to any public right-of-way in terms.
+5.3  A document in the file that would trigger an amendment, and must not be used
+The preliminary detention calculation dated 09/25/2026 [DET-P] departs from the accepted study on every one of the triggers in Table 7. It uses 65 percent impervious against the accepted 42 percent; a 100-year 6-hour depth of 2.42 in against the accepted 2.38 in; a composite tributary of 66.5 acres including 26.5 acres of offsite tributary from the north, which the accepted study routes through Phase 1 [MDS Section 3.1]; a release of 6.0 cfs described as the “Phase 3 share of the composite downstream storm drain capacity at the shared outfall”, which MDS Section 5.3 expressly forbids (“phase-level improvement plan sets are not to compute a phase-specific outfall discharge”); and a required storage of 8.1 acre-feet against the 6.40 acre-foot allocation. Its basin is also a different facility — 5.05 ft total depth against the 8.20 ft drawn.
+The file is marked “PRELIMINARY — internal working file, not for submission” and is not on the resubmittal list, so it is not before the County and has triggered nothing. But if it were carried into the resubmittal it would require a formal amendment to the accepted study before plan approval, and the 11/30/2026 resubmittal and 12/18/2026 recordation dates would be lost. My direction is that it is withdrawn from the project file, that the 08/21/2026 hydrology worksheet and the MDS remain the sole basis for Phase 3 drainage, and that no phase-specific outfall discharge be computed or shown. I have asked the PM to record the withdrawal in the resubmittal tracker.
+
+6.  QUESTION 4 — WHAT THE SPILLWAY DETAIL AND THE BASIN NOTES MUST SAY ON THE REVISED C-9
+The revision is fixed as follows. These are the numbers to be drawn and dimensioned; they are recomputed in Section 6.6 and they satisfy both the capacity and the freeboard criteria.
+6.1  The governing change
+The controlling defect is the 0.70 ft between the crest and the top of berm. The remedy is to raise the top of berm by 0.50 ft, to 2,859.70 ft, around the full perimeter and at structure S-15, and to widen the weir from 20 ft to 40 ft. Neither change alters the stage-storage relation below 2,859.20 ft, so the 6.40 acre-foot allocation and the 100-year water surface of 2,857.91 ft are untouched.
+Raising the berm at 4H:1V interior slopes extends the top-of-berm line 2.00 ft outward on each side (0.50 ft × 4). The top of berm becomes 297.90 ft by 198.60 ft against the present 293.90 ft by 194.60 ft, and the structural volume above 2,859.20 ft increases by 0.67 acre-feet. The berm crest must be confirmed inside the Parcel “E” boundary line before the sheet is issued; if it is not, the interior slope is to be steepened to 3.8H:1V over the same footprint, which is acceptable for a lined basin of this depth and is preferred to acquiring land.
+6.2  Revised “DETENTION BASIN — NOTES” (replace the present paragraphs in full)
+1.	Basin bottom elevation 2,851.00 ft (NAVD 88). Basin dimensions and interior side slopes are as shown on Section A-A/C-9 and Section B-B/C-9.
+2.	Detention volume provided: 6.40 acre-feet between the basin bottom (2,851.00 ft) and the 100-year water surface (2,857.91 ft). This is the Phase 3 allocation fixed by the Master Drainage Study, Desert Sage Ranch, Rev. 1 dated February 22, 2022, accepted by the Clark County Regional Flood Control District on February 28, 2022, Table 4-1. No reallocation is proposed.
+3.	100-year water surface elevation 2,857.91 ft (NAVD 88). Top of berm 2,859.70 ft (NAVD 88). Freeboard between the 100-year water surface and the top of berm: 1.79 ft, which exceeds the RFCD minimum freeboard of 1.00 ft.
+4.	Emergency spillway crest elevation 2,858.50 ft (NAVD 88), being 0.59 ft above the 100-year water surface. Head available between the spillway crest and the top of berm: 1.20 ft.
+5.	Emergency spillway design overflow discharge 46.9 cfs, being the Phase 3 peak inflow of 88.4 cfs less the 41.5 cfs outlet-works discharge at the spillway crest. Head on the crest at the design overflow: 0.50 ft. Water surface at the design overflow: 2,859.00 ft (NAVD 88). Freeboard at the design overflow: 0.70 ft to the top of berm. Weir capacity at the top of berm: 175 cfs. Spillway sizing is shown on the Calculation Sheet, Sheet C-9.
+6.	The emergency spillway discharges only to the outflow swale shown on Sheet C-9, which lies wholly within Common-Area Parcel “E” and discharges at the existing shared outfall at the southwest corner of the parcel. Discharge to Windmill Lane, to Desert Sage Parkway, or to any other public right-of-way is prohibited.
+7.	Perimeter maintenance path at the top of the north berm is constructed at elevation 2,859.70 ft (NAVD 88), matching the top of berm. Basin appurtenances — outlet control structure, emergency spillway, outflow swale, access ramp, gate and maintenance path — are owned and maintained by the Association.
+8.	Riprap at the spillway toe and in the outflow swale is placed on filter fabric over compacted subgrade. Articulated concrete block is placed on geotextile over compacted fill to 95 percent of maximum dry density.
+6.3  Revised “DETAIL — EMERGENCY SPILLWAY” (Detail 4/C-9)
+Table 8 — Detail 4/C-9, revised. Freeboard stack to be dimensioned graphically on the detail: 100-year water surface 2,857.91 ft, crest 2,858.50 ft, design water surface 2,859.00 ft, top of berm 2,859.70 ft.
+6.4  New “DETAIL — SPILLWAY STILLING BASIN AND EXIT PROTECTION” (new Detail 5/C-9)
+Table 9 — New Detail 5/C-9. All velocities are on the frictionless energy bound, which is the conservative case; the Manning estimate for articulated block is 8.89 ft/s at n = 0.025, and the stilling basin is sized on the higher of the two.
+6.5  New “DETAIL — OUTFLOW SWALE” and revised Storage Summary
+Table 10 — New Detail 6/C-9 and the revised Storage Summary.
+6.6  Calculation summary to be printed on the sheet (and repeated in the drainage narrative)
+G-4 asks for the sizing calculations, so they must appear on the sheet set, not only in a supporting file. The following block is to be printed on C-9 beneath the details and carried as an appendix to the drainage narrative:
+Table 11 — Calculation Sheet block for C-9. Cw sensitivity: at Cw = 3.00 the design head is 0.5346 ft and the freeboard 0.67 ft; at Cw = 2.60 the design head is 0.5881 ft and the freeboard 0.61 ft. The design passes at every value in the accepted range.
+6.7  Sheets and files that must be revised with C-9
+•  C-6: Plan callout for the emergency spillway changed from 20 ft to 40 ft; top of berm annotation changed from 2,859.20 ft to 2,859.70 ft; outflow swale shown in plan with its centreline, limits and section reference; 1-ft contours at the spillway discharge and along the swale.
+•  C-7: Grading at the east berm toe reconciled to the spillway discharge and the swale headwall; no overland path from the east berm into sub-basins SB-9 through SB-11.
+•  C-8: Outfall stub capacity confirmed for the combined basin release and spillway flow (Section 8.2).
+•  C-9: Notes, Storage Summary, Detail 4, new Detail 5, new Detail 6, new Section C-C through the spillway, and the Calculation Sheet block.
+•  HGL workbook: S-15 rim raised from 2,859.20 ft to 2,859.70 ft; the sensitivity note corrected to identify 2,859.70 ft, not 2,858.50 ft, as the maximum stage the basin can hold.
+•  Estimate: New bid items for articulated concrete block, structural concrete to the stilling basin, swale excavation and swale lining; quantified in Section 9.
+
+7.  QUESTION 5 — WHERE THE OVERFLOW ENDS UP ONCE IT LEAVES THE BERM
+7.1  What the sheet says
+Detail 4/C-9 states that flow crossing the spillway “spreads to downstream open swale in Common-Area Parcel ‘E’ and exits at Windmill Ln. gutter line” [C-9]. That is the whole of the record on the subject. There is no swale on any sheet, no swale section (the QA/QC checklist’s “basin outlet swale section” points to Section B-B, which is the basin section — Table 4), no plan, no profile, no invert or gradient, no capacity calculation, no easement, and no outfall approval. The sentence describes an outcome that the drawings do not produce.
+7.2  What the drawings actually do
+The geometry is determinable from the record and it does not support the note:
+•  The east berm faces the interior of the subdivision, not the street. The basin sits in Common-Area Parcel “E” at the south side of the parcel, adjacent to Windmill Lane [C-6]. Its outlet is at the west end and the 30-in outfall runs to the existing shared outfall stub at the southwest corner of the parent parcel [C-6]. The east berm is at the opposite end, facing the Phase 3 interior.
+•  The access gate and ramp are on the same berm as the spillway. The 15-ft maintenance ramp runs “from Desert Sage Pkwy. terminus at 6 percent grade to basin bottom” [C-6] and is “constructed within the east berm, descending from top of berm at gate location to basin bottom” [C-9], with a 12-ft locked swing gate at the top [C-9]. Nothing separates the weir from the gate opening and nothing grades spillway flow away from the ramp cut.
+•  The ground east of the berm drains back toward the basin. Pads for Lots 39 through 60 step down from 2,868.0 ft to 2,862.0 ft “to the west and south toward the detention basin” [C-7], and sub-basins SB-9, SB-10 and SB-11 flow west to the Line B inlets at Stations 18+40, 14+90 and 10+70 [C-7]. The apron note puts natural grade beyond the east berm at 2,853.00 ft [C-9], which is below the surrounding pads and 6.20 ft below the top of berm.
+The discharge therefore lands in a low area at 2,853.00 ft on the east side of the basin, inside the tributary of sub-basins SB-9 through SB-11, and the only documented route out of that area is west, to the Line B inlets, through the Phase 3 trunk, and back to the basin inflow structure S-15 [C-6, C-8, HGL]. In other words, the overflow re-enters the basin it has just left. That is a closed loop, not a discharge, and it is the answer to the question as the drawings stand.
+7.3  Where it would go if the note were built as written
+If a swale were built to carry the flow to the Windmill Lane gutter, the overflow would leave the site on a public street. Windmill Lane is a County half-section road [C-1]; its gutter is County right-of-way, not Parcel “E”, and it is not the point of discharge accepted by the District. The only downstream drainage of record from that gutter is a route east along Windmill Lane to the existing regional flood control channel approximately 1,400 ft east of the site [GEO Section 2.3], and its low point at Desert Sage Parkway is already the subject of Comment G-6 on gutter spread [G-6]. The accepted study recognizes one point of discharge — the shared outfall at the southwest corner, capped at 78 cfs [MDS Section 5.1; FCD]. A Windmill Lane discharge would be a second outfall, would require an amendment (Section 5.2), and would put emergency flow into a street that has no capacity for it.
+7.4  What the overflow must do, and what the revised C-9 must show
+The overflow must be conveyed in a defined, dimensioned swale that stays inside Common-Area Parcel “E” and discharges at the existing shared outfall at the southwest corner — the same point of discharge the accepted study recognizes. The section is fixed in Table 10: 4-ft bottom, 4H:1V sides, 0.75 percent grade over approximately 300 ft, 46.9 cfs at 1.43 ft depth and 88.4 cfs at 1.91 ft depth, with 1.00 ft of freeboard and 12-in D50 riprap lining. The distances reconcile: 2.25 ft of fall from the spillway toe at 2,853.00 ft to the outfall stub invert at 2,850.75 ft [C-6] over a 300-ft reach is 0.75 percent, and the south side of Parcel “E” is about 294 ft long [C-6].
+Determination: as drawn, the overflow ends up back in the basin. As revised, it must end up at the existing shared outfall, in a swale inside Parcel “E”, and the revised C-9 must say so in terms and prohibit discharge to any public right-of-way.
+8.  COMPANION ITEMS THAT MUST CLOSE WITH G-4
+8.1  The outlet rating credited in the sizing
+The sizing in Section 6 credits the outlet works with 41.5 cfs at the spillway crest, per MDS Appendix D-2, because that is the accepted basis. It cannot, however, be reproduced from the outlet as drawn. The single 12-in high × 18-in wide orifice plate on Detail 3/C-9 (1.50 sf, invert 2,851.00 ft, headwall top 2,859.20 ft) passes 18.99 cfs at the 6.91 ft of head between its invert and the 100-year water surface, where Appendix D-2 tabulates 27.9 cfs, and 19.78 cfs at the 7.50 ft of head to the spillway crest, where Appendix D-2 tabulates 41.5 cfs. There is no second opening and no weir crest on the structure below 2,859.20 ft, so the tabulated discharges cannot be traced to the geometry that is drawn.
+The spillway recommendation in Section 6 is not exposed to this. The weir is sized on the tabulated 41.5 cfs and then checked with the outlet blocked entirely: at 88.4 cfs over the 40-ft weir the water surface is 2,859.26 ft and the freeboard is 0.44 ft (Table 6 and Table 9). On the orifice actually drawn the residual is 68.62 cfs, the water surface is 2,859.14 ft and the freeboard is 0.56 ft, which also passes. Every reading of the outlet rating — 41.5 cfs, 19.78 cfs, or zero — lies inside the capacity of the recommended spillway, and that is precisely why the weir has been sized for the outlet-blocked case rather than for the tabulated outlet discharge. The spillway geometry in Section 6 can therefore be issued before this is settled.
+The rating must nonetheless be substantiated, because it is the accepted basis for the 6.40 acre-foot allocation: if the outlet cannot pass 27.9 cfs at the 100-year water surface, the routing that produced 2,857.91 ft is not reproducible from the drawings. That is a question about the accepted study, to be raised with the District under the study itself; it is not a consequence of the C-9 revision, and the no-amendment determination in Section 5 rests on the record as accepted. The drainage lead is to derive the stage-discharge relation from Detail 3/C-9 as drawn, reissue Appendix D-2 with it, and report the result with the G-4 response. Comment G-5, which already requires hydraulic and energy grade lines through all structures, is the natural place to close it.
+8.2  The 30-in outfall stub
+Detail 3/C-9 shows the 30-in RCP from the outlet headwall (invert 2,851.00 ft) to the shared outfall stub (invert 2,850.75 ft) at 0.25 percent, which is 100 ft of pipe. On Manning at n = 0.013 a 30-in pipe at 0.25 percent carries 20.51 cfs flowing full. The accepted study’s Phase 3 peak outflow is 27.9 cfs [MDS Appendix C-2 and D-2] and the spillway sizing credits 41.5 cfs at the crest, so the outfall is undersized against both and cannot deliver the flow the rating assumes. It is, however, consistent with the orifice as drawn (19.78 cfs at the crest), which reinforces the point in Section 8.1.
+This does not change the spillway geometry, but it must be resolved on C-8 before the spillway discharge can be delivered to the point of discharge described in Section 7.4. One of three things is wrong and the record does not say which: the pipe is too small for the fall available, the outlet rating is too high, or the 27.9 cfs Phase 3 peak outflow is overstated. The drainage lead is to resolve it with the G-4 response and to report which of the three it is.
+8.3  The basin summary block (Comment G-3)
+G-3 requires the basin summary block on C-9 to state the required allocation, the volume provided, and the governing accepted district study by title and date. The revised note 2 in Section 6.2 does all three: 6.40 acre-feet allocated, 6.4015 acre-feet provided to the 100-year water surface, and the Master Drainage Study Rev. 1 dated February 22, 2022, accepted by the District on February 28, 2022, Table 4-1. G-3 should be closed by the same sheet revision.
+9.  EFFECT ON SCHEDULE, ESTIMATE AND BOND
+The work is a redraw of two detail sheets plus an earthwork adjustment, not a redesign of the basin. On the resubmittal schedule the C-6 and C-9 revisions can be issued with the 11/30/2026 resubmittal, provided the drainage lead starts immediately; the two companion items in Section 8 have to be resolved in the same window, and the outfall item in Section 8.2 carries the only schedule risk I see.
+Table 12 — Quantity take-off for the revision. The Uniform Unit Cost Schedule carries no articulated-block or structural-concrete item for this work, so the estimate must be extended before the bonded amount is reset. The present Engineer’s Estimate of Probable Cost is $5,357,000, sealed 10/10/2026, with Section 2 (Storm Drain and Detention) at $1,276,934 [EST].
+The bonded amount will change, and the performance bond is set from the sealed estimate [RST line B-01]. I have asked the PM to have the revised estimate issued with the resubmittal so that the bond is not struck on a superseded quantity. Nothing in this revision affects the Final Map or the recordation schedule of 12/18/2026 [RST].
+10.  ACTIONS AND RESPONSIBILITIES
+Table 13 — Actions. Item 5 is the one with the largest consequence if missed: the preliminary calculation, if carried forward, would require a formal amendment and would cost the 11/30/2026 resubmittal.
+11.  BASIS, LIMITATIONS AND CERTIFICATION
+This memorandum addresses Comment G-4 only, and the four questions put to me with it. It is based on the documents listed in Table 2 as they stand on the date of this memorandum. I have not re-surveyed the basin, re-run the site hydrology, or field-verified the existing shared outfall; the 88.4 cfs peak inflow and the Appendix D-2 stage-discharge relation are used as accepted in the District-approved study. The spillway geometry recommended in Section 6 is a hydraulic and geometric design; structural design of the stilling basin, the cutoff walls and the wingwalls remains to be performed, and the embankment raise must be checked against the geotechnical recommendations for fill slope stability before it is issued.
+The following matters raised by the record are outside G-4 and are not determined here: the discrepancy between the sheet index on C-1 and the sheet titles cited in the grading permit application; the Parcel “A” / Parcel “D” naming conflict carried on C-1 and L-3; the Parcel “E” designation, which does not yet appear in the recorded Phases 1 and 2 CC&R common-area exhibit; the topographic base, flown 03/2021 and not re-flown for Phase 3; and the status of NDEP coverage under Comment G-8. Each is being tracked separately and none affects the determinations above.
+The determinations in Sections 3, 4, 5, 7 and 8 are made by me as Engineer of Record and are my professional opinion. The conclusion adverse to the 08/21/2026 sheet is not a reflection on any individual: the sheet was issued with an internal checklist that recorded the spillway items as verified, and those entries were wrong. The revision set out in Section 6 closes G-4 and can be issued with the 11/30/2026 resubmittal.
+Respectfully submitted,
+_______________________________________
+Jonathan R. Kessler, PE
+Principal-in-Charge and Engineer of Record  ·  Nevada PE No. 14203
+Sundial Engineering & Survey  ·  NV COA No. C-3874
+Date:  October 31, 2026
+
+ENCLOSURES
+A.  Independent spillway verification calculation (verify_spillway.py, run output filed with the project record).
+B.  Marked-up extract of Sheet C-9 showing the revisions in Section 6.
+C.  Record extracts relied on: MDS Appendix D-2 stage-storage-discharge table; C-9 Storage Summary and Detail 4; C-6 basin notes and plan callouts; QA/QC checklist items 26 through 32.
+TO:
+Callaway Land Partners — Attention: Garrett Nokes, Vice President — Land Development
+CC:
+Lee Chastain, Callaway Land Partners; Max Braddock, PM, Sundial Engineering & Survey; Priya Sarwal, Sundial Engineering & Survey; Project File P:/2201-03 Desert Sage Ranch Ph 3
+FROM:
+Jonathan R. Kessler, PE — Principal-in-Charge and Engineer of Record, Nevada PE No. 14203
+DATE:
+October 31, 2026
+PROJECT:
+Desert Sage Ranch — Phase 3, Job No. 2201-03, Clark County APN 177-27-201-001 (portion); Improvement Plans IP-26-100288; Final Map FM-26-100290; Tentative Map TM-22-500041
+SUBJECT:
+Sheet C-9 emergency spillway — adequacy as drawn, response to Public Works Comment G-4, and the revised spillway detail and basin notes
+#
+Question
+Disposition
+Basis (full analysis in the section noted)
+1
+Does the spillway shown on Sheet C-9 (issued 08/21/2026) hold up?
+NO.
+The 20-ft weir passes 39.0 cfs (U.S. customary) at the 0.70 ft of head available before the top of berm is reached. The basin needs 46.9 cfs through the spillway at its peak inflow of record. The water surface at the design inflow reaches 2,859.29 ft against a top of berm of 2,859.20 ft, so the embankment is overtopped by 0.09 ft with the outlet credited and 0.51 ft with the outlet blocked.
+2
+Can Comment G-4 be answered with what is on the sheet today?
+NO.
+Sheet C-9 carries no spillway design discharge, no spillway section, and no erosion-protection design. Its one dimensioned callout for the crest is wrong by 0.12 ft (0.71 ft stated against 0.59 ft computed) and conflicts with the basin notes on the same sheet (0.60 ft). Comment G-4 cannot be closed from the 08/21/2026 sheet.
+3
+Do the revisions required to answer G-4 trigger an amendment to the accepted master drainage study?
+NO.
+The revisions are a weir length, a 0.50-ft berm raise, a stilling basin and an outflow swale inside Parcel “E”. None of the eight amendment triggers in the accepted study and the District’s acceptance letter is touched: the 6.40 acre-foot Phase 3 allocation, the 40.0-acre tributary, the 42 percent impervious assumption, the hydrologic method, the storage-indication input, the phase boundary, the basin location and the 78 cfs shared-outfall cap all stand unchanged.
+4
+What must the spillway detail and the basin notes say on the revised C-9?
+SEE SECTION 6.
+The revised numbers are fixed in Section 6 and are not optional: 40-ft weir at crest 2,858.50 ft; top of berm 2,859.70 ft; design overflow 46.9 cfs; head 0.50 ft; design water surface 2,859.00 ft; freeboard 0.70 ft at the design overflow and 1.79 ft from the 100-year water surface; 40-ft × 20-ft concrete stilling basin; 4-ft-bottom outflow swale.
+5
+Where does the overflow end up once it leaves the berm?
+BACK INTO THE BASIN.
+Nothing on the drawings conveys it to Windmill Lane. It crosses the east berm into the tributary of sub-basins SB-9, SB-10 and SB-11, which drains west to the Line B inlets and returns to the basin at structure S-15. The statement on C-9 that it “exits at Windmill Ln. gutter line” has no grading, no section, no capacity calculation and no easement behind it, and would be an unpermitted second point of discharge.
+Tag
+Document
+Date
+What it governs in this memorandum
+[G-4]
+Clark County Public Works, Development Review Division — First-Round Plan Check Comments, General Comment G-4 (Dale Yeoman, PE, Civil Plans Examiner)
+10/09/2026
+The comment being answered: “The emergency spillway shown on Sheet C-9 lacks freeboard dimensioning and downstream apron details. Provide sizing calculations, spillway section, and erosion protection consistent with the RFCD Hydrologic Criteria and Drainage Design Manual.”
+[C-9]
+Sheet C-9 — Detention Basin Details, Sections and Weir Details, Phase 3 Improvement Plans, Rev. L (blank), date 08/21/2026, first submittal
+08/21/2026
+Storage Summary; Section A-A and B-B; Detail — Emergency Spillway; Detail — Outlet Control Structure; Detail — Access Ramp; Detention Basin notes.
+[C-6]
+Sheet C-6 — Grading and Drainage Plan, Southwest Quadrant (Detention Basin)
+08/21/2026
+Basin plan, plan callouts for spillway and access ramp, 1-ft contours, exterior berm slope 3H:1V.
+[C-7]
+Sheet C-7 — Grading and Drainage Plan, Southeast Quadrant
+08/21/2026
+Sub-basins SB-9 through SB-12 and their flow directions; pad elevations for Lots 39 through 60.
+[C-1]
+Sheet C-1 — Cover, Vicinity Map, Sheet Index and General Notes
+08/21/2026
+Title block, sheet index, drainage and grading general notes.
+[QA/QC]
+Phase 3 Plan Set QA/QC Checklist — Internal, cover date 08/18/2026, Procedure QC-05 Rev. 4
+08/18/2026
+Tabs 2, 3 and 4; items 26 through 32 (detail references and section keys).
+[MDS]
+Master Drainage Study, Desert Sage Ranch, Rev. 1 — Sundial Engineering & Survey
+02/22/2022
+Sections 3.1, 3.2, 4.1 to 4.4, 5.1, 5.3, 7.3; Table 4-1 (phase storage allocation); Appendix C-2 (routing summary); Appendix D-2 (Phase 3 stage-storage-discharge).
+[FCD]
+Clark County Regional Flood Control District — MDS Acceptance Letter
+02/28/2022
+Acceptance, conditions, and the paragraph listing the changes that require a formal amendment.
+[HYD]
+Phase 3 Hydrology Worksheet, issued in support of the 08/21/2026 submittal
+07/2026
+Sub-basin peak flows; combined Phase 3 peak inflow of 88.4 cfs at the shared basin.
+[HGL]
+Phase 3 Storm Drain HGL workbook, issued in support of the 08/21/2026 submittal
+07/2026
+Inputs sheets; Line B row R14 (88.4 cfs); S-15 basin inflow structure rim and tailwater; sensitivity note.
+[DET-P]
+Preliminary Detention Calculation — internal working file, marked “PRELIMINARY — internal working file, not for submission”
+09/25/2026
+Reviewed only to establish that it is outside the submittal record (Section 5.3).
+[PREAPP]
+Phase 3 Pre-Application Meeting Notes, Clark County Public Works
+06/22/2026
+Dale Yeoman’s statement on when a fresh District hydrology submittal is required.
+[GEO]
+Geotechnical Investigation Report, Desert Sage Ranch
+—
+Section 2.3 drainage setting; regional flood control channel approximately 1,400 ft east of the site along Windmill Lane; moderate soil erodibility.
+[EST]
+Engineer’s Estimate of Probable Cost (sealed 10/10/2026) and Clark County Uniform Unit Cost Schedule, effective 01/01/2026
+10/10/2026
+Bid items carried for riprap, basin excavation and Section 2 totals.
+[RST]
+Phase 3 Resubmittal Schedule and Task Tracker, working document
+10/31/2026
+Resubmittal target 11/30/2026; outstanding item 8 (District confirmation of no change to the allocation).
+Quantity
+Value on the record
+Check
+Crest elevation — reference value
+2,858.50 ft [C-9, basin notes and Detail 4]
+—
+100-year water surface
+2,857.91 ft [C-9 basin notes; C-6; MDS Appendix D-2]
+—
+Crest above the 100-year water surface — Detail 4/C-9
+“0.71′ above 100-year water surface”
+WRONG by +0.12 ft
+Crest above the 100-year water surface — basin notes
+“0.60′ above the 100-year water surface”
+0.01 ft high (rounding)
+Crest above the 100-year water surface — computed
+2,858.50 ft − 2,857.91 ft = 0.590000 ft
+CORRECT
+Top of berm
+2,859.20 ft [C-9 basin notes; C-6; HGL S-15 rim]
+—
+Freeboard, 100-year water surface to top of berm — stated and computed
+2,859.20 ft − 2,857.91 ft = 1.29 ft
+CORRECT — exceeds the 1.0 ft minimum
+Head available for spillway operation, crest to top of berm
+2,859.20 ft − 2,858.50 ft = 0.70 ft
+CORRECT — and this is the governing number
+Item
+Checklist entry
+Recorded result
+Actual condition
+27
+Weir crest details — emergency spillway (Detail 4/C-9)
+“Detail present; crest elevation matches basin section.”
+Not verified. Detail 4 says 0.71 ft above the 100-year water surface; the basin notes say 0.60 ft; the arithmetic says 0.59 ft. The crest elevation does not match the basin section.
+28
+Detention basin typical section (Section A-A/C-9)
+“Section present; side slopes and freeboard match basin plan.”
+Section A-A is the longitudinal section through the outlet. The transverse basin section is B-B, and the freeboard statements on the sheet do not agree with one another (Table 3).
+29
+Basin outlet swale section (Section B-B/C-9)
+“Section present.”
+There is no outlet swale section on the sheet. Section B-B is the transverse basin section at the midpoint. No swale section, plan or profile exists anywhere in the set.
+Elevation (ft)
+Area (sf)
+Cumulative volume (acre-feet)
+2851.00
+29,450
+0.0000
+2852.00
+32,380
+0.7097
+2853.00
+35,420
+1.4879
+2854.00
+38,600
+2.3376
+2855.00
+41,910
+3.2617
+2856.00
+45,340
+4.2632
+2857.00
+48,900
+5.3449
+2857.91
+52,250
+6.4015
+2858.50
+54,480
+7.1243
+2859.20
+57,180
+8.0215
+Cw (—)
+Capacity at H = 0.70 ft (cfs)
+Head required for 46.9 cfs (ft)
+Water surface, outlet credited (ft)
+Overtopping, outlet credited (ft)
+Head required for 88.4 cfs (ft)
+Overtopping, outlet blocked (ft)
+3.33
+39.005
+0.7915
+2859.2915
++0.0915
+1.2078
++0.5078
+3.00
+35.140
+0.8486
+2859.3486
++0.1486
+1.2948
++0.5948
+2.60
+30.454
+0.9335
+2859.4335
++0.2335
+1.4244
++0.7244
+Amendment trigger (MDS Section 4.4 / Section 7.3; FCD acceptance letter)
+Basis of acceptance
+Effect of the G-4 revisions
+Result
+Phase tributary area
+40.0 acres, Phase 3 gross [MDS Table 4-1; HGL Inputs]
+Unchanged. The spillway is a structural element inside Parcel “E”; it intercepts no additional area.
+Not engaged
+Impervious cover assumption
+42 percent developed impervious [MDS Section 3.2]
+Unchanged. No change to the developed condition is proposed.
+Not engaged
+Hydrologic methodology
+Green-Ampt infiltration, directly-connected impervious [MDS Section 3.2]
+Unchanged. No re-run of the hydrology is proposed.
+Not engaged
+Storage-indication input
+6.40 acre-foot Phase 3 allocation at water surface 2,857.91 ft [MDS Table 4-1; Appendix D-2]
+Unchanged. Provided volume recomputes to 6.4015 acre-feet to 2,857.91 ft and the 100-year water surface does not move.
+Not engaged
+Phase boundary
+Phase 3 = the 40.0-acre southern remainder [MDS phasing exhibit]
+Unchanged. All work is inside Parcel “E” within Phase 3.
+Not engaged
+Detention basin location
+Common-Area Parcel “E”, southwest quadrant [C-6; MDS Section 4.1]
+Unchanged. The berm is raised 0.50 ft in place; the basin does not move.
+Not engaged
+Shared outfall discharge cap
+78 cfs at the shared outfall [MDS Table 4-1; FCD]
+Unchanged. The revision keeps a single point of discharge at the existing shared outfall.
+Not engaged, provided the outflow swale is built as directed in Section 7
+Detention allocations (phase level)
+Phase 1 4.2; Parcel “B” 5.8; Parcel “E” 6.4 acre-feet [MDS Table 4-1]
+Unchanged. The 6.40 acre-foot allocation is provided in full and no reallocation is sought.
+Not engaged
+Field
+Value to be shown
+Change from the 08/21/2026 detail
+Weir crest elevation
+2,858.50 ft (NAVD 88)
+Unchanged
+Crest above 100-year water surface
+0.59 ft
+Corrected from 0.71 ft on the present detail
+Weir length (along berm)
+40 ft
+Widened from 20 ft
+Crest width (direction of flow)
+6 ft
+Unchanged; H/b = 0.083 at the design head, inside the broad-crested range of 0.08 to 0.50
+Weir coefficient
+Cw = 3.33 (U.S. customary, broad-crested)
+Now stated
+Design overflow discharge
+46.9 cfs
+Now stated (present detail leaves it blank)
+Head on crest at design overflow
+0.50 ft
+Now stated
+Water surface at design overflow
+2,859.00 ft (NAVD 88)
+Now stated
+Top of berm
+2,859.70 ft (NAVD 88)
+Raised 0.50 ft from 2,859.20 ft
+Freeboard at design overflow
+0.70 ft
+Now stated
+Unit discharge at design overflow
+1.1725 cfs/ft
+Now stated
+Capacity at top of berm
+175.096 cfs at Cw = 3.33
+Now stated
+Crest and downstream face lining
+12 in × 18 in articulated concrete block on geotextile over compacted fill, full 3H:1V face
+Downstream face slope length 17.39 ft; provide 18 ft of block
+Cutoffs
+12 in × 24 in concrete cutoff wall at the upstream face; 12 in × 24 in concrete toe key at the crest-to-face break
+New
+Wingwalls
+8-in reinforced concrete wingwalls at each end of the crest, 12 in above crest
+New
+Erosion protection
+Stilling basin and exit protection per Detail 5/C-9
+Replaces the present 15 ft × 20 ft grouted riprap note
+Field
+Value to be shown
+Basis
+Stilling basin plan dimensions
+40 ft wide × 20 ft long in the direction of flow
+—
+Basin floor elevation
+2,853.00 ft (flush with the swale invert)
+—
+Basin construction
+12-in reinforced concrete slab on 6-in Class A base on compacted subgrade; 8-in side walls
+—
+End sill
+24 in high × 12 in wide, top at elevation 2,853.00 ft
+—
+Design unit discharge
+1.1725 cfs/ft
+—
+Arrival velocity at the toe (design case)
+19.60 ft/s; Froude number 14.12
+Frictionless energy bound, adopted for design
+Sequent depth / jump length (design case)
+1.1652 ft / 6.9909 ft
+Basin length = 2.86 × jump length
+Tailwater onto the basin
+1.43 ft depth in the outflow swale at 46.9 cfs, against a sequent depth of 1.17 ft
+Jump is submerged; tailwater-controlled
+Outlet-blocked case (88.4 cfs)
+q = 2.21 cfs/ft; arrival 19.96 ft/s; Froude 10.57; sequent depth 1.60 ft; jump 9.61 ft; basin = 2.08 × jump length; swale depth 1.91 ft
+Check case
+Exit protection
+12-in D50 riprap on filter fabric, 40 ft × 20 ft downstream of the end sill
+Exit velocity 1.01 ft/s; required D50 0.14 in
+Prohibited detail
+The 15 ft × 20 ft grouted riprap apron and the “D50 = 12 in” callout on the present detail are deleted
+Required D50 at the toe velocity is 4.46 ft (53.6 in), which is not a practicable riprap size
+Field
+Value to be shown
+Note
+Alignment
+From the stilling basin at the east berm, along the south side of Common-Area Parcel “E”, to the existing shared outfall stub at the southwest corner
+—
+Length and slope
+Approximately 300 ft at 0.75 percent (2.25 ft of fall from 2,853.00 ft to the outfall stub invert 2,850.75 ft)
+—
+Section
+4-ft bottom, 4H:1V sides, 3.00 ft depth, 28.0 ft top width
+—
+Capacity and hydraulics
+46.9 cfs at 1.4295 ft depth, 3.38 ft/s; 88.4 cfs at 1.9094 ft depth, 3.98 ft/s
+Manning n = 0.035
+Freeboard
+1.00 ft over the design depth of 1.43 ft
+—
+Lining
+12-in D50 riprap on filter fabric
+Required D50 at 3.98 ft/s is 2.21 in
+Ownership
+Entirely within Common-Area Parcel “E”; Association-owned and maintained; no public right-of-way, no offsite easement
+—
+Storage Summary, new final row
+Elevation 2,859.70 ft; area 59,161.9 sf; cumulative 8.6892 acre-feet (structural volume)
+Replaces the 2,859.20 ft / 57,180 sf / 8.02 acre-foot row
+Storage Summary, rows below 2,859.20 ft
+Unchanged, including 2,857.91 ft / 52,250 sf / 6.40 acre-feet (allocated volume) and 2,858.50 ft / 54,480 sf / 7.12 acre-feet (freeboard reserve)
+Stage-storage below 2,859.20 ft is unaffected by the berm raise
+Line
+Calculation
+Result
+Criterion / source
+1
+Phase 3 peak inflow to the basin
+88.4 cfs
+HYD row B13; HGL row R14
+2
+Outlet-works discharge at the spillway crest (2,858.50 ft)
+41.5 cfs
+MDS Appendix D-2
+3
+Design overflow discharge = (1) − (2)
+46.9 cfs
+—
+4
+Weir length adopted
+40 ft
+—
+5
+Weir coefficient adopted
+Cw = 3.33
+Broad-crested, U.S. customary
+6
+Head at design overflow, H = (Q / (Cw·L))^(2/3)
+0.4986 ft
+—
+7
+Water surface at design overflow = 2,858.50 + H
+2,858.9986 ft
+—
+8
+Top of berm (revised)
+2,859.70 ft
+—
+9
+Freeboard at design overflow = (8) − (7)
+0.7014 ft
+Criterion: ≥ 0.50 ft — met
+10
+Static freeboard, 100-year water surface to top of berm = (8) − 2,857.91
+1.79 ft
+Criterion: ≥ 1.00 ft — met
+11
+Weir capacity at top of berm, H = 1.20 ft
+175.096 cfs
+vs 46.9 cfs required
+12
+Outlet-blocked check: head for 88.4 cfs
+0.7608 ft
+—
+13
+Outlet-blocked check: water surface and freeboard
+2,859.26 ft / %.2f ft
+Criterion: ≥ 0.00 ft — met
+14
+Unit discharge at design overflow = (3) / (4)
+1.1725 cfs/ft
+—
+15
+Critical depth and critical velocity on the crest
+0.3495 ft / 3.35 ft/s
+—
+16
+Energy at the toe above grade = y_c + V_c²/2g + 5.50 ft
+6.0243 ft
+—
+17
+Arrival depth, velocity and Froude number at the toe
+0.0598 ft / 19.60 ft/s / 14.12
+Frictionless energy bound
+18
+Sequent depth y3 and jump length 6·y3
+1.1652 ft / 6.9909 ft
+—
+19
+Stilling basin length adopted / multiple of jump length
+20 ft / 2.86
+Criterion: ≥ 2.0 — met
+20
+Tailwater depth from the outflow swale vs sequent depth
+1.4295 ft vs 1.1652 ft
+Tailwater exceeds sequent — jump submerged
+21
+Riprap D50 required at arrival velocity (Isbash, C = 0.9, SG = 2.65)
+4.4627 ft (53.6 in)
+Not practicable as riprap — concrete basin adopted
+22
+Outflow swale depth and velocity at 46.9 cfs
+1.4295 ft / 3.38 ft/s
+—
+23
+Outflow swale depth and velocity at 88.4 cfs
+1.9094 ft / 3.98 ft/s
+—
+24
+Provided storage to the 100-year water surface (recomputed by average end area)
+6.4015 acre-feet
+Allocation 6.40 acre-feet — met
+Item added or changed by the revision
+Quantity
+Pricing basis
+Articulated concrete block, 12 in × 18 in, crest and 3H:1V face
+720 sf (80 sy)
+No unit price in the Uniform Unit Cost Schedule; price at actual
+Reinforced concrete, stilling basin and wingwalls
+44.5 cy
+Schedule item for cast-in-place structures or at actual
+Riprap, D50 = 12 in, on filter fabric (basin exit and swale lining)
+1,047 sy (89 sy at the basin exit, 958 sy in the swale)
+Schedule item 2.42, $86.00/sy
+Swale excavation (4-ft bottom, 4H:1V, 3.00 ft depth)
+533 cy
+Section 1 earthwork rates
+Embankment fill, top of berm raise (0.50 ft)
+270 cy
+Section 1 earthwork rates
+Structural concrete deleted (none carried)
+—
+The present estimate carries 500 sy of D50 = 12 in riprap at $86.00/sy = $43,000 (Schedule item 2.42), which is the apron as presently drawn
+#
+Action
+Responsibility
+Target
+1
+Revise Sheet C-9: notes, Storage Summary, Detail 4, new Details 5 and 6, new Section C-C, Calculation Sheet block
+Drainage lead / Drafter of record
+11/20/2026
+2
+Revise Sheet C-6: 40-ft spillway callout, top of berm 2,859.70 ft, outflow swale in plan and contours
+Drainage lead / Drafter of record
+11/20/2026
+3
+Re-derive the outlet-works rating from Detail 3/C-9 and confirm or correct MDS Appendix D-2 (Section 8.1)
+Drainage lead
+11/20/2026
+4
+Resolve the 30-in outfall-stub capacity on Sheet C-8 and report with the G-4 response (Section 8.2)
+Drainage lead
+11/20/2026
+5
+Withdraw the 09/25/2026 preliminary detention calculation from the project file and record the withdrawal in the resubmittal tracker (Section 5.3)
+Max Braddock, PM
+11/06/2026
+6
+Request the District’s written confirmation of no change to the accepted Phase 3 detention allocation, citing this memorandum (Section 5)
+Max Braddock, PM
+11/13/2026
+7
+Revise the Engineer’s Estimate for the new bid items before the bond is set (Section 9)
+Max Braddock, PM
+11/13/2026
+8
+Re-issue the C-6 and C-9 sheets at the next revision with revision triangles and the G-4 response in the comment matrix
+Drainage lead / PM
+11/30/2026

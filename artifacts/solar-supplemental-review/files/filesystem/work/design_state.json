@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "doc_no": "IS-BRAM-2025-07-14",
+  "rev": "v2",
+  "date": "07/14/2025",
+  "owner": "Interconnection Studies",
+  "supersedes": "IS-BRAM-2025-06-25 (v1, dated 06/25/2025, countersigned 06/25/2025)",
+  "to": "Meera Vellanki, Manager, Interconnection Studies",
+  "from": "Priya Ranganathan, Interconnection Studies",
+  "subject": "Bramwick Commons Solar (1.8 MW, Feeder ALN-214) — Supplemental Review Screen Determination (v2 — supersedes v1 of 06/25/2025)",
+  "standard": "SRP-3 Rev 3 §4 and §6 (Supplemental Review Procedure, effective 02/10/2025)",
+  "screen_evaluation_date": "07/14/2025",
+  "file_deadline": "07/21/2025",
+  "company": "Alleniom Utilities — DER Program Office",
+  "address": "4200 Veldmere Boulevard, Halston, Alleron 01HA  ·  (612) 555-0100  ·  alleniom.com"
+ },
+ "app": {
+  "applicant": "Bramwick Commons Solar LLC",
+  "project": "Bramwick Commons Solar",
+  "requested_kw": 1800,
+  "requested_mw": 1.8,
+  "feeder": "ALN-214",
+  "substation": "Larkspur Ridge (12.47 kV)",
+  "resource": "Solar photovoltaic (export-capable)",
+  "class": "Medium-scale DER (1 MW – 5 MW) per DIS-01 Rev 4 §3 / Table 3-1 and Tariff §12.2(b)",
+  "table51": "Category 3",
+  "app_id": "Not assigned of record. No PXA identifier for Bramwick Commons appears in the 07/14/2025 Active Queue Report (380 rows) or On-Hold Queue export (140 rows); the project appears in the DER Program record only as the pre-application dialogue on Feeder ALN-214 noted in HCM 05/15/2024. Intake assignment of a PXA number is required before the record advances (see §10, item R-1)."
+ },
+ "screenD": {
+  "value_kw": 2400.0,
+  "value_ts": "2025-02-12 11:30:00",
+  "window_start": "2024-07-01 00:00",
+  "window_end": "2025-06-30 23:45",
+  "intervals_total": 35040,
+  "intervals_eval": 8760,
+  "days": 365,
+  "months": 12,
+  "missing": 0,
+  "dupes": 0,
+  "nulls": 0,
+  "n_below_req": 0,
+  "margin_kw": 600.0,
+  "ratio_pct": 75.0,
+  "min_excl": 2418.0,
+  "min_excl_ts": "2025-01-25 10:00:00",
+  "second_low": 2418.0,
+  "second_low_ts": "2025-01-25 10:00:00",
+  "abs_min": 1100.0,
+  "abs_min_ts": "2025-03-23 03:45:00",
+  "night_min_excl": 1985.0,
+  "ctx": {
+   "value": 1100.0,
+   "prev": 3882.0,
+   "next": 3568.0,
+   "local_median_5h": 3590.0
+  },
+  "ctx2": {
+   "value": 2400.0,
+   "prev": 3575.0,
+   "next": 3689.0,
+   "local_median_5h": 3575.0
+  },
+  "monthly": {
+   "2024-07-01": {
+    "min": 4996.0,
+    "count": 744
+   },
+   "2024-08-01": {
+    "min": 4605.0,
+    "count": 744
+   },
+   "2024-09-01": {
+    "min": 4244.0,
+    "count": 720
+   },
+   "2024-10-01": {
+    "min": 3725.0,
+    "count": 744
+   },
+   "2024-11-01": {
+    "min": 3005.0,
+    "count": 720
+   },
+   "2024-12-01": {
+    "min": 2597.0,
+    "count": 744
+   },
+   "2025-01-01": {
+    "min": 2418.0,
+    "count": 744
+   },
+   "2025-02-01": {
+    "min": 2400.0,
+    "count": 672
+   },
+   "2025-03-01": {
+    "min": 2783.0,
+    "count": 744
+   },
+   "2025-04-01": {
+    "min": 3396.0,
+    "count": 720
+   },
+   "2025-05-01": {
+    "min": 3996.0,
+    "count": 744
+   },
+   "2025-06-01": {
+    "min": 4444.0,
+    "count": 720
+   }
+  },
+  "daytime_mean": 5300.24,
+  "daytime_p01": 2875.59,
+  "daytime_max": 8526.0
+ },
+ "screenA": {
+  "available_mw": 4.9,
+  "category": "Pure Generation",
+  "last_study": "12/2023",
+  "active_total": 380,
+  "onhold_total": 140,
+  "pct": 36.7,
+  "residual_mw": 3.1
+ },
+ "reg": 17550,
+ "reg_active": 16310,
+ "reg_n": 21
+}

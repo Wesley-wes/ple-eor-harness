@@ -30,6 +30,40 @@ BINARY_EXTS = IMAGE_EXTS | DOC_VISUAL_EXTS | frozenset({
 })
 MAX_DELIVERABLE_BYTES = 95 * 1024 * 1024
 
+_DELIVERABLE_EXT_PATTERN = r"zip|xlsx|docx|pdf|ifc|py|md|dxf|csv|json|txt"
+_CANDIDATE_DELIVERABLE_RE = re.compile(
+    rf"(/(?:app|filesystem)/[A-Za-z0-9_./-]+\.(?:{_DELIVERABLE_EXT_PATTERN}))"
+    r"(?![A-Za-z0-9_-]|\.[A-Za-z0-9_-])",
+    re.I,
+)
+_DELIVERABLE_ACTION_RE = re.compile(
+    r"\b(?:write|save|deliver(?:able)?s?|output|create|place|export|submit|produce)\b",
+    re.I,
+)
+_SENTENCE_SPLIT_RE = re.compile(r"[\n;!?]|\.\s")
+_EXCLUDED_INPUT_MARKERS = ("/library/", "/templates/")
+
+
+def extract_expected_deliverables(instruction: str) -> list[str]:
+  """从任务提示词中提取声明的交付物绝对路径，用于零成本缺失门控。
+
+  仅提取同句前 80 字符内出现交付动作词且位于 `/app/` 或 `/filesystem/` 下的路径，
+  自动排除 `task.md` 及 `/library/`、`/templates/` 等只读输入路径并保持顺序去重。
+  """
+  found: list[str] = []
+  for match in _CANDIDATE_DELIVERABLE_RE.finditer(instruction or ""):
+    path = match.group(1)
+    if path.endswith("/task.md") or any(
+        marker in path for marker in _EXCLUDED_INPUT_MARKERS
+    ):
+      continue
+    prefix_raw = (instruction or "")[max(0, match.start() - 160) : match.start()]
+    same_clause = _SENTENCE_SPLIT_RE.split(prefix_raw)[-1]
+    if _DELIVERABLE_ACTION_RE.search(same_clause[-80:]):
+      if path not in found:
+        found.append(path)
+  return found
+
 # 在容器内通过 python3 标准库直接运行的环境勘察脚本（0 LLM Token）
 ENV_SNAPSHOT_SCRIPT = r"""
 import importlib.util, json, os, shutil
@@ -54,9 +88,9 @@ for root in roots:
                 files[fp] = {"size": st.st_size, "mtime_ns": st.st_mtime_ns}
             except OSError:
                 pass
-            if len(files) >= 160:
+            if len(files) >= 240:
                 break
-        if len(files) >= 160:
+        if len(files) >= 240:
             break
 
 cmds = {c: bool(shutil.which(c)) for c in (
@@ -142,21 +176,36 @@ except Exception as exc:
 
 # 在容器内通过 python3 标准库执行的交付物静态与内容体检脚本
 DELIVERABLE_AUDIT_SCRIPT = r"""
-import json, os, re, sys, zipfile
+import ast, io, json, os, re, sys, zipfile
 import xml.etree.ElementTree as ET
 
 MAX_BYTES = 95 * 1024 * 1024
 ERR_TOKENS = {"#REF!", "#DIV/0!", "#VALUE!", "#NAME?", "#N/A", "#NUM!", "#NULL!"}
+BAD_NUM_STRS = {"nan", "inf", "-inf", "infinity", "-infinity"}
+BAD_TEXT_NUM_RE = re.compile(r"(?<![A-Za-z0-9_])(?:NaN|-?Infinity)(?![A-Za-z0-9_])")
+PLACEHOLDER_RE = re.compile(r"(?<![A-Za-z0-9_])(?:TODO|TBD|PLACEHOLDER)(?![A-Za-z0-9_])")
+
+def _reject_json_const(constant):
+    raise ValueError(f"invalid JSON numeric constant: {constant}")
 
 def audit_xlsx_stream(zf_or_path, label):
     errors, warns, notes = [], [], []
     try:
         zf = zipfile.ZipFile(zf_or_path, "r") if isinstance(zf_or_path, str) else zf_or_path
-        sheets = sorted(n for n in zf.namelist() if n.startswith("xl/worksheets/") and n.endswith(".xml"))
+        names = set(zf.namelist())
+        sheets = sorted(n for n in names if n.startswith("xl/worksheets/") and n.endswith(".xml"))
         if not sheets:
             errors.append(f"{label}: missing xl/worksheets/*.xml")
             return errors, warns, notes
-        err_cells, formula_total, formula_uncached = [], 0, 0
+        shared_strings = []
+        if "xl/sharedStrings.xml" in names:
+            ss_root = ET.fromstring(zf.read("xl/sharedStrings.xml"))
+            for si in ss_root:
+                if si.tag.split("}")[-1] == "si":
+                    shared_strings.append(
+                        "".join(t.text or "" for t in si.iter() if t.tag.split("}")[-1] == "t").strip()
+                    )
+        err_cells, bad_nums, formula_total, formula_uncached = [], [], 0, 0
         for sname in sheets:
             root = ET.fromstring(zf.read(sname))
             for elem in root.iter():
@@ -164,24 +213,37 @@ def audit_xlsx_stream(zf_or_path, label):
                     continue
                 ref = elem.attrib.get("r", "?")
                 ctype = elem.attrib.get("t", "")
-                f_node, v_node = None, None
+                f_node, v_node, is_node = None, None, None
                 for ch in elem:
                     t = ch.tag.split("}")[-1]
                     if t == "f":
                         f_node = ch
                     elif t == "v":
                         v_node = ch
+                    elif t == "is":
+                        is_node = ch
                 val = (v_node.text or "").strip() if v_node is not None and v_node.text else ""
-                if ctype == "e" or val in ERR_TOKENS:
-                    err_cells.append(f"{os.path.basename(sname)}!{ref}={val or 'ERR'}")
+                cell_text = val
+                if is_node is not None:
+                    cell_text = "".join(t.text or "" for t in is_node.iter() if t.tag.split("}")[-1] == "t").strip()
+                elif ctype == "s" and val.isdigit():
+                    idx = int(val)
+                    if 0 <= idx < len(shared_strings):
+                        cell_text = shared_strings[idx]
+                if ctype == "e" or cell_text in ERR_TOKENS:
+                    err_cells.append(f"{os.path.basename(sname)}!{ref}={cell_text or 'ERR'}")
+                elif cell_text and cell_text.lower() in BAD_NUM_STRS:
+                    bad_nums.append(f"{os.path.basename(sname)}!{ref}={cell_text}")
                 if f_node is not None:
                     formula_total += 1
-                    if not val:
+                    if not val and not cell_text:
                         formula_uncached += 1
         if err_cells:
             errors.append(f"{label}: formula errors {err_cells[:10]}")
+        if bad_nums:
+            errors.append(f"{label}: NaN/Infinity values {bad_nums[:10]}")
         if formula_uncached > 0:
-            warns.append(f"{label}: {formula_uncached}/{formula_total} formula cells lack cached <v> values (run soffice --headless --convert-to xlsx)")
+            errors.append(f"{label}: {formula_uncached}/{formula_total} formula cells lack cached <v> values (run soffice --headless --convert-to xlsx)")
         notes.append(f"{label}: {len(sheets)} sheets, {formula_total} formulas")
     except Exception as exc:
         errors.append(f"{label}: invalid xlsx ({exc})")
@@ -197,12 +259,60 @@ def audit_docx_stream(zf_or_path, label):
         root = ET.fromstring(zf.read("word/document.xml"))
         paras = sum(1 for e in root.iter() if e.tag.split("}")[-1] == "p")
         tables = sum(1 for e in root.iter() if e.tag.split("}")[-1] == "tbl")
-        chars = sum(len(e.text or "") for e in root.iter() if e.tag.split("}")[-1] == "t")
+        texts = [e.text or "" for e in root.iter() if e.tag.split("}")[-1] == "t"]
+        full_text = "\n".join(texts)
+        chars = sum(len(t) for t in texts)
         if chars == 0 and tables == 0:
             errors.append(f"{label}: docx has 0 characters and 0 tables")
+        if PLACEHOLDER_RE.search(full_text):
+            warns.append(f"{label}: contains unresolved TODO/TBD/PLACEHOLDER markers")
         notes.append(f"{label}: {paras} paragraphs, {tables} tables, {chars} chars")
     except Exception as exc:
         errors.append(f"{label}: invalid docx ({exc})")
+    return errors, warns, notes
+
+def audit_pdf_bytes(raw, label):
+    errors, warns, notes = [], [], []
+    if not raw:
+        return [f"{label}: empty (0 bytes)"], warns, notes
+    if not raw.startswith(b"%PDF-"):
+        errors.append(f"{label}: missing %PDF- header")
+    pages = len(re.findall(rb"/Type\s*/Page\b", raw))
+    notes.append(f"{label}: pdf ({len(raw)} bytes), ~{pages} page objects")
+    return errors, warns, notes
+
+def audit_text_bytes(raw, label, ext):
+    errors, warns, notes = [], [], []
+    if not raw:
+        return [f"{label}: empty (0 bytes)"], warns, notes
+    text = raw.decode("utf-8", "replace")
+    lines = text.splitlines()
+    if ext == ".py":
+        try:
+            ast.parse(text, filename=label)
+        except SyntaxError as exc:
+            errors.append(f"{label}: Python SyntaxError at line {exc.lineno}: {exc.msg}")
+        notes.append(f"{label}: py ({len(raw)} bytes, {len(lines)} lines)")
+    elif ext == ".json":
+        try:
+            json.loads(text, parse_constant=_reject_json_const)
+        except ValueError as exc:
+            errors.append(f"{label}: invalid JSON ({exc})")
+        notes.append(f"{label}: json ({len(raw)} bytes)")
+    elif ext == ".dxf":
+        if not any(ln.strip() == "EOF" for ln in lines[-8:]):
+            errors.append(f"{label}: truncated/invalid dxf (missing trailing EOF)")
+        notes.append(f"{label}: dxf ({len(raw)} bytes, {len(lines)} lines)")
+    elif ext == ".csv":
+        if BAD_TEXT_NUM_RE.search(text):
+            errors.append(f"{label}: contains NaN/Infinity literal")
+        if PLACEHOLDER_RE.search(text):
+            warns.append(f"{label}: contains unresolved TODO/TBD/PLACEHOLDER markers")
+        notes.append(f"{label}: csv ({len(raw)} bytes, {len(lines)} lines)")
+    else:
+        if PLACEHOLDER_RE.search(text):
+            warns.append(f"{label}: contains unresolved TODO/TBD/PLACEHOLDER markers")
+        notes.append(f"{label}: text ({len(raw)} bytes, {len(lines)} lines)")
     return errors, warns, notes
 
 def audit_path(path):
@@ -231,15 +341,22 @@ def audit_path(path):
                 names = zf.namelist()
                 notes.append(f"{path}: zip ({size} bytes), {len(names)} entries, sample={names[:20]}")
                 for member in names:
+                    if member.endswith("/"):
+                        continue
                     mext = os.path.splitext(member)[1].lower()
-                    if mext in (".xlsx", ".docx") and not member.endswith("/"):
-                        import io
-                        with zf.open(member) as mf:
-                            buf = io.BytesIO(mf.read())
+                    mlabel = f"{path}!{member}"
+                    if mext in (".xlsx", ".docx"):
+                        buf = io.BytesIO(zf.read(member))
                         fn = audit_xlsx_stream if mext == ".xlsx" else audit_docx_stream
                         with zipfile.ZipFile(buf, "r") as inner_zf:
-                            e2, w2, n2 = fn(inner_zf, f"{path}!{member}")
+                            e2, w2, n2 = fn(inner_zf, mlabel)
                             errors.extend(e2); warns.extend(w2); notes.extend(n2)
+                    elif mext == ".pdf":
+                        e2, w2, n2 = audit_pdf_bytes(zf.read(member), mlabel)
+                        errors.extend(e2); warns.extend(w2); notes.extend(n2)
+                    elif mext in (".py", ".json", ".csv", ".dxf", ".md", ".txt"):
+                        e2, w2, n2 = audit_text_bytes(zf.read(member), mlabel, mext)
+                        errors.extend(e2); warns.extend(w2); notes.extend(n2)
         except Exception as exc:
             errors.append(f"{path}: invalid zip ({exc})")
     elif ext == ".xlsx":
@@ -250,27 +367,90 @@ def audit_path(path):
         errors.extend(e2); warns.extend(w2); notes.extend(n2)
     elif ext == ".pdf":
         with open(path, "rb") as f:
-            raw = f.read()
-        if not raw.startswith(b"%PDF-"):
-            errors.append(f"{path}: missing %PDF- header")
-        pages = len(re.findall(rb"/Type\s*/Page\b", raw))
-        notes.append(f"{path}: pdf ({size} bytes), ~{pages} page objects")
+            e2, w2, n2 = audit_pdf_bytes(f.read(), path)
+        errors.extend(e2); warns.extend(w2); notes.extend(n2)
+    elif ext in (".py", ".json", ".csv", ".dxf", ".md", ".txt"):
+        with open(path, "rb") as f:
+            e2, w2, n2 = audit_text_bytes(f.read(), path, ext)
+        errors.extend(e2); warns.extend(w2); notes.extend(n2)
     elif ext == ".ifc":
         with open(path, "rb") as f:
             raw = f.read()
-        txt = raw[:4096].decode("utf-8", "replace")
-        if "ISO-10303-21;" not in txt:
+        txt_head = raw[:4096].decode("utf-8", "replace")
+        if "ISO-10303-21;" not in txt_head:
             errors.append(f"{path}: missing ISO-10303-21; STEP header")
         entities = len(re.findall(rb"^#\d+=", raw, re.M))
         notes.append(f"{path}: ifc ({size} bytes), {entities} entities")
+        unit_scale = None
         try:
             import ifcopenshell
             model = ifcopenshell.open(path)
             notes.append(f"{path}: ifcopenshell parsed schema={model.schema}")
+            try:
+                import ifcopenshell.util.unit as _ifc_unit
+                unit_scale = float(_ifc_unit.calculate_unit_scale(model))
+            except Exception:
+                unit_scale = None
+            try:
+                import ifcopenshell.validate as _ifc_val
+                jl = _ifc_val.json_logger()
+                _ifc_val.validate(model, jl, express_rules=True)
+                v_errs = [
+                    s for s in getattr(jl, "statements", [])
+                    if not (isinstance(s, dict) and str(s.get("level", "error")).lower() == "warning")
+                ]
+                notes.append(f"{path}: ifcopenshell.validate express_rules={len(v_errs)} error(s)")
+                for s in v_errs[:6]:
+                    if isinstance(s, dict):
+                        attr = s.get("attribute") or s.get("type") or "schema"
+                        msg = str(s.get("message") or "").splitlines()[0][:180]
+                    else:
+                        attr, msg = "schema", str(s).splitlines()[0][:180]
+                    errors.append(f"{path}: IFC EXPRESS violation ({attr}): {msg}")
+            except ImportError:
+                pass
+            except Exception as exc:
+                warns.append(f"{path}: ifcopenshell.validate skipped ({exc})")
         except ImportError:
             pass
         except Exception as exc:
             errors.append(f"{path}: ifcopenshell failed ({exc})")
+        raw_txt = raw.decode("utf-8", "replace")
+        if unit_scale is None:
+            m_si = re.search(r"IFCSIUNIT\s*\([^)]*\.LENGTHUNIT\.[^)]*\)", raw_txt, re.I)
+            if m_si:
+                u_clause = m_si.group(0).upper()
+                if ".MILLI." in u_clause:
+                    unit_scale = 0.001
+                elif ".CENTI." in u_clause:
+                    unit_scale = 0.01
+                elif ".MICRO." in u_clause:
+                    unit_scale = 1e-6
+                elif ".KILO." in u_clause:
+                    unit_scale = 1000.0
+                else:
+                    unit_scale = 1.0
+            else:
+                unit_scale = 0.3048 if re.search(r"IFCCONVERSIONBASEDUNIT\s*\([^)]*FEET|FOOT", raw_txt, re.I) else 1.0
+        xs, ys, zs = [], [], []
+        for pm in re.finditer(r"IFCCARTESIANPOINT\s*\(\s*\(\s*([^)]+)\s*\)\s*\)", raw_txt, re.I):
+            parts = [p.strip() for p in pm.group(1).split(",") if p.strip()]
+            if len(parts) < 3:
+                continue
+            try:
+                x, y, z = float(parts[0]), float(parts[1]), float(parts[2])
+            except ValueError:
+                continue
+            xs.append(x); ys.append(y); zs.append(z)
+        if xs and ys:
+            dx_m = (max(xs) - min(xs)) * unit_scale
+            dy_m = (max(ys) - min(ys)) * unit_scale
+            dz_m = (max(zs) - min(zs)) * unit_scale
+            notes.append(f"{path}: ifc unit_scale={unit_scale}m/unit, span_m=({dx_m:.2f}, {dy_m:.2f}, {dz_m:.2f})")
+            if 0 < max(dx_m, dy_m) < 2.0 or max(dx_m, dy_m) > 20000.0:
+                errors.append(
+                    f"{path}: suspicious physical IFC extent ({dx_m:.3f}m x {dy_m:.3f}m) with unit_scale={unit_scale}m/unit (likely 1000x m vs mm unit mismatch)"
+                )
     else:
         notes.append(f"{path}: regular file ({size} bytes)")
     return errors, warns, notes
@@ -572,6 +752,9 @@ class ToolRegistry:
     self.touched_paths: list[str] = []
     self.baseline_files: dict[str, dict[str, int]] = {}
     self.snapshot_roots: list[str] = [session.workdir]
+    self.expected_deliverables: list[str] = extract_expected_deliverables(
+        session.instruction
+    )
 
   def full_tools(self) -> list[dict[str, Any]]:
     """返回求解/修复阶段可用的全量工具定义列表。"""
@@ -903,7 +1086,13 @@ class ToolRegistry:
       self, paths: list[str] | None = None
   ) -> dict[str, Any]:
     """在容器内运行零外部依赖确定性审计，返回结构化错误/警告/摘要结果。"""
-    targets = [self.path(p) for p in paths] if paths else await self.discover_modified_paths()
+    if paths:
+      targets = [self.path(p) for p in paths]
+    else:
+      targets = await self.discover_modified_paths()
+      for fp in self.expected_deliverables:
+        if fp not in targets:
+          targets.append(fp)
     if not targets:
       return {
           "targets": [],

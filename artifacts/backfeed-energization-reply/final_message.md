@@ -1,0 +1,18 @@
+Both findings are closed. The letter no longer tells the customer anything about our own record that the record does not say.
+
+**What changed**
+
+- **§1 "Where the record stands" — rewritten as one internally consistent provenance statement.** It now reads: the 07/24/2025 date *is Halbray's* — it comes from their 07/09/2025 letter; the permit carries a status phrase only, *"Booked by the permit holder with the Building Department,"* with no booking date and no expiration/void date; **"Our commissioning checklist for the site (CX-HB-03, Rev 0, 07/14/2025) does carry 'Booked for 07/24/2025' on its AHJ final-inspection line, but that entry is transcribed from your request and has not been verified against the Township; I am marking it in our record as applicant-reported and will confirm it with the Kelloway Township Building Department (G. Telford, Electrical Inspector)."** The false "repeats that phrase and nothing further" and "on nothing else I hold" constructions are gone (verified absent, count 0).
+- **Table 1, AHJ row — brought into line:** *"Booked only, on Halbray's report, for 07/24/2025. The permit carries no booking date; CX-HB-03 (07/14/2025) carries that date transcribed from the applicant and unverified with the Township. No inspection result and no final approval on file. This is the one open item."*
+- **`design_state.json`** gate `record_state` and the AHJ readiness row now record the same facts, so the document and the register cannot diverge (both tables are generated from the state file).
+- **OpenProject WP #47** description corrected on the same point: the permit "records the final inspection as booked only, with no booking date and no expiration/void date"; the 07/24/2025 date is Halbray-reported, **our CX-HB-03 carries it transcribed from the applicant and not verified with the Township, to be marked applicant-reported and confirmed with G. Telford**; and a utility-side step was added — *"Commissioning also corrects the CX-HB-03 AHJ entry to show the date as applicant-reported pending Township confirmation."* Action 1 and item 3 now read "the date is applicant-reported, not confirmed in the record."
+
+**Verification**
+
+- `verify_design.py`: **97 checks, 0 failures**, including new round-3 assertions that the letter (a) states accurately that CX-HB-03 carries "Booked for 07/24/2025", (b) identifies it as transcribed from the applicant, (c) marks it applicant-reported, (d) names the Building Department and inspector for verification, and (e) no longer contains the two contradicting phrases.
+- `check_deliverables`: DOCX OK — 110 paragraphs, 2 tables, 5 rendered pages, no orphaned cc block, no `None`/`NaN`/`Infinity`.
+- Citation re-confirmed against the checklist header: `Doc no. CX-HB-03 · Rev 0 · Date 07/14/2025 · Owner Commissioning, DER Program Office`.
+
+**Substantive answer unchanged:** no — 07/29/2025 cannot be confirmed at 07/14/2025. The single open item is Kelloway Township final approval under EP-25-0418 ("No permitted work shall be energized before final approval"): inspection on the date Halbray reports as booked (07/24/2025, to be confirmed with the Township), approval issued by the Township (G. Telford), delivery by close of business 07/25/2025 accepted direct from the Building Department or from Tamsworth as permit holder with Halbray copied.
+
+Deliverable: `/filesystem/Halbray_Backfeed_Reply.docx` (ref DER-PXA-2024-0002-BF, 14 July 2025).

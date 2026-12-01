@@ -1,0 +1,144 @@
+
+==============================================================================
+1. FREEBOARD AND CREST DIMENSIONING AS DRAWN
+==============================================================================
+100-yr WSEL  Z_WSE   = 2857.91 ft
+Spillway crest Z_CREST= 2858.50 ft
+Top of berm   Z_TOB   = 2859.20 ft
+freeboard WSEL->TOB           = 1.290000 ft   (sheet states 1.29 ft)
+crest above 100-yr WSEL       = 0.590000 ft  (detail states 0.71 ft; notes state 0.60 ft)
+head crest->top of berm       = 0.700000 ft  (notes state 0.70 ft)
+discrepancy detail vs computed= +0.120000 ft
+discrepancy notes  vs computed= +0.010000 ft
+incremental storage 2,857.91->2,858.50 (table) = 0.72 ac-ft  (possible origin of '0.71')
+
+==============================================================================
+2. STORAGE TABLE RECOMPUTATION (average end area)
+==============================================================================
+  elev   2851.00  area   29450 sf   cum  0.0000 ac-ft
+  elev   2852.00  area   32380 sf   cum  0.7097 ac-ft
+  elev   2853.00  area   35420 sf   cum  1.4879 ac-ft
+  elev   2854.00  area   38600 sf   cum  2.3376 ac-ft
+  elev   2855.00  area   41910 sf   cum  3.2617 ac-ft
+  elev   2856.00  area   45340 sf   cum  4.2632 ac-ft
+  elev   2857.00  area   48900 sf   cum  5.3449 ac-ft
+  elev   2857.91  area   52250 sf   cum  6.4015 ac-ft
+  elev   2858.50  area   54480 sf   cum  7.1243 ac-ft
+  elev   2859.20  area   57180 sf   cum  8.0215 ac-ft
+volume bottom->100-yr WSEL  = 6.4015 ac-ft  (allocation 6.4 ac-ft)
+volume bottom->crest        = 7.1243 ac-ft
+volume bottom->top of berm  = 8.0215 ac-ft
+storage crest->top of berm  = 0.8972 ac-ft
+bottom width 129.0 ft, bottom length 228.295 ft (from 29,450 sf)
+  area @ 2857.91 =  52257.1 sf
+  area @ 2858.50 =  54487.7 sf
+  area @ 2859.20 =  57191.9 sf
+  area @ 2859.70 =  59161.9 sf
+
+==============================================================================
+3. SPILLWAY CAPACITY AS DRAWN (20-ft broad-crested weir)
+==============================================================================
+  Cw=3.33: Q at h=0.70 ft =  39.005 cfs
+  Cw=3.00: Q at h=0.70 ft =  35.140 cfs
+  Cw=2.60: Q at h=0.70 ft =  30.454 cfs
+
+Spillway design overflow (outlet credited at crest) = 88.4 - 41.5 = 46.9 cfs
+  Cw=3.33: h required (outlet operating) = 0.7915 ft -> WSEL 2859.2915 -> overtop +0.0915 ft
+           h required (outlet blocked)   = 1.2078 ft -> WSEL 2859.7078 -> overtop +0.5078 ft
+  Cw=3.00: h required (outlet operating) = 0.8486 ft -> WSEL 2859.3486 -> overtop +0.1486 ft
+           h required (outlet blocked)   = 1.2948 ft -> WSEL 2859.7948 -> overtop +0.5948 ft
+  Cw=2.60: h required (outlet operating) = 0.9335 ft -> WSEL 2859.4335 -> overtop +0.2335 ft
+           h required (outlet blocked)   = 1.4244 ft -> WSEL 2859.9244 -> overtop +0.7244 ft
+
+Combined outflow capacity at top of berm (Cw=3.33) = 80.505 cfs  vs design peak inflow 88.4 cfs
+Weir length needed to pass 46.9 cfs at h=0.70 ft, Cw=3.33 = 24.0481 ft
+Weir length needed to pass 46.9 cfs at h=0.70 ft, Cw=2.60 = 30.8001 ft
+Weir length needed to pass 88.4  cfs at h=0.70 ft, Cw=3.33 = 45.3274 ft
+
+==============================================================================
+4. OUTLET RATING SLOPE ABOVE THE CREST (MDS App. D-2, two points)
+==============================================================================
+dQ/dZ between 2,857.91 and 2,858.50 = (41.5-27.9)/(2858.5-2857.91) = 23.0508 cfs/ft
+Stage at which outlet-weir combination passes 88.4 cfs, as drawn (L=20):
+  Cw=3.33: h=0.6209 ft -> WSEL 2859.1209 ft (tob 2859.20) -> -0.0791 ft
+  Cw=3.00: h=0.6550 ft -> WSEL 2859.1550 ft (tob 2859.20) -> -0.0450 ft
+  Cw=2.60: h=0.7035 ft -> WSEL 2859.2035 ft (tob 2859.20) -> +0.0035 ft
+
+==============================================================================
+5. DOWNSTREAM APRON AS DRAWN -- GEOMETRY
+==============================================================================
+drop crest->natural grade       = 5.5000 ft
+3H:1V exterior face horizontal  = 16.5000 ft
+3H:1V exterior face slope length= 17.3925 ft
+apron called out 15 ft x 20 ft; if 15 ft is along flow -> short of toe by 2.3925 ft
+if 15 ft is across flow -> narrower than 20-ft weir by 5.00 ft (2.50 ft each side)
+
+==============================================================================
+6. APRON / ENERGY DISSIPATION CHECK (as drawn, q based on 20-ft weir)
+==============================================================================
+
+  Weir length 20 ft:  q = 46.9/20 = 2.345000 cfs/ft
+    critical depth 0.55481 ft, Vc 4.2267 ft/s, energy above apron toe 6.3322 ft
+    FRICTIONLESS bound: arrival depth 0.11721 ft, V 20.0061 ft/s, Fr 10.298
+       sequent depth 1.64943 ft, jump length 9.8966 ft
+       required D50 (Isbash C=0.9) = 4.6502 ft = 55.80 in
+
+  Weir length 40 ft:  q = 46.9/40 = 1.172500 cfs/ft
+    critical depth 0.34951 ft, Vc 3.3547 ft/s, energy above apron toe 6.0243 ft
+    FRICTIONLESS bound: arrival depth 0.05983 ft, V 19.5987 ft/s, Fr 14.121
+       sequent depth 1.16516 ft, jump length 6.9909 ft
+       required D50 (Isbash C=0.9) = 4.4627 ft = 53.55 in
+  Manning normal depth on ACB chute, L=20: y=0.19988 ft, V=11.7319 ft/s
+  Manning normal depth on ACB chute, L=40: y=0.13187 ft, V=8.8911 ft/s
+
+==============================================================================
+7. PROPOSED REVISION -- 40-ft weir, top of berm 2,859.70 ft
+==============================================================================
+top of berm raised 0.50 ft to 2859.70; head crest->berm = 1.2000 ft
+static freeboard 100-yr WSEL -> top of berm = 1.7900 ft
+crest above 100-yr WSEL = 0.5900 ft (unchanged)
+  Cw=3.33: outlet operating h=0.4986 -> WSEL 2858.9986, fb 0.7014 ft
+           outlet blocked   h=0.7608 -> WSEL 2859.2608, fb 0.4392 ft
+           capacity at top of berm = 175.096 cfs
+  Cw=3.00: outlet operating h=0.5346 -> WSEL 2859.0346, fb 0.6654 ft
+           outlet blocked   h=0.8157 -> WSEL 2859.3157, fb 0.3843 ft
+           capacity at top of berm = 157.744 cfs
+  Cw=2.60: outlet operating h=0.5881 -> WSEL 2859.0881, fb 0.6119 ft
+           outlet blocked   h=0.8973 -> WSEL 2859.3973, fb 0.3027 ft
+           capacity at top of berm = 136.712 cfs
+
+unit discharge q = 46.9/40 = 1.172500 cfs/ft
+  critical depth 0.34951 ft; energy above toe 6.0243 ft
+  frictionless arrival: y=0.05983 ft, V=19.5987 ft/s, Fr=14.121, sequent y3=1.16516 ft, Lj=6.9909 ft
+  required D50 (Isbash) = 4.4627 ft = 53.55 in
+  chosen stilling basin length 20 ft = 2.86 x jump length
+  basin exit velocity at y3 = 1.0063 ft/s ; D50 required = 0.01177 ft
+  proposed ACB chute slope length 18 ft >= face 17.3925 ft? True
+  area @ 2,859.70 = 59161.9 sf ; vol 2,859.20->2,859.70 = 8.6892 ac-ft cumulative
+
+==============================================================================
+8. OUTFLOW SWALE CAPACITY (4-ft bottom, 4H:1V, n=0.035, S=0.75%)
+==============================================================================
+depth for 46.9 cfs = 1.42946 ft ; A = 13.8913 sf ; R = 0.8799 ft ; V = 3.3762 ft/s
+with 1.0 ft freeboard: depth 2.4295 ft, top width 23.4357 ft
+required D50 at V=3.3762 ft/s = 0.13244 ft = 1.589 in
+fall from spillway toe 2853.00 to outfall stub invert 2850.75 = 2.25 ft; at 0.75% needs 300.0 ft of swale
+
+==============================================================================
+9. EXISTING 30-in RCP OUTFALL STUB -- capacity at the fall shown on C-9
+==============================================================================
+30-in RCP: A = 4.9087 sf, R = 0.6250 ft; total fall 2,851.00->2,850.75 = 0.25 ft
+  length   50 ft -> S =  0.500% -> Q(full, n=0.013) =  29.003 cfs
+  length  100 ft -> S =  0.250% -> Q(full, n=0.013) =  20.509 cfs
+  length  150 ft -> S =  0.167% -> Q(full, n=0.013) =  16.745 cfs
+  length  200 ft -> S =  0.125% -> Q(full, n=0.013) =  14.502 cfs
+  length  250 ft -> S =  0.100% -> Q(full, n=0.013) =  12.971 cfs
+  length  300 ft -> S =  0.083% -> Q(full, n=0.013) =  11.841 cfs
+
+==============================================================================
+10. VERDICT SUMMARY
+==============================================================================
+AS DRAWN: capacity at top of berm (20-ft weir, Cw=3.33) = 80.51 cfs < peak inflow 88.4 cfs  -> FAIL
+AS DRAWN: required head for 46.9 cfs = 0.792 ft > 0.70 ft available -> FAIL
+AS DRAWN: apron 15 ft flow-length vs 3H:1V face 17.39 ft -> SHORT by 2.39 ft -> FAIL
+REVISED : 40-ft weir + berm 2,859.70 -> WSEL 2858.999, fb 0.701 ft -> PASS

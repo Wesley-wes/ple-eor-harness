@@ -1,0 +1,37 @@
+ftg     B    q_net  | own740   grp740   own746   grp746   | sN740   sI740   | Sc740   Sc746  
+----------------------------------------------------------------------------------------------------------------------
+F-C1    8.5  3590   | 762      44.7     388      91.1     | 807     807     | 4.95    3.15   
+F-C2    9.5  3720   | 942      63.9     491      129.7    | 1006    1006    | 5.94    3.96   
+F-C3    9.5  3635   | 921      63.1     479      127.9    | 984     984     | 5.83    3.88   
+F-C4    8.5  3495   | 742      43.0     378      87.5     | 785     785     | 4.84    3.07   
+F-C5    10.5 3650   | 1076     59.3     573      120.4    | 1135    1135    | 6.55    4.36   
+F-C6    10.5 3730   | 1100     90.9     586      182.4    | 1191    1191    | 6.80    4.75   
+F-C7    10.5 3555   | 1048     87.4     558      175.7    | 1136    1136    | 6.55    4.57   
+F-C8    10.5 3450   | 1017     53.6     542      109.1    | 1071    1071    | 6.25    4.13   
+F-C9    9.5  3660   | 927      43.7     483      88.9     | 971     971     | 5.77    3.68   
+F-C10   9.5  3570   | 904      63.9     471      129.6    | 968     968     | 5.76    3.85   
+F-C11   8.5  3540   | 751      62.5     383      127.1    | 814     814     | 4.99    3.33   
+F-C12   8.5  3480   | 739      38.5     376      79.3     | 777     777     | 4.80    3.01   
+----------------------------------------------------------------------------------------------------------------------
+Table 2 carried in the memo / design_state.json (El. 740.5):  [807, 1006, 984, 785, 1135, 1191, 1136, 1071, 971, 968, 814, 777]
+recomputed above                                  (El. 740.5):  [807, 1006, 984, 785, 1135, 1191, 1136, 1071, 971, 968, 814, 777]
+Table 2 carried in the memo / design_state.json (El. 746.0):  [479, 620, 607, 465, 694, 768, 734, 651, 572, 600, 510, 455]
+recomputed above                                  (El. 746.0):  [479, 620, 607, 465, 694, 768, 734, 651, 572, 600, 510, 455]
+
+max |round(Newmark) - table| over 24 values: 0 psf
+max |integration - Newmark| over 24 values : 0.0007 %
+dsigma range El. 740.5: 777-1191 psf ; Sc 4.80-6.80 in ; differential 2.00 in
+dsigma range El. 746.0: 455-768 psf ; Sc 3.01-4.75 in ; differential 1.74 in
+F-C6 single-footing centre influence factor, El. 740.5 (z/B=1.095): 0.295
+F-C6 single-footing centre influence factor, El. 746.0 (z/B=1.619): 0.157
+
+PASS all 24 tabulated dsigma values reproduced within 1 psf
+PASS two independent methods agree within 0.01 %
+PASS range El. 740.5 = 777-1191 psf
+PASS range El. 746.0 = 455-768 psf
+PASS Sc range El. 740.5 = 4.80-6.80 in
+PASS Sc range El. 746.0 = 3.01-4.75 in
+PASS differential El. 740.5 = 2.00 in
+PASS differential El. 746.0 = 1.74 in
+
+TABLE 2 FULLY REPRODUCED - ALL 24 VALUES

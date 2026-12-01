@@ -1,0 +1,26 @@
+**Revised final deliverable — `/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip`** (83,534 B, 5 flat entries, `check_deliverables` all OK). All eight defects were closed at source — `design_state.json` → builders → regenerated `.xlsx`/`.pdf`/`.md`, so every file now carries the same numbers.
+
+## Disposition of the defect register
+
+**1. Embed take-off reconciled (Δ $7,030 closed).** The Cost line was the stale item: `Cost!B26` was built from a per-panel count (197) while the `Piers.embeds` column, which the criteria require per pier ("embeds on that panel", 4.20 kip each per KRS-CN 2.1/2.3), sums to **235**. The take-off now reconciles exactly: `Cost!B26 = 235`, `D26 = $43,475`, **TOTAL = $253,767.92** — identical in the worksheet, `calculations.pdf` §10/§13, and `design_basis.md` §3. No other cost line changed and the total remains under the $310,000 OBD §4.7 cap.
+
+**2. Sheet 6 unit-shear statement corrected.** §6 now reports **674.5 plf** as "the largest of the *reported station* unit shears (all wall lines × 0.25/0.50/0.75 × 12 scenarios)", explicitly states that the element-wise maximum is a different, larger corner quantity that Criteria §9.7 says must not be used as the station value, and points to §9 for the per-zone element envelope. Table 6.1 (unchanged) tops out at 674.5 plf, consistent with `Diaphragm!D2:D217`.
+
+**3. Deck check (Criteria §7.2) now evidenced on both bases.** PDF Table 9.1 carries, per zone, *largest element unit shear in zone* and *D/C* (from the L2 analysis, all twelve scenarios), and §9 states the comparison in words: the eleven D22-36/7-4 zones reach **536.3 plf vs 842.6 plf (D/C 0.636)** and zone Z33 reaches **1087.7 plf vs 1268.1 plf (D/C 0.858)**; on the reported-station basis the largest value anywhere is **674.5 plf**, below the 842.6 plf capacity of every D22-36/7-4 zone. §14 acceptance row now quotes both bases.
+
+**4. OBD rows corrected.** The mis-indexed row citing OBD §4.5 (UFC tables) was **deleted**; the UFC Table 2-1 adoption remains registered against its true home, Criteria Rev 2 §2. The OBD §4.3 row was rewritten to the clause's actual binding content — *the north mechanical yard is screened by a screen wall that is part of the precast panel and extends above the roof deck* (screened / screen wall panels) — so that hard requirement is now registered rather than displaced by a roof-scan statement (the as-built/scan governances remain registered under Criteria §5.3 and SR-2026-118).
+
+**5. Criteria Risk Category row re-indexed** from clause `1` (Scope) to clause `2` (Governing code), matching where Risk Category III and the 2021 IBC / ASCE 7-16 basis are fixed.
+
+**6. IFC value cells are values, not units.** `TopElevationMm → 31 / 36 ft`; `StartStationMm → 0 / 240 ft`; `ThicknessMm → 203.2 / 254.0 mm`; `Pset_OpeningCommon.Provenance → 11 openings`; `WallLine → 6 lines`. No register row now carries a bare unit token in the value column (the last such row, Criteria §10.3, now reads `6 collector lines`).
+
+**7. Spec 01 33 00 rows restated to what the clauses say.** §1.5 → "one workbook, one worksheet per schedule, first row = the column headings" (value `1 workbook`); §1.7 → "both the transverse and the longitudinal direction are drawn and labelled" (value `2 directions`). No row now claims a requirement the clause does not contain.
+
+**8. `design_basis.md` §3 de-duplicated.** The duplicated/conditional pier-drift row is gone; a single row reads **0.029 in** against the h/400 = 0.84 in limit (computed, `max V_pier/k_pier`), and the embed row reads **235 at 4.20 kips = $43,475.00**, agreeing with the workbook.
+
+## Verified state after the fixes
+- Register: `Register`, **132 rows**, one document per row, ≤3 clauses and ≤5 numbers per row, no blank/placeholder values, no archived, superseded-revision or Hall-B citations, no clause string that does not occur in the cited document.
+- Cross-file consistency asserted programmatically: `Σ Piers.embeds` = `Cost` E1 quantity = MD and PDF embed counts = 235; `Σ Cost` = $253,767.92 in the worksheet, the PDF and the narrative; max reported station shear = 674.5 plf everywhere.
+- Unchanged and re-confirmed: q_h = 28.745 psf, Ke = 0.86704, q_p31 = 29.367, q_p36 = 30.306, ASD line loads exactly 0.6 × strength-level on 6 lines × 12 scenarios, 39,600 sf deck area, Z22 G′ = 37.49, capacities 842.6 / 1268.1 plf at ω_d = 2.35, 73 piers / 72 shear-wall rows / 216 station rows / 144 chord rows / 24 drift rows, element counts 396/1584/6336 and 240/273 (VE-1), max drift 0.4646 in ≤ 0.55 in, L2→L3 line-W reaction change 0.38 % ≤ 5 %, DXF 7 required layers populated with ASD face note, PDF 9 pp. 612×792 portrait.
+
+**One item remains explicitly limited (not a defect):** the VE-1 claim is stated strictly as the six published quantities of Criteria §9.8 — 240/273, 20.00 k, 10.00/10.00 k, 185.2 plf, 2.57 k, 0.1669 in — matched by this implementation with `np.round(x/H)` node snapping. No claim is made beyond those quantities, and no design value in the package depends on the verification example's residual.

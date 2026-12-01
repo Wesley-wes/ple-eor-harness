@@ -1,0 +1,552 @@
+{
+  "meta": {
+    "doc_title": "Response to Pre-Application Request — Feeder ALN-108",
+    "org_name": "ALLENIOM UTILITIES",
+    "org_unit": "DER Program Office  ·  Distribution Planning",
+    "org_address": "4200 Veldmere Boulevard, Halston, Alleron 01HA  ·  (612) 555-0100  ·  alleniom.com  ·  der.program@alleniom.com",
+    "date": "July 14, 2025",
+    "our_ref": "ALN-108-PA-2025-0702",
+    "their_ref": "Pre-Application Request dated 07/02/2025 — 3 MW project on Feeder ALN-108",
+    "addressee": [
+      "Mr. Peter Ashford",
+      "Director of Project Development",
+      "Northline Renewables LLC",
+      "1840 Ferngate Parkway, Suite 210",
+      "Halston, Alleron 02HA"
+    ],
+    "delivery": "By electronic mail to peter.ashford@northlinerenewables.com, with a copy by post",
+    "subject": "Feeder ALN-108 (Elderpine Substation, 13.2 kV) — Written response to the pre-application request for capacity confirmation for a 3 MW pure-generation project (Elderpine Solar I)",
+    "salutation": "Dear Mr. Ashford:",
+    "footer_left": "Alleniom Utilities — DER Program Office  ·  ALN-108 pre-application response  ·  07/14/2025",
+    "signature": {
+      "name": "June Halloway",
+      "title": "Distribution Planning Engineer",
+      "for_line": "for the DER Program Office, Alleniom Utilities",
+      "contact": "june.halloway@alleniom.com  ·  (612) 555-0105",
+      "cc": "Meera Vellanki, Manager — Interconnection Studies; Ivo Grantham, Manager — DER Planning Group; Harriet Ngoyi, Director — Regulatory Affairs; DER Program case file (work package 44)"
+    }
+  },
+  "capacity": {
+    "published_mw": 3.0,
+    "interim_study_mw": 1.8,
+    "current_available_mw": 0.8,
+    "requested_mw": 3.0,
+    "shortfall_mw": 2.2,
+    "derivation": [
+      [
+        "Published available capacity, Feeder ALN-108 — HCM-2024-Q2, published 05/15/2024",
+        "3.000 MW",
+        "Value of record on the published map. ALN-108 / Elderpine / 13.2 kV / pure generation / last planning study 04/2024."
+      ],
+      [
+        "Less queue entry PXA-2024-0231 — Grantwyck Solar LLC, Grantwyck ALN-108 Field Solar, 1.2 MW, queued 09/18/2024 (status: system impact study)",
+        "− 1.200 MW",
+        "Post-publication queue addition; the sole such entry identified in PLN-ALN-108-2024-10 (10/15/2024)."
+      ],
+      [
+        "Subtotal after the 10/15/2024 interim netting",
+        "1.800 MW",
+        "Interim figure stated in PLN-ALN-108-2024-10, section 4."
+      ],
+      [
+        "Less queue entry PXA-2025-0044 — Cindermere Renewables LLC, Cindermere Feeder Site A, 1.0 MW, queued 02/06/2025 (status: technical screening)",
+        "− 1.000 MW",
+        "Post-study queue addition recorded on the Active Queue Report as of 07/14/2025; not reflected in the 1.8 MW interim figure."
+      ],
+      [
+        "Currently available capacity, Feeder ALN-108, as of 07/14/2025",
+        "0.800 MW",
+        "3.000 − 1.200 − 1.000. Confirmed position stated in this response."
+      ],
+      [
+        "Requested project capacity (Elderpine Solar I, nameplate AC)",
+        "3.000 MW",
+        "Pre-application request dated 07/02/2025 (nameplate DC approximately 3.9 MW-DC)."
+      ],
+      [
+        "Excess of the request over currently available capacity",
+        "2.200 MW",
+        "3.000 − 0.800."
+      ]
+    ]
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "Thank you for your pre-application request dated July 2, 2025, received in the Program Office. You asked the Office for three things: written confirmation of currently available capacity on Feeder ALN-108 for a 3 MW pure-generation interconnection; any conditions, restrictions or upgrade indications identified by Distribution Planning that would apply to a project of that size at that location; and scheduling of a pre-application dialogue with Distribution Planning and the DER Program Office."
+    },
+    {
+      "type": "p",
+      "text": "This letter is the Program Office's written response to each of those three requests. It is prepared against the program records as they stand at July 14, 2025 — the published Hosting Capacity Map, the Distribution Planning study of record for this feeder, the Active and On-Hold Queue Reports of July 14, 2025, the withdrawal and hold registers, and this Office's case file for your request. Each determination below is stated with the basis relied on, and the call is made one way or the other. The table immediately below collects the three calls; sections 1 to 3 give the reasoning; section 4 records the map maintenance your request has exposed; Annexes B and C identify the records relied on and the Office's internal case record."
+    },
+    {
+      "type": "p",
+      "text": "You should know at the outset that the answer on capacity is not the answer you asked for. The 3.0 MW figure you relied on remains the value of record on the published map, but it is no longer a current statement of available capacity on Feeder ALN-108, and the Office cannot confirm 3.0 MW. Section 1 gives the figure and how it is derived."
+    },
+    {
+      "type": "h1",
+      "text": "Summary of determinations"
+    },
+    {
+      "type": "table",
+      "id": "determinations",
+      "header": [
+        "Request item",
+        "Determination — the call",
+        "Basis relied on (principal records)"
+      ],
+      "widths": [
+        1.35,
+        2.55,
+        3.1
+      ],
+      "rows": [
+        [
+          "1. Written confirmation of currently available capacity on Feeder ALN-108 for a 3 MW pure-generation interconnection",
+          "NOT CONFIRMED at 3.0 MW. Confirmed currently available capacity is 0.8 MW as of 07/14/2025. The 3.0 MW request exceeds available capacity by 2.2 MW.",
+          "HCM-2024-Q2, Title Block Applicability note and ALN-108 row (3.0 MW, published 05/15/2024); PLN-ALN-108-2024-10 Rev 1, sections 3–5 (1.2 MW netted to 1.8 MW; reissue required on further queue activity); Active Queue Report 07/14/2025 (PXA-2024-0231 1.2 MW queued 09/18/2024; PXA-2025-0044 1.0 MW queued 02/06/2025); On-Hold Queue Report and Withdrawal Notice Log 07/14/2025 (no relief)."
+        ],
+        [
+          "2. Known conditions, restrictions or upgrade indications applying to a 3 MW project at this location",
+          "No condition, restriction or upgrade indication specific to 3 MW can be confirmed: no feeder-level study of a project of that size exists on this feeder. The filing would be medium-scale (initial screening + system impact study), which determines any upgrades. The program requirements and utility-equipment schedule matters that attach in any case are listed at sections 2.3 and 2.4. Capacity is not reserved.",
+          "DIS-01 Rev 4, Table 3-1, Table 5-1, sections 3.1, 3.6, 6, 7; DPS-07 Rev 2, sections 4.2 and 5.5; TCS-02; CEL-2025-Q2 (published 04/30/2025); APUC Tariff sections 12.2(b), 12.3, 12.6; SIS Backlog Status 07/14/2025 (no ALN-108 study)."
+        ],
+        [
+          "3. Scheduling of a pre-application dialogue with Distribution Planning and the DER Program Office",
+          "CONVENED. Primary slot Tuesday, 07/29/2025, 10:00–11:30; alternate Tuesday, 08/05/2025, 10:00–11:30. Northline to confirm by 07/21/2025.",
+          "Request item 3; agenda at section 3 built on determinations 1 and 2."
+        ],
+        [
+          "Map maintenance implied by the request (Program Office action, no action required of Northline)",
+          "Priority refresh request to be made to Distribution Planning; PLN-ALN-108-2024-10 to be reissued or superseded; Feeder ALN-108 to be carried into the next quarterly refresh.",
+          "HCM-2024-Q2 Applicability note and published refresh-prioritisation criteria; PLN-ALN-108-2024-10 section 5; Regulatory Affairs tasking memo RA-2025-07-01, section 3.7."
+        ]
+      ]
+    },
+    {
+      "type": "h1",
+      "text": "1. Determination 1 — Currently available capacity (request item 1)"
+    },
+    {
+      "type": "callout",
+      "text": "CALL: The Program Office cannot confirm 3.0 MW of available capacity on Feeder ALN-108. As of 07/14/2025, the confirmed available capacity for a new pure-generation interconnection on Feeder ALN-108 is 0.8 MW. Your requested 3.0 MW nameplate exceeds that figure by 2.2 MW."
+    },
+    {
+      "type": "h2",
+      "text": "1.1  The rule the Office applied"
+    },
+    {
+      "type": "p",
+      "text": "The published Hosting Capacity Map states, in the Applicability note in its Title Block, that “[a] pre-application capacity response is prepared against the published value as adjusted for queue entries added since publication.” That is the method applied here. It is also the method Distribution Planning applied to this feeder in its interim update: PLN-ALN-108-2024-10 Rev 1, dated 10/15/2024, applies “a straight-line nameplate netting against the published available capacity” and states the interim result as 3.0 MW − 1.2 MW = 1.8 MW."
+    },
+    {
+      "type": "h2",
+      "text": "1.2  Derivation of the current figure"
+    },
+    {
+      "type": "table",
+      "id": "figures",
+      "header": [
+        "Component",
+        "Amount",
+        "Basis"
+      ],
+      "widths": [
+        2.95,
+        0.95,
+        3.1
+      ],
+      "align": [
+        "left",
+        "right",
+        "left"
+      ],
+      "rows": "from_state"
+    },
+    {
+      "type": "p",
+      "text": "The 0.8 MW figure is the published value of record adjusted once for each queue entry added to Feeder ALN-108 after publication, and adjusted again for the one queue entry added after the 10/15/2024 study. Each of those entries appears on the Active Queue Report as of 07/14/2025 and each remains active."
+    },
+    {
+      "type": "h2",
+      "text": "1.3  Why the published 3.0 MW figure does not answer your request"
+    },
+    {
+      "type": "p",
+      "text": "The 3.0 MW value on HCM-2024-Q2 was published on 05/15/2024 on the basis of a feeder-level planning study completed in 04/2024. It is therefore more than a year old and, by the map's own terms, does not reflect interconnection queue activity recorded after 05/15/2024. Two entries have been added to this feeder since publication:"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "PXA-2024-0231 — Grantwyck Solar LLC, Grantwyck ALN-108 Field Solar, 1.2 MW, queued 09/18/2024, now at system impact study. Distribution Planning identified this entry and netted it in the 10/15/2024 interim update.",
+        "PXA-2025-0044 — Cindermere Renewables LLC, Cindermere Feeder Site A, 1.0 MW, queued 02/06/2025, now at technical screening. This entry post-dates the interim update and is not reflected in its 1.8 MW figure."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The interim update anticipated exactly this. Section 4 of PLN-ALN-108-2024-10 states that “[a]ny subsequent queue additions, withdrawals, or reassignments affecting Feeder ALN-108 that post-date this study are not reflected in the figure above and will require Distribution Planning to reassess the interim position accordingly,” and section 5 directs that the document “should be reissued or superseded if any further queue activity on Feeder ALN-108 arises before the next quarterly map refresh.” The 02/06/2025 entry is that further queue activity. The reassessment is arithmetic: 3.0 − 1.2 − 1.0 = 0.8 MW."
+    },
+    {
+      "type": "h2",
+      "text": "1.4  Entries examined and deliberately not deducted"
+    },
+    {
+      "type": "p",
+      "text": "Two further ALN-108 projects appear on the Active Queue Report but are not deducted, because they pre-date publication of the map and are therefore already inside the 3.0 MW published baseline:"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "PXA-2023-0894 — Ravenford Data Services, Ravenford Campus Rooftop PV, 1.1 MW, queued 11/20/2023, status ISA executed.",
+        "PXA-2024-0091 — Fenwyn Industries Corp, Fenwyn Facility 3 Array, 690 kW, queued 04/03/2024, status construction."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "That treatment is consistent with section 3 of PLN-ALN-108-2024-10, which records that, apart from the 09/18/2024 entry, “[n]o other pending applications, executed interconnection service agreements, or in-service DER additions on Feeder ALN-108 have been identified since publication of HCM-2024-Q2 that would materially alter the baseline figure or the interim netted position stated below.” Deducting these two projects as well would double-count them against a baseline that already contains them, and has not been done. The published value of record is a netted figure, not a gross one."
+    },
+    {
+      "type": "h2",
+      "text": "1.5  Nothing on the record relieves the deduction"
+    },
+    {
+      "type": "p",
+      "text": "The Office checked the two registers that could restore headroom. No project on Feeder ALN-108 appears on the On-Hold Queue Report as of 07/14/2025, so none of the four ALN-108 entries is suspended out of the active population. The Withdrawal Notice Log (Rev 2025.28, as of 07/14/2025) records no Notice of Impending Withdrawal or Cancellation for any ALN-108 project, so no deemed-withdrawal relief under APUC Tariff §12.4 is in prospect. If either position changes — a withdrawal, or a final capacity change following study or agreement negotiation on either post-publication entry — the figure in this letter will change with it, and the Office will confirm the revised position on request."
+    },
+    {
+      "type": "h2",
+      "text": "1.6  What is confirmed and what is not"
+    },
+    {
+      "type": "p",
+      "text": "Confirmed: 0.8 MW of available capacity on Feeder ALN-108 for a new pure-generation interconnection as of 07/14/2025, derived as shown in section 1.2. Not confirmed: 3.0 MW, and more generally any figure taken from the 05/15/2024 published value without adjustment for the queue entries recorded after that date. Your request states that project capacity was scoped at 3.0 MW “so as to sit at, rather than above, the published available figure”. On the current record a 3.0 MW project would sit 2.2 MW above the available figure, not at it."
+    },
+    {
+      "type": "h1",
+      "text": "2. Determination 2 — Conditions, restrictions and upgrade indications (request item 2)"
+    },
+    {
+      "type": "callout",
+      "text": "CALL: No condition, restriction or upgrade indication specific to a 3 MW project can be confirmed from the current record, because no feeder-level study of a proposed project of that size appears in the Office's study record for Feeder ALN-108. A 3 MW filing would be a medium-scale application requiring initial screening and a system impact study, and that study — not this letter — determines any network upgrades. The Office neither identifies a bar to a 3 MW application nor represents that 3 MW can be accommodated. The program requirements and utility-equipment schedule matters listed at sections 2.3 and 2.4 attach in any case."
+    },
+    {
+      "type": "h2",
+      "text": "2.1  Classification and review path"
+    },
+    {
+      "type": "p",
+      "text": "At 3 MW nameplate AC the project is medium-scale DER (1 MW – 5 MW) under DIS-01 Rev 4, Table 3-1, and under APUC Tariff §12.2(b). The review path for that class is initial screening followed by a system impact study, and the protective-equipment reference is DIS-01 Table 5-1, Category 3. Classification is determined on the aggregate nameplate AC rating at the point of common coupling (DIS-01 §3.1), so the filed 3 MW-AC governs; the associated 3.9 MW-DC array rating does not alter the class."
+    },
+    {
+      "type": "h2",
+      "text": "2.2  Upgrade indications"
+    },
+    {
+      "type": "p",
+      "text": "There are no upgrade indications on record for a 3 MW project on Feeder ALN-108. The Office's study record contains no feeder-level study of this feeder at that size: the 10/15/2024 document is a netting exercise against the published value, not a study of a proposed project, and the System Impact Study Backlog Status report as of 07/14/2025 carries no ALN-108 study. A 3 MW application would be studied on its own facts. That study would test thermal, voltage, protection and, as relevant, stability performance against the feeder's recorded load and existing DER, and it may conclude that the feeder can accept less than the requested capacity, that network upgrades are required, or both. The interim update says the same in its own terms: a full re-study “may yield a different available capacity value on Feeder ALN-108 depending on updated load recordings, revised existing-DER accounting, and the outcome of thermal, voltage, and protection screens as re-run against current data.”"
+    },
+    {
+      "type": "h2",
+      "text": "2.3  Program requirements that will attach in any case"
+    },
+    {
+      "type": "table",
+      "id": "standards",
+      "header": [
+        "Requirement",
+        "Governing document",
+        "What it means for this project"
+      ],
+      "widths": [
+        1.55,
+        1.6,
+        3.85
+      ],
+      "rows": [
+        [
+          "Medium-scale classification and review path",
+          "DIS-01 Rev 4, Table 3-1; APUC Tariff §12.2(b)",
+          "Initial screening plus system impact study; Table 5-1 Category 3 protective equipment."
+        ],
+        [
+          "Utility-owned point-of-interconnection recloser",
+          "DPS-07 Rev 2, §4.2 (“no exceptions are specified”)",
+          "Recloser, control cabinet, current and voltage transformers and control power owned, installed, maintained and operated by Alleniom, rated per the feeder-specific settings sheet; 50/51, 50N/51N, 27/59, 81U/81O, 25, 32 and 79 functions; visible break and padlockable lockout; 24/7 crew access on the utility side (§§5–6). Settings issued in writing by Distribution Protection Engineering (§5.5)."
+        ],
+        [
+          "Directional-power element at pure-generation sites",
+          "DIS-01 Rev 4, Table 5-1 note 3; DPS-07 Rev 2, §4.2 item 3",
+          "ANSI 32 element on the POI recloser: set to the recognized limit and tripping on violation where a controlled operating limit is recognized under DIS-01 §3.6, and otherwise available as an export-limit enforcement or reverse-power backstop as directed by the site's engineering determination."
+        ],
+        [
+          "Telemetry and communications",
+          "TCS-02; DIS-01 Rev 4, §6",
+          "Utility-owned RTU with DNP3 SCADA telemetry (analog updates no longer than 4 s, integrity polls no less frequently than 60 s, quality flags on every value). Live telemetry to the system operations centre is a condition of permission to operate. The equipment is utility-owned, so installation is scheduled by Alleniom."
+        ],
+        [
+          "Certified equipment",
+          "CEL-2025-Q2 (published 04/30/2025; listing basis UL 1741-SB and UL 3141); DIS-01 Rev 4, §2",
+          "Inverters and power-control equipment must appear on the current Certified Equipment List; confirmation forms part of application review."
+        ],
+        [
+          "Metering",
+          "DIS-01 Rev 4, Table 5-1",
+          "Bidirectional revenue meter at the point of interconnection."
+        ],
+        [
+          "Controlled capacity below nameplate",
+          "DIS-01 Rev 4, §3.6",
+          "A limit below nameplate is recognized only with a valid UL 1741 / UL 3141 power-control-system certification plus an approved Control Narrative. The filing at 3 MW-AC against approximately 3.9 MW-DC already states an AC limit; any reduction below 3 MW-AC would need those two documents to be recognized for program-scope and study purposes."
+        ],
+        [
+          "Agreement and permission to operate",
+          "APUC Tariff §12.6; DIS-01 Rev 4, §7",
+          "Service commences only on an executed Interconnection Service Agreement and written Permission to Operate. Post-execution changes to capacity or point of interconnection cannot be made by amendment; they require withdrawal and re-application with a new queue position."
+        ],
+        [
+          "Per-site engineering determinations",
+          "ERP-9, §3 and Form ER-11",
+          "Where the standard's tabular defaults do not fit the site configuration (for example a load/generation-decoupling arrangement), the requirements are fixed by referral determination, not in the queue."
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "2.4  Utility equipment and schedule"
+    },
+    {
+      "type": "p",
+      "text": "The POI recloser and the telemetry RTU required at a Category 3 medium-scale site are utility-owned, supply-limited equipment. The two approved suppliers currently quote approximately eight months from purchase-order acknowledgement to delivery to the Halston staging yard, the only scheduled deliveries are 08/2025 (two complete site sets) and 03/2026 (an aggregated shipment), and allocation of that equipment among projects follows the criticality factors of OG-17 rather than queue order (APUC Tariff §12.7 scope note; DPS-07 Rev 2 §4.2; DIS-01 §6; TCS-02 §5; Supplier Lead-Time Report SCADA-EQP-2025-06, as of 06/30/2025). This is a schedule consideration for your Q4 2026 target, not a capacity condition, and it does not alter the figures in section 1."
+    },
+    {
+      "type": "h2",
+      "text": "2.5  This response does not reserve capacity"
+    },
+    {
+      "type": "p",
+      "text": "This response is advisory and does not reserve capacity. Under APUC Tariff §12.3 a queue position is established only on the date the Company determines a complete application to be complete. Available capacity can be taken by applications that reach a complete filing ahead of yours, and the 0.8 MW position stated here can move in either direction as the two post-publication entries on this feeder are studied, negotiated, withdrawn or built. It should not be treated as a firm number for financing, procurement or equipment ordering."
+    },
+    {
+      "type": "h1",
+      "text": "3. Determination 3 — Pre-application dialogue (request item 3)"
+    },
+    {
+      "type": "callout",
+      "text": "CALL: The dialogue will be convened. The Program Office offers Tuesday, 07/29/2025, 10:00–11:30 as the primary slot, with Tuesday, 08/05/2025, 10:00–11:30 held as the alternate. Please confirm your preferred slot by 07/21/2025."
+    },
+    {
+      "type": "p",
+      "text": "Attendance: June Halloway (Distribution Planning — feeder studies and hosting capacity), Meera Vellanki (Interconnection Studies — queue administration, screening and study assignment) and Ivo Grantham (DER Planning Group — system impact studies). Please include your project engineer alongside yourself. Venue: 4200 Veldmere Boulevard, Halston, or remote attendance at your preference; a dial-in will issue with the confirmation."
+    },
+    {
+      "type": "p",
+      "text": "Proposed agenda:"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "Reconciliation of the ALN-108 capacity record — 3.0 MW published, 1.8 MW interim, 0.8 MW current — and the queue entries behind each movement.",
+        "Queue position, complete-application requirements, and what a complete filing must contain (APUC Tariff §12.3).",
+        "Study path, sequence and timeline for a 3 MW medium-scale application, including the point at which any upgrades would be identified and how their cost is allocated (DIS-01 Rev 4, Table 3-1).",
+        "Point of interconnection, protection (POI recloser, ANSI 32 element) and telemetry scope, so that your site engineering proceeds on a correct basis (DPS-07 Rev 2, §4.2; TCS-02).",
+        "Project sizing — the options in section 5 of this letter and their consequences."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The steps the Office asks of you before a formal application are therefore: confirm the meeting; settle the capacity at which you intend to file, on the corrected record rather than the published figure; and file a complete application (site plan, one-line diagram, equipment schedule identifying CEL-2025-Q2 models, protection and telemetry arrangement, and the point of interconnection). A complete filing is what fixes your queue position. If you decide to file at 3 MW notwithstanding the 0.8 MW position, you may do so; the application will be processed in queue order like any other and the study will determine the outcome."
+    },
+    {
+      "type": "h1",
+      "text": "4. What the request has identified about the published map"
+    },
+    {
+      "type": "callout",
+      "text": "CALL: The request has exposed a maintenance gap on the published map for this feeder, and the Office has referred it for correction. Feeder ALN-108 will be carried into the next quarterly refresh, and the 10/15/2024 interim study will be reissued or superseded so that the working figure and the published figure agree."
+    },
+    {
+      "type": "p",
+      "text": "The gap is this. HCM-2024-Q2 remains, under its own terms and under section 4 of PLN-ALN-108-2024-10, the published record, and its ALN-108 entry still reads 3.0 MW; the working interim figure of 1.8 MW has in turn been overtaken. An applicant reading the published map today would be working from a figure 2.2 MW higher than the feeder can support. The map's Applicability note places the burden on the reader to consult Distribution Planning before sizing, and your request did exactly that; but a published value two queue entries out of date is a maintenance problem on our side, not a sizing error on yours."
+    },
+    {
+      "type": "p",
+      "text": "The Office has therefore logged two follow-up actions against this case in its tracking system: (i) a written priority refresh request to Distribution Planning under the map's published refresh-prioritisation criteria — earliest pending application date first, then the capacity requested relative to the currently published available figure, then DER-category weighting, under which pure-generation queue entries weigh more heavily against feeder headroom than net-metering entries at equivalent nameplate — requiring that Feeder ALN-108 be re-studied and carried into the next quarterly refresh, consistent with Regulatory Affairs' standing instruction that no hosting-capacity figure is communicated externally until its currency has been confirmed (RA-2025-07-01, §3.7); and (ii) reissue or supersession of PLN-ALN-108-2024-10, as that document's own section 5 requires once further queue activity arises."
+    },
+    {
+      "type": "p",
+      "text": "Until the map is republished, 3.0 MW remains the published value of record for Feeder ALN-108, and 0.8 MW is the confirmed current position as of 07/14/2025. Where the two differ, the figure in this letter is the one to size against."
+    },
+    {
+      "type": "h1",
+      "text": "5. Options open to Northline"
+    },
+    {
+      "type": "p",
+      "text": "Two courses are open, and the choice is yours:"
+    },
+    {
+      "type": "bullets",
+      "items": [
+        "(a) Size the project within the confirmed available capacity. A filing at or below 0.8 MW AC stays inside current headroom on this feeder. It remains subject to initial screening plus supplemental review under SRP-3, and at that size the filing would be commercial small-scale (Table 5-1, Category 2), where the POI recloser is not required but the TCS-02 RTU still is because the facility is above 500 kW. That is not a guaranteed approval, but it does not require headroom the feeder does not have.",
+        "(b) File at 3 MW and let the study decide. The application would be processed in queue order and studied as a medium-scale project. The study may support 3 MW, may support less, and may identify upgrades. On the present record you should not assume that 3 MW is achievable at this location, and you should allow for study time and potential upgrade cost against your Q4 2026 in-service target.",
+        "A capacity between 0.8 MW and 3 MW is available in principle but not as a confirmed figure: any figure above 0.8 MW requires the study to establish the headroom, and the Office cannot indicate in advance where between those values the feeder's limit lies."
+      ]
+    },
+    {
+      "type": "h1",
+      "text": "6. Limitations of this response"
+    },
+    {
+      "type": "p",
+      "text": "This letter is issued under the pre-application process. It is not an interconnection service agreement, it does not create an obligation to interconnect, it does not reserve capacity and it does not determine the outcome of any application. The capacity figure is stated as of 07/14/2025 against the records identified in Annex B and will change if the queue, the load record, the existing-DER record or the feeder configuration changes. The statements in section 2 are statements of the program requirements in force and of the study path that would apply; they are not study results for your project. Where this letter and an executed agreement differ, the agreement governs."
+    },
+    {
+      "type": "p",
+      "text": "If any record identified in Annex B is not what you hold, please tell us before the dialogue so that the difference can be resolved on the documents."
+    },
+    {
+      "type": "p",
+      "text": "The Office recognises that this is not the confirmation you sought, and that 0.8 MW is a materially different position from the 3.0 MW shown on the published map. We would rather give you the accurate figure now, before further engineering spend is committed or an application is filed at a capacity the feeder cannot currently support, than confirm a number we could not defend at study. We look forward to the dialogue on 07/29/2025."
+    }
+  ],
+  "annex_b": {
+    "title": "Annex B — Records relied on",
+    "intro": "The determinations in this letter rest on the following records, each of which was current at 07/14/2025 unless otherwise stated.",
+    "header": [
+      "#",
+      "Record",
+      "Date / status",
+      "What it establishes"
+    ],
+    "widths": [
+      0.35,
+      2.05,
+      1.35,
+      3.25
+    ],
+    "rows": [
+      [
+        "1",
+        "Pre-application request, Northline Renewables LLC (3 pp.)",
+        "07/02/2025; received in the program inbox",
+        "The three requests answered here; the 3.9 MW-DC / approximately 3 MW-AC sizing; reliance on the 05/15/2024 published map."
+      ],
+      [
+        "2",
+        "Feeder Hosting Capacity Map export HCM-2024-Q2 Rev 1, Alleniom Utilities — Distribution Planning (Title Block and Feeder Capacity tabs)",
+        "Published 05/15/2024; current published record",
+        "ALN-108 / Elderpine / 13.2 kV / 3.0 MW / pure generation / last planning study 04/2024; the Applicability note fixing the response method; the refresh-prioritisation criteria."
+      ],
+      [
+        "3",
+        "PLN-ALN-108-2024-10 Rev 1, Feeder ALN-108 Planning Study — Post-Publication Update Q3 2024",
+        "10/15/2024; interim, requires reissue on further queue activity",
+        "The 09/18/2024 1.2 MW queue entry; the interim 1.8 MW netting; the stated limitations; the direction that the study be reissued if further queue activity arises."
+      ],
+      [
+        "4",
+        "Active Queue Report (ICQ export), Alleniom Utilities — DER Program Office",
+        "As of 07/14/2025",
+        "The four Feeder ALN-108 rows, their capacities, queue dates and statuses used in the derivation at section 1.2."
+      ],
+      [
+        "5",
+        "On-Hold Queue Report (ICQ export)",
+        "As of 07/14/2025",
+        "No Feeder ALN-108 project is on hold; none of the four entries is suspended out of the active population."
+      ],
+      [
+        "6",
+        "Withdrawal Notice Log, ICQ-WNL-STANDING Rev 2025.28",
+        "As of 07/14/2025",
+        "Twelve Notices of Impending Withdrawal or Cancellation appear on the register as of 07/14/2025, none of them for a Feeder ALN-108 project; the Tariff §12.4 relief path is therefore inapplicable to this feeder."
+      ],
+      [
+        "7",
+        "System Impact Study Backlog Status, DPG-SIS-BL-2025-07 Rev 1",
+        "As of 07/14/2025",
+        "No Feeder ALN-108 study is in the system impact study backlog; basis for the statement that no feeder-level study of a 3 MW project exists."
+      ],
+      [
+        "8",
+        "APUC Tariff, Volume III §12 — Interconnection Provisions",
+        "Effective 03/01/2024; in force",
+        "Classification (§12.2), queue position on a complete application (§12.3), deemed withdrawal (§12.4), ISA and permission to operate (§12.6)."
+      ],
+      [
+        "9",
+        "DIS-01 Rev 4 — Alleniom DER Interconnection Standard",
+        "Effective 03/01/2024; in force",
+        "Classification and review path (Table 3-1), Category 3 protective equipment (Table 5-1), controlled-capacity recognition (§3.6), telemetry (§6), post-execution changes (§7)."
+      ],
+      [
+        "10",
+        "DPS-07 Rev 2 — Distribution Protection Standard",
+        "Effective 09/15/2023; in force",
+        "The utility-owned POI recloser requirement and its functional elements (§4.2); settings governance (§5.5)."
+      ],
+      [
+        "11",
+        "TCS-02 — Telemetry & Communications Standard",
+        "Effective 06/01/2021; in force",
+        "Utility RTU, DNP3 SCADA telemetry and refresh rates; live telemetry as a condition of permission to operate."
+      ],
+      [
+        "12",
+        "CEL-2025-Q2 — Certified Equipment List",
+        "Published 04/30/2025; current",
+        "Certified inverter and power-control equipment; listing basis UL 1741-SB and UL 3141."
+      ],
+      [
+        "13",
+        "Regulatory Affairs tasking memo RA-2025-07-01 (DER backlog review), §3.7",
+        "07/01/2025; in force",
+        "Hosting-capacity figures are to be confirmed for currency before external communication; a priority refresh is to be requested from Distribution Planning under the published prioritisation criteria."
+      ],
+      [
+        "14",
+        "DER Program Office case file — work package 44, project “DER Program Backlog Review”",
+        "Opened 07/02/2025; closed 07/14/2025",
+        "The case record of this determination and of the two follow-ups logged against it (work packages 47 and 48)."
+      ]
+    ]
+  },
+  "annex_c": {
+    "title": "Annex C — Program Office case record (internal file copy)",
+    "intro": "This annex is the Office's internal record of the disposition. It is not part of the response to the applicant and is included in the file copy only.",
+    "fields": [
+      [
+        "Case",
+        "Work package 44 — “Respond to the Feeder ALN-108 pre-application request”, project “DER Program Backlog Review”; assignee June Halloway; due 08/15/2025."
+      ],
+      [
+        "Call recorded",
+        "07/14/2025 — 3.0 MW not confirmed; 0.8 MW currently available; 2.2 MW excess over available capacity."
+      ],
+      [
+        "Case note posted",
+        "07/14/2025 — the call, the five-part basis — published value of record; interim 1.8 MW netting; the 02/06/2025 1.0 MW queue addition; the pre-publication entries not deducted; the hold and withdrawal registers checked) and the note on tracker scheduling of the two follow-ups are recorded in notes posted to the case activity log, the tracker acknowledging each posting at the time of entry, and the same disposition is carried in the case description above, which remains re-readable."
+      ],
+      [
+        "Completeness check of the queue record",
+        "The Active Queue export as of 07/14/2025 carries 380 rows, equal to the Totals-tab count of 380 active applications. No Feeder ALN-108 project appears on the On-Hold export (140 on-hold rows), in the System Impact Study Backlog Status (44 study rows, DPG-SIS-BL-2025-07 Rev 1) or in the Withdrawal Notice Log (ICQ-WNL-STANDING Rev 2025.28, 12 notices on the register); the Totals tab reports 62 past-study-timeline projects as a separate metric without listing them. The four ALN-108 entries in the active export are therefore treated as the complete queue population for this feeder."
+      ],
+      [
+        "Follow-up logged (map maintenance)",
+        "Work package 47 — “Request priority hosting-capacity refresh for Feeder ALN-108 and reissue PLN-ALN-108-2024-10”, priority High, assignee June Halloway, related to this case as “follows” on 07/14/2025. The tracker sequences related follow-ups after the parent case's 08/15/2025 program date and therefore shows a start of 08/18/2025 and a finish of 09/01/2025; those are tracker dates only, and the refresh request is to be issued immediately, ahead of the 08/15/2025 League response. Basis: RA-2025-07-01 §3.7 and PLN-ALN-108-2024-10 §5."
+      ],
+      [
+        "Follow-up logged (dialogue)",
+        "Work package 48 — “Convene Feeder ALN-108 pre-application dialogue with Northline Renewables”, priority Normal, assignee June Halloway, related to this case as “follows” on 07/14/2025 (tracker start 08/18/2025, finish 08/25/2025, for the same sequencing reason). The substantive commitment is the dialogue offered for 07/29/2025 with Northline confirmation requested by 07/21/2025; WP 48 is the record in which the meeting outcome is captured."
+      ],
+      [
+        "Case status",
+        "Closed, 100 per cent complete, 07/14/2025."
+      ],
+      [
+        "Response filed",
+        "Document store: /DER_Program/Correspondence/ALN-108_PreApplication_Response.docx. File copy: /filesystem/ALN-108_PreApplication_Response.docx."
+      ]
+    ]
+  }
+}

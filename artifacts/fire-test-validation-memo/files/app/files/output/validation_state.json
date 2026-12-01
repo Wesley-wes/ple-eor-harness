@@ -1,0 +1,343 @@
+{
+  "run": {
+    "file": "Projects/CFDME-2025-041_Ocotillo_WUI/Validation/E119_companion_sim_results.csv",
+    "n_rows": 181,
+    "t_start_min": 0.0,
+    "t_end_min": 180.0,
+    "geometry": "OAS-WUI-01_revC"
+  },
+  "ambient_C": 21.0,
+  "exposure": {
+    "table_F": [
+      [
+        0,
+        68
+      ],
+      [
+        5,
+        1000
+      ],
+      [
+        10,
+        1300
+      ],
+      [
+        15,
+        1399
+      ],
+      [
+        20,
+        1462
+      ],
+      [
+        30,
+        1550
+      ],
+      [
+        45,
+        1638
+      ],
+      [
+        60,
+        1700
+      ],
+      [
+        90,
+        1806
+      ],
+      [
+        120,
+        1883
+      ],
+      [
+        150,
+        1940
+      ],
+      [
+        180,
+        1985
+      ]
+    ],
+    "rows": [
+      {
+        "t_min": 5,
+        "std_C": 537.8,
+        "run_C": 569.5,
+        "dev_C": 31.7,
+        "dev_pct": 5.9
+      },
+      {
+        "t_min": 10,
+        "std_C": 704.4,
+        "run_C": 681.3,
+        "dev_C": -23.1,
+        "dev_pct": -3.3
+      },
+      {
+        "t_min": 15,
+        "std_C": 759.4,
+        "run_C": 743.8,
+        "dev_C": -15.6,
+        "dev_pct": -2.1
+      },
+      {
+        "t_min": 20,
+        "std_C": 794.4,
+        "run_C": 785.6,
+        "dev_C": -8.8,
+        "dev_pct": -1.1
+      },
+      {
+        "t_min": 30,
+        "std_C": 843.3,
+        "run_C": 840.3,
+        "dev_C": -3.0,
+        "dev_pct": -0.4
+      },
+      {
+        "t_min": 45,
+        "std_C": 892.2,
+        "run_C": 890.6,
+        "dev_C": -1.6,
+        "dev_pct": -0.2
+      },
+      {
+        "t_min": 60,
+        "std_C": 926.7,
+        "run_C": 924.6,
+        "dev_C": -2.1,
+        "dev_pct": -0.2
+      },
+      {
+        "t_min": 90,
+        "std_C": 985.6,
+        "run_C": 972.5,
+        "dev_C": -13.1,
+        "dev_pct": -1.3
+      },
+      {
+        "t_min": 120,
+        "std_C": 1028.3,
+        "run_C": 1008.5,
+        "dev_C": -19.8,
+        "dev_pct": -1.9
+      },
+      {
+        "t_min": 150,
+        "std_C": 1060.0,
+        "run_C": 1038.6,
+        "dev_C": -21.4,
+        "dev_pct": -2.0
+      },
+      {
+        "t_min": 180,
+        "std_C": 1085.0,
+        "run_C": 1065.1,
+        "dev_C": -19.9,
+        "dev_pct": -1.8
+      }
+    ],
+    "worst": {
+      "t_min": 5,
+      "std_C": 537.8,
+      "run_C": 569.5,
+      "dev_C": 31.7,
+      "dev_pct": 5.9
+    },
+    "worst_pos": {
+      "t_min": 5,
+      "std_C": 537.8,
+      "run_C": 569.5,
+      "dev_C": 31.7,
+      "dev_pct": 5.9
+    },
+    "worst_neg": {
+      "t_min": 10,
+      "std_C": 704.4,
+      "run_C": 681.3,
+      "dev_C": -23.1,
+      "dev_pct": -3.3
+    },
+    "eq_rows": [
+      {
+        "t_min": 5,
+        "std_C": 576.4,
+        "run_C": 569.5,
+        "dev_C": -6.9,
+        "dev_pct": -1.2
+      },
+      {
+        "t_min": 10,
+        "std_C": 678.4,
+        "run_C": 681.3,
+        "dev_C": 2.9,
+        "dev_pct": 0.4
+      },
+      {
+        "t_min": 15,
+        "std_C": 738.6,
+        "run_C": 743.8,
+        "dev_C": 5.2,
+        "dev_pct": 0.7
+      },
+      {
+        "t_min": 20,
+        "std_C": 781.4,
+        "run_C": 785.6,
+        "dev_C": 4.2,
+        "dev_pct": 0.5
+      },
+      {
+        "t_min": 30,
+        "std_C": 841.8,
+        "run_C": 840.3,
+        "dev_C": -1.5,
+        "dev_pct": -0.2
+      },
+      {
+        "t_min": 45,
+        "std_C": 902.3,
+        "run_C": 890.6,
+        "dev_C": -11.7,
+        "dev_pct": -1.3
+      },
+      {
+        "t_min": 60,
+        "std_C": 945.3,
+        "run_C": 924.6,
+        "dev_C": -20.7,
+        "dev_pct": -2.2
+      },
+      {
+        "t_min": 90,
+        "std_C": 1006.0,
+        "run_C": 972.5,
+        "dev_C": -33.5,
+        "dev_pct": -3.3
+      },
+      {
+        "t_min": 120,
+        "std_C": 1049.0,
+        "run_C": 1008.5,
+        "dev_C": -40.5,
+        "dev_pct": -3.9
+      },
+      {
+        "t_min": 150,
+        "std_C": 1082.4,
+        "run_C": 1038.6,
+        "dev_C": -43.8,
+        "dev_pct": -4.1
+      },
+      {
+        "t_min": 180,
+        "std_C": 1109.7,
+        "run_C": 1065.1,
+        "dev_C": -44.6,
+        "dev_pct": -4.0
+      }
+    ],
+    "eq_worst": {
+      "t_min": 180,
+      "std_C": 1109.7,
+      "run_C": 1065.1,
+      "dev_C": -44.6,
+      "dev_pct": -4.0
+    },
+    "eq_5": {
+      "t_min": 5,
+      "std_C": 576.4,
+      "run_C": 569.5,
+      "dev_C": -6.9,
+      "dev_pct": -1.2
+    },
+    "eq_60": {
+      "t_min": 60,
+      "std_C": 945.3,
+      "run_C": 924.6,
+      "dev_C": -20.7,
+      "dev_pct": -2.2
+    },
+    "rad_gap_to_governance_pct": -2.8,
+    "rad_gap_full_pct": -4.0,
+    "verified": false
+  },
+  "criteria": {
+    "single_point_rise_C": 181.0,
+    "single_point_abs_C": 202.0,
+    "average_rise_C": 139.0,
+    "average_abs_C": 160.0
+  },
+  "crossings": {
+    "single_point_exact_min": 130.9375,
+    "single_point_min": 131,
+    "average_exact_min": 176.1,
+    "average_min": 176,
+    "naive_single_point_min": 117.625,
+    "naive_average_min": 155.9090909090909,
+    "governing_criterion": "single-point (earlier of the two)"
+  },
+  "test": {
+    "D_min": 118.0,
+    "single_point_min": 118.0,
+    "average_min": 163.0,
+    "mean_at_governance_rise_C": 96.0,
+    "excess_at_governance_C": 85.0,
+    "separation_min": 45.0
+  },
+  "run_governance": {
+    "mean_rise_at_governance_C": 89.83125000000001,
+    "mean_rise_at_governance_C_1dp": 89.8,
+    "excess_at_governance_C": 91.16874999999999,
+    "excess_at_governance_C_1dp": 91.2,
+    "separation_exact_min": 45.162499999999994,
+    "separation_min": 45,
+    "lag_min": 13
+  },
+  "comparisons": {
+    "separation_test_min": 45.0,
+    "separation_run_min": 45,
+    "excess_test_C": 85.0,
+    "excess_run_C": 91.2,
+    "excess_delta_C": 6.2,
+    "excess_delta_pct": 7.3,
+    "lag_single_point_min": 13,
+    "lag_average_min": 13
+  },
+  "rollup": {
+    "S_min": 131.0,
+    "D_min": 118.0,
+    "E_min": 13.0,
+    "sign": "positive (over-prediction of endurance)",
+    "criterion_min": 11.8,
+    "criterion_pct": 10.0,
+    "u_num_min": 4.0,
+    "u_inp_min": 6.0,
+    "u_exp_min": 5.0,
+    "u_val_exact_min": 8.77,
+    "u_val_min": 9.0,
+    "E_vs_criterion": "NOT MET",
+    "E_over_criterion_min": 1.2,
+    "E_over_criterion_pct": 10.2,
+    "E_vs_uval": "EXCEEDED",
+    "E_over_uval_min": 4.0,
+    "S_max_clear_min": 129.8,
+    "S_max_clear_whole_min": 129,
+    "S_over_limit_min": 1.2
+  },
+  "client_figure": {
+    "D_client_min": 129.0,
+    "E_client_min": 2.0,
+    "criterion_client_min": 12.9,
+    "passes_criterion": true,
+    "within_uval": true
+  },
+  "rating": {
+    "certified_h": 1,
+    "certified_min": 60,
+    "next_rung_min": 120,
+    "D_short_of_2h_min": 2.0,
+    "D_client_above_2h_min": 9.0,
+    "authority": "Ironwood Fire Protection Engineering, Marla Kettering, PE, AZ PE #45106"
+  }
+}

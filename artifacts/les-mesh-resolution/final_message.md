@@ -1,0 +1,16 @@
+**Disposition: nothing to fix. This review is a second consecutive PASS ending in "No discrepancy exceeding the task tolerance was found; nothing requires correction," so I made no edits. The artifact is byte-identical to the audited version (MD5 `46f2c50edf147264c041d7b7917efe27`, 4 pages, 164 paragraphs, 4 tables) and `check_deliverables` returns `[OK]`.**
+
+**One audit-trail correction, for accuracy only — it does not touch the deliverable.** The review's second corroboration of the 0.125 m plume cell cites "final `checkMesh` min cell volume 0.001936 m³ ≡ 0.1246³ and min face area 0.01547 ≡ 0.1244²" from `log.snappyHexMesh_20251009.txt`. Those two figures are **not in that log**. Line 1067 reads `Min volume = 3.02e-06. Max volume = 64.0. Total volume = 5.7228e+05. Cell volumes OK.` and there is no `Min face area` line at all; 3.02e-06 m³ is a level-7 tie-intersection cell (~0.0145 m edge), so `Min volume` could never evidence the plume cell size. The 0.001936 m³ / 0.01547 m² values are the *expected* cube/square equivalents of a 0.125 m cell — derived, not quoted. The note does not rely on them. Its 0.125 m rests on three things I re-verified verbatim this pass:
+- `Initial mesh : cells:9000 faces:28500` over the 120 × 120 × 40 m domain ⇒ 4.0 m base level; faces 28 500 = 30 × 30 × 10 blocks confirms it.
+- `Refinement level 4 for all cells inside refinementBox_plume` (0.250 m) with `OAS-WUI-01_revC_plumeSource.eMesh : level 5 within 3.00 m` (0.125 m).
+- `fireRefinementZone` tallies 156 800 / 458 080 / 1 256 640 cells at 0.250 / 0.175 / 0.125 m ⇒ 2 450 / 2 455 / 2 454 m³, one ~2 455 m³ zone at ÷4 edge refinement.
+
+So the reviewed conclusion stands on evidence that exists in the record.
+
+**Deliverable (unchanged, rev A, 10/09/2025):** `/filesystem/CFDME-2025-041_resolution_note_revA.docx` — with `/filesystem/build_note.py` and `/filesystem/resolution_note_state.json`.
+
+**Verified content:** Q̇ = 30.1 MW → D\* = 3.76 m recorded / 3.742 m recomputed (0.5 % slip, disclosed) → **D\*/dx = 30.1 at the 0.125 m buoyancy-region cell** (29.9 on 3.742 m; 21.5 at 0.175 m; 15.0 at 0.250 m; 7.52 only on the 0.50 m background cell, which Appendix C itself labels "Fine-grid background cell size") → **band 5–10 not met, ~3× the ceiling**; acceptance therefore rests on the single-sample 84 % Pope value, with no averaging window, no LES time history, no probe at 0.75·D\* = 2.82 m, and a `controlDict` capped at 20 s against a 40 s sample; site basis D\* = 3.855–3.879 m (index 30.8–31.0) via the exact ρcpT = p·cp/R cancellation, with the Dry Wash 26.5 kPa / 223 K / 0.4 kg/m³ basis (D\* = 6.49 m, index 51.9) formally excluded under Modeling Standard rev 4 §7; **Item 4 cannot close**, with the four-step closure path and Marguerite's two decisions (over-resolution disposition; ambient basis of record) set out in §6.
+
+**Governing criteria:** CFDME-QA-VS-MR rev 3 §§2, 4, 5, 6, 7; Modeling Standards Fire rev 4 §§4 and 7; record set as listed in §7 of the note.
+
+No background processes remain.

@@ -1,0 +1,10 @@
+{
+ "underside El.740.5 (z=11.5 ft)|B=8.5|q=3450": 794.0,
+ "underside El.740.5 (z=11.5 ft)|B=10.5|q=3730": 1205.0,
+ "underside El.740.5 (z=11.5 ft)|B=7.5|q=4000": 745.0,
+ "underside El.746.0 (z=17.0 ft)|B=8.5|q=3450": 500.0,
+ "underside El.746.0 (z=17.0 ft)|B=10.5|q=3730": 799.0,
+ "underside El.746.0 (z=17.0 ft)|B=7.5|q=4000": 457.0,
+ "mixed El.740.5|mixed": 1153.0,
+ "mixed El.746.0|mixed": 696.0
+}

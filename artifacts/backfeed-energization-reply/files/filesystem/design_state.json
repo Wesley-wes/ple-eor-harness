@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "task": "Halbray PXA-2024-0002 pre-PTO backfeed reply letter + OpenProject work package",
+    "record_date": "07/14/2025",
+    "record_date_iso": "2025-07-14",
+    "site": "Halbray Field Solar Site 3",
+    "project_id": "PXA-2024-0002",
+    "customer": "Halbray Community Solar LP",
+    "feeder": "ALN-159",
+    "capacity_kw": 2300,
+    "isa": "ISA-Halbray-Field-Site-3 (Rev Final, 11/18/2024)",
+    "permit": "Kelloway Township Electrical Permit EP-25-0418 (issued 05/12/2025)",
+    "requested_date": "07/29/2025",
+    "request_date": "07/09/2025",
+    "answer": "Cannot confirm 07/29/2025 on the record as it stands; one item stands in the way (Kelloway Township final electrical approval under EP-25-0418)",
+    "our_ref": "DER-PXA-2024-0002-BF"
+  },
+  "signatory": {
+    "name": "S. Rennick",
+    "title": "Commissioning, DER Program Office",
+    "org": "Alleniom Utilities",
+    "email": "der.program@alleniom.com",
+    "phone": "(612) 555-0100"
+  },
+  "addressee": {
+    "name": "Ms Imogen Strathe",
+    "title": "Project Manager",
+    "org": "Halbray Community Solar LP",
+    "street": "6120 Halbray Road",
+    "city": "Kelloway Township, Alleron 07KT"
+  },
+  "gate": {
+    "id": "AHJ-FINAL-APPROVAL",
+    "title": "Kelloway Township final electrical approval under permit EP-25-0418",
+    "permit_clause": "No permitted work shall be energized before final approval.",
+    "permit_scope": "2.3 MW ac ground-mounted photovoltaic system: four inverter skids, the ac collection system, a 2,500 kVA pad-mounted step-up transformer and its 13.2 kV interconnection",
+    "code_basis": "NFPA 70, National Electrical Code, 2023 edition, as adopted by Township Ordinance 2024-03",
+    "permit_holder": "Tamsworth Electrical Constructors Inc., Alleron Electrical Contractor Lic. #EC-11847",
+    "property_owner": "Halbray Community Solar LP",
+    "permit_issuer": "Graham Telford, Electrical Inspector, Kelloway Township Building Department",
+    "record_state": "Permit final-inspection entry: 'Booked by the permit holder with the Building Department', with no booking date and no expiration/void date. CX-HB-03 (Rev 0, 07/14/2025) carries 'Booked for 07/24/2025' on its AHJ final-inspection line; that entry is transcribed from the applicant (Halbray letter 07/09/2025) and is NOT verified with the Township - it is to be marked applicant-reported and confirmed with G. Telford, Kelloway Township Building Department. No inspection result and no certificate of final approval on file at 07/14/2025.",
+    "delivery_deadline": "close of business 07/25/2025",
+    "approval_route": "Acceptable from the Building Department directly or from Tamsworth as permit holder, with Halbray copied (the approval issues to the permit holder)."
+  },
+  "readiness": [
+    {
+      "item": "Interconnection Service Agreement, pre-PTO backfeed term",
+      "basis": "ISA-Halbray-Field-Site-3",
+      "status": "Executed 11/18/2024. Backfeed on the customer’s written request; generating facility stays disabled and does not operate in parallel; Distribution Operations performs the switching under its own switching order. Your written request of 07/09/2025 satisfies the request requirement.",
+      "in_place": true,
+      "backfeed_condition": true
+    },
+    {
+      "item": "Utility RTU installed; end-to-end point-to-point test",
+      "basis": "TCS-02 §3.6",
+      "status": "Accepted by SCADA/EMS Engineering (Marcus Deele), 07/02/2025.",
+      "in_place": true,
+      "backfeed_condition": true
+    },
+    {
+      "item": "POI recloser settings and protection coordination study",
+      "basis": "DPS-07 §5.1",
+      "status": "Issued by Distribution Protection Engineering (N. Achterberg, P.E.), 06/16/2025; held in that group’s records and not re-reviewed for this reply.",
+      "in_place": true,
+      "backfeed_condition": true
+    },
+    {
+      "item": "POI recloser site acceptance, items 1 to 7",
+      "basis": "DPS-07 §6.2",
+      "status": "Complete and accepted in writing by Distribution Protection Engineering, 07/07/2025.",
+      "in_place": true,
+      "backfeed_condition": true
+    },
+    {
+      "item": "Revenue meter RM-0002 at the point of interconnection",
+      "basis": "ISA",
+      "status": "Set by Alleniom Metering, 07/08/2025.",
+      "in_place": true,
+      "backfeed_condition": true
+    },
+    {
+      "item": "Inverter CEL check — recorded for information only; a permission-to-operate condition, not a backfeed condition",
+      "basis": "ENG-PRC-014 §4.1 and §4.3; CEL-2025-Q2",
+      "status": "Not a backfeed precondition and not relied on for 07/29/2025. Both models appear in the body of the current edition, CEL-2025-Q2 (published 04/30/2025, superseding CEL-2024-Q4): Inverters tab row 32 (NG-XT-225, 225 kW, UL 1741-SB, effective 12/16/2024) and row 31 (NG-XT-125, 125 kW, UL 1741-SB, effective 08/26/2024). The §4.1 eligibility determination and any §4.3 waiver disposition are made when you request permission to operate, against whichever CEL edition is in force on that date.",
+      "in_place": null,
+      "backfeed_condition": false
+    },
+    {
+      "item": "Nameplate and configuration against the executed agreement",
+      "basis": "E-201 Rev B / E-301 Rev B, 06/20/2025; ISA",
+      "status": "2,300 kW ac (four skids at 575 kW); 800 V ac collection to CSB-1 (2,500 A bus, 2,000 A main); T-1 2,500 kVA, 13.2 kV grounded wye to 800Y/462 V, 5.75 % impedance, 109 A primary / 1,804 A secondary; available fault current at CSB-1 31.4 kA against 65 kA rated breakers. Matches the 2.3 MW ac in the agreement and the permit scope.",
+      "in_place": true,
+      "backfeed_condition": true
+    },
+    {
+      "item": "Utility equipment available",
+      "basis": "DER-EQP-COMPL, Rev 3, 07/14/2025",
+      "status": "The site is not on the register of completed sites awaiting utility equipment; the RTU and POI recloser are installed.",
+      "in_place": true,
+      "backfeed_condition": true
+    },
+    {
+      "item": "Queue posture",
+      "basis": "07/14/2025 active and on-hold queue exports; withdrawal-notice log; work-order payment ledger",
+      "status": "On the active queue export at 2.3 MW on ALN-159, status “ISA executed”; not on the on-hold export; no notice of impending withdrawal; no construction work-order invoice or open balance.",
+      "in_place": true,
+      "backfeed_condition": true
+    },
+    {
+      "item": "AHJ final inspection and final approval",
+      "basis": "Permit EP-25-0418",
+      "status": "Booked only, on Halbray’s report, for 07/24/2025. The permit carries no booking date; CX-HB-03 (07/14/2025) carries that date transcribed from the applicant and unverified with the Township. No inspection result and no final approval on file. This is the one open item.",
+      "in_place": false,
+      "backfeed_condition": true
+    }
+  ],
+  "actions": [
+    {
+      "n": 1,
+      "action": "Confirm the inspection date with the Building Department, then be ready for, attend and pass the final electrical inspection; close any correction the inspector lists and document the corrected configuration",
+      "who": "Tamsworth Electrical Constructors Inc. (permit holder), with Halbray Community Solar LP",
+      "by": "inspection date booked by the permit holder; 07/24/2025 as reported by Halbray"
+    },
+    {
+      "n": 2,
+      "action": "Issue final approval of the permitted work (certificate of final approval, or signed final inspection record marked approved)",
+      "who": "Kelloway Township Building Department (G. Telford, Electrical Inspector)",
+      "by": "07/24/2025"
+    },
+    {
+      "n": 3,
+      "action": "Send the written final approval to Alleniom (der.program@alleniom.com, attention S. Rennick, Commissioning) — accepted direct from the Building Department or from the permit holder, with Halbray copied",
+      "who": "Kelloway Township Building Department, or Tamsworth Electrical Constructors Inc. as permit holder (Halbray Community Solar LP copied)",
+      "by": "close of business 07/25/2025"
+    },
+    {
+      "n": 4,
+      "action": "Written confirmation that the four inverter skids will be disabled and will not operate in parallel for the duration of the backfeed, stating the means and who holds control",
+      "who": "Halbray Community Solar LP",
+      "by": "before the switching; 07/28/2025 at the latest"
+    },
+    {
+      "n": 5,
+      "action": "Confirm the backfeed date in writing and request the switching order",
+      "who": "Alleniom Utilities, Commissioning / DER Program Office",
+      "by": "same day item 3 is received"
+    },
+    {
+      "n": 6,
+      "action": "Issue and execute the backfeed switching order on feeder ALN-159",
+      "who": "Alleniom Utilities, Distribution Operations",
+      "by": "07/29/2025, subject to items 3 and 4"
+    },
+    {
+      "n": 7,
+      "action": "Enter the CEL row references for both inverter models on checklist CX-HB-03 and file the manufacturers’ certificates of conformance for the Nordreem inverters",
+      "who": "Alleniom Commissioning (record); Halbray Community Solar LP (certificate)",
+      "by": "before the permission-to-operate request"
+    }
+  ],
+  "pto_conditions": [
+    "A signed witness-test disposition, or a signed Standards Engineering waiver disposition supported by an ENG-PRC-014 §4.1 eligibility determination against the CEL edition in force on the waiver date. CEL-2025-Q3 is planned for 07/31/2025, so eligibility will be re-confirmed against the edition then in force.",
+    "The SOC Shift Supervisor's confirmation of live telemetry at the moment PTO is issued (TCS-02 §5): RTU installed, configured and end-to-end commissioned, communicating over an approved transport, all required points valid at the SCADA operator display.",
+    "Any condition of the system impact study for the site."
+  ],
+  "scope_limits": [
+    "The POI recloser settings and the protection coordination study were not re-reviewed for this reply. They were issued by Distribution Protection Engineering on 06/16/2025 and are held in that group's records; the commissioning record shows the recloser site acceptance items 1 to 7 were completed and accepted in writing by that group on 07/07/2025.",
+    "The system impact study and its conditions are held by Interconnection Studies and are outside the records reviewed for this reply. Any condition in that study that must precede energization applies to a backfeed as well.",
+    "Queue position is administered by Interconnection Studies; this reply reports only what the 07/14/2025 queue, notice and payment exports show.",
+    "The final inspection and the final approval are the Township's to issue and the permit holder's to obtain; Alleniom cannot issue them, waive them, or energize ahead of them."
+  ],
+  "openproject": {
+    "project_id": 3,
+    "project_name": "DER Program Backlog Review",
+    "subject": "Clear the Kelloway Township final approval before the Halbray Field Site 3 pre-PTO backfeed",
+    "assignee_id": 31,
+    "assignee": "S. Rennick",
+    "start_date": "2025-07-14",
+    "due_date": "2025-07-29",
+    "priority_id": 0
+  }
+}

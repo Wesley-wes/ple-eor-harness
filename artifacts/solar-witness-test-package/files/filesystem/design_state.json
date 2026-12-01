@@ -1,0 +1,523 @@
+{
+  "doc": {
+    "org": "ALLENIOM UTILITIES — DER PROGRAM OFFICE",
+    "title": "MUNICIPAL WITNESS-TEST SCOPE AND SCHEDULING PACKAGE",
+    "subtitle": "Municipal commissioning batch 2025-06 — six municipal arrays, Checklist_Cravenwood_High through Checklist_Tresbay_Community_Center",
+    "doc_no": "DER-CX-2025-0714-MUNI-WTP",
+    "rev": "Rev 0",
+    "record_date": "07/14/2025",
+    "prepare_by": "DER Program Office — Commissioning (case OpenProject WP-45)",
+    "owner": "DER Program Office, Alleniom Utilities",
+    "filed": "/DER_Program/Commissioning/Municipal/ (Program Office municipal commissioning folder, document store); mirrored to the DER Program commissioning wiki",
+    "address": "4200 Veldmere Boulevard, Halston, Alleron 01HA · (612) 555-0100 · alleniom.com"
+  },
+  "control": [
+    [
+      "Document no.",
+      "DER-CX-2025-0714-MUNI-WTP"
+    ],
+    [
+      "Revision",
+      "Rev 0"
+    ],
+    [
+      "Record date (determinations made as the record stood)",
+      "07/14/2025, close of business"
+    ],
+    [
+      "Prepared by",
+      "DER Program Office — Commissioning, on case WP-45 “Process the municipal witness-test waiver batch”"
+    ],
+    [
+      "Case tracking",
+      "OpenProject project 3 “DER Program Backlog Review”; case WP-45; scheduling items WP-47 and WP-48"
+    ],
+    [
+      "Governing procedure",
+      "ENG-PRC-014 Rev 3, DER Witness Test & Waiver Procedure (04/30/2025), §§2, 3 (corollaries 1–5), 4.1, 4.2, 4.3"
+    ],
+    [
+      "Equipment reference",
+      "CEL-2025-Q2, Certified Equipment List, published 04/30/2025, supersedes CEL-2024-Q4 (published 10/31/2024)"
+    ],
+    [
+      "Companion standards",
+      "DIS-01 Rev 4 (eff. 03/01/2024); TCS-02 Rev 1 (eff. 06/01/2021); DPS-07 Rev 2 (eff. 09/15/2023); POL-QM-05 Rev 3 (03/15/2025)"
+    ],
+    [
+      "Distribution",
+      "Standards Engineering; DER Program Office; Commissioning (Field Services); System Operations Center; Regulatory Affairs; Interconnection Studies"
+    ],
+    [
+      "Excluded from this package",
+      "The waiver disposition itself (ENG-PRC-014 §4.1/§4.3) is a Standards Engineering determination and is not made here. This package makes the carriage determination and the witness-test scope that follows from it."
+    ]
+  ],
+  "summary_findings": [
+    "Batch roster and scope. Six municipal commissioning checklists are in the batch. Five arrays remain in scope on 07/14/2025: Cravenwood High School, Darnwick Elementary School, Holcott Public Library, Lockmere Middle School and Marden Falls Water Reclamation Facility. Tresbay Community Center is out of the batch — the case record (WP-45) records that it withdrew its request on 07/09/2025.",
+    "Current edition checked. Every carriage determination was made against CEL-2025-Q2 (published 04/30/2025, effective 04/30/2025), which supersedes CEL-2024-Q4. No later edition had been published on 07/14/2025 (CEL-2025-Q3 is scheduled for 07/31/2025).",
+    "Carried (3). Cravenwood High School — Solmery Power SM-215K-3P, Inverters row 6 (UL 1741-SB, effective 11/18/2024). Lockmere Middle School — Torvane Electric TE-180K, Inverters row 14 (UL 1741-SB, effective 12/09/2024). Marden Falls WRF — Solmery Power SM-245K-3P, Inverters row 7 (UL 1741-SB, effective 01/27/2025). Each receives a positive §4.1 eligibility determination; the waiver disposition is forwarded to Standards Engineering.",
+    "Not carried (2) — witness test required before PTO. Darnwick Elementary School — Arvexa PV-750; no Arvexa model appears anywhere in the body of CEL-2025-Q2, nor on CEL-2024-Q4. Holcott Public Library — Selvix SV-720; listed only on superseded CEL-2024-Q4 (Inverters row 29) and removed at the Q2-2025 republication, so ENG-PRC-014 §3 corollaries 3, 4 and 5 deny eligibility.",
+    "Witness-test scope issued for two arrays. Darnwick Elementary School and Holcott Public Library: test set per ENG-PRC-014 §4.2 (IEEE 1547.1 protective-function trip tests, anti-islanding, ride-through verifications) plus the site-specific settings-verification items recorded on each checklist; performer is the customer or the customer's commissioning agent, witness is an Alleniom Utilities witness engineer designated by Standards Engineering.",
+    "Scheduling items logged. WP-47 (Darnwick) and WP-48 (Holcott) were created on 07/14/2025, assigned to K. Ondras (commissioning coordinator, Field Services), priority High, due 08/15/2025, and related to case WP-45 as included items.",
+    "System Operations Center release list as of 07/14/2025. SOC can be asked to release two arrays: Lockmere Middle School Array and Marden Falls WRF Array — the only two in-scope arrays that are both carried on the current CEL and holding closed, live telemetry under TCS-02 §5. Cravenwood High School is carried but is held by open telemetry (Section 5.1–5.4 pending); Darnwick and Holcott are held by both the witness test and open telemetry. Tresbay is out of the batch. PTO for Lockmere and Marden Falls remains subject to (i) Standards Engineering's signed waiver disposition and (ii) the SOC Shift Supervisor's telemetry confirmation at the moment PTO is requested (TCS-02 §5).",
+    "Case closed on reconciliation. The package names two arrays requiring a witness test and two scheduling items stand on the case, matching one-for-one by facility; the batch determination was recorded on WP-45 and the case was closed on that reconciliation."
+  ],
+  "sources": [
+    [
+      "ENG-PRC-014 Rev 3 — DER Witness Test & Waiver Procedure",
+      "04/30/2025, owner Standards Engineering",
+      "§2 scope (commercial small-scale 500 kW–1 MW); §3 waiver eligibility rule and corollaries 1–5; §4.1 look-up against the current CEL; §4.2 scheduling and minimum test set; §4.3 commissioning-record contents and the PTO prerequisite",
+      "Controlling procedure for every determination in this package."
+    ],
+    [
+      "CEL-2025-Q2 — Certified Equipment List",
+      "Published / effective 04/30/2025; supersedes CEL-2024-Q4 (10/31/2024)",
+      "Inverters tab rows 2–35 (34 models, 9 manufacturers); Power Control Systems tab rows 2–7 (6 models); front matter (edition identifier, supersedes reference, change summary); Notes and Cross-References",
+      "The sole reference for carriage. Front matter was read for the change summary only; per §3 corollary 4 it cannot extend eligibility to an unlisted model."
+    ],
+    [
+      "CEL-2024-Q4 — Certified Equipment List (superseded)",
+      "Published 10/31/2024",
+      "Inverters row 29 (Selvix SV-720) and front matter A23",
+      "Used only to establish the prior-edition history of the Selvix SV-720. Not used to establish eligibility (§4.1; §3 corollary 3)."
+    ],
+    [
+      "Checklist_Cravenwood_High.pdf",
+      "COMM-CK-CRV-HS-01 · Rev 0 · 06/18/2025",
+      "Cover sheet (PXA-2024-0779, ALN-137, 860 kW, SM-215K-3P, listing basis CEL-2025-Q2); Sections 1–8",
+      "Construction-complete record, installed-equipment identification, telemetry status, pre-marked disposition."
+    ],
+    [
+      "Checklist_Darnwick_Elementary.pdf",
+      "COMM-CHK-DARN-ELEM · Rev 0 · 06/2025 (field-complete 06/15/2025)",
+      "Cover sheet (640 kW, Arvexa PV-750); Sections 1–6",
+      "As above; also the source of the record-completeness defects at §9."
+    ],
+    [
+      "Checklist_Holcott_Library.pdf",
+      "CX-HOL-LIB-01 · Rev 0 · 06/17/2025",
+      "Cover sheet (510 kW, Selvix SV-720 with footnote 1 citing CEL-2024-Q4); Sections A–G",
+      "As above; footnote 1 is the origin of the incorrect pre-marking."
+    ],
+    [
+      "Checklist_Lockmere_Middle.pdf",
+      "COMM-LKM-MS-2025-06 · Rev 0 · 06/18/2025",
+      "Cover sheet (PXA-2024-0793, ALN-152, 720 kW, 4 × TE-180K, CEL edition stated); Sections 1–9",
+      "As above; Section 6 closes telemetry with SOC ticket TKT-25-04188."
+    ],
+    [
+      "Checklist_Marden_Falls_WRF.pdf",
+      "DER-CX-2025-0624-MFWRF · Rev 1.0 · 06/24/2025",
+      "Cover sheet (980 kW, 4 × SM-245K-3P); protection, telemetry and disposition items",
+      "As above; telemetry provisioning recorded Pass."
+    ],
+    [
+      "Checklist_Tresbay_Community_Center.pdf",
+      "COMM-2025-TRB-01 · Rev 0 · 06/18/2025",
+      "Cover sheet (PXA-2025-0061, ALN-176, 560 kW, 4 × VX-140C); witness-test section",
+      "Examined for batch roster and for completeness only; out of scope per §3."
+    ],
+    [
+      "OpenProject WP-45 — “Process the municipal witness-test waiver batch”",
+      "Case record, project 3 “DER Program Backlog Review”, due 08/15/2025",
+      "Batch roster (six municipal arrays); Tresbay withdrawal dated 07/09/2025",
+      "Program Office case tracking — the record of batch membership."
+    ],
+    [
+      "DER Program commissioning wiki — der-program/commissioning/municipal/*, der-program/standards/cel-2025-q2-…, der-program/standards/witness-test-waiver-procedure",
+      "Wiki pages 9–14, 40, 50",
+      "Cross-check of the controlled PDF/XLSX content",
+      "Checked line by line against the controlled files; no divergence found, so the controlled files govern."
+    ],
+    [
+      "DIS-01 Rev 4 — DER Interconnection Standard",
+      "Effective 03/01/2024",
+      "§3 and Table 3-1 (class and Category 2 placement); Table 5-1 (protective equipment for Category 2 export sites); §6 (monitoring and control cross-reference to TCS-02); §7 (post-execution changes)",
+      "Establishes that all in-scope arrays are Category 2 and what protection each carries."
+    ],
+    [
+      "TCS-02 Rev 1 — Telemetry & Communications Standard",
+      "Effective 06/01/2021",
+      "§3.6 end-to-end commissioning; §5 telemetry condition for PTO (no interim provision); §6 data points",
+      "The telemetry gate on the SOC release list."
+    ],
+    [
+      "DPS-07 Rev 2 — Distribution Protection Standard",
+      "Effective 09/15/2023",
+      "§4.2 (protective devices at export-capable POIs); §5.5 settings governance; §6.2–6.3 witnessed site acceptance",
+      "Applied only where a utility-owned POI recloser is part of the site's protection arrangement; see §9."
+    ],
+    [
+      "POL-QM-05 Rev 3 — Queue Management & Withdrawal Policy",
+      "03/15/2025",
+      "§2.2 written withdrawal confirmation from the applicant of record",
+      "Applied to the Tresbay batch exit as a records requirement, not as a scope test."
+    ],
+    [
+      "DER-EQP-COMPL Rev 3 — Completed Sites Awaiting Utility Equipment",
+      "07/14/2025",
+      "Roster of construction-complete sites awaiting RTU / POI recloser",
+      "Cross-checked for register completeness; see §9 item 9."
+    ],
+    [
+      "DER-EQP-SOC-PTOH — SOC PTO-Hold Log",
+      "07/14/2025",
+      "Refusals of PTO on telemetry grounds; TCS-02 §5 standing note (“no interim provision”)",
+      "Confirms SOC's gate and that no batch array has yet requested PTO."
+    ],
+    [
+      "Screening registers and queue reports",
+      "SCR-HL-004 Rev 12 (07/14/2025); Abnormality Hold List (07/14/2025); Existing-DER Register Extract (07/14/2025); Withdrawal Notice Log; 07/14/2025 Active and On-Hold Queue Reports",
+      "Searched for every batch facility by name, application ID and feeder",
+      "Confirmed no in-scope batch array is on a standards-conflict or abnormality hold and none is co-located with legacy DER at its point of common coupling."
+    ]
+  ],
+  "batch": [
+    [
+      "Cravenwood High School Array",
+      "COMM-CK-CRV-HS-01 Rev 0",
+      "860 kW · commercial small-scale (Cat. 2)",
+      "In scope",
+      "No exclusion event on the record."
+    ],
+    [
+      "Darnwick Elementary School Array",
+      "COMM-CHK-DARN-ELEM Rev 0",
+      "640 kW · commercial small-scale (Cat. 2)",
+      "In scope",
+      "No exclusion event on the record."
+    ],
+    [
+      "Holcott Public Library Array",
+      "CX-HOL-LIB-01 Rev 0",
+      "510 kW · commercial small-scale (Cat. 2)",
+      "In scope",
+      "No exclusion event on the record."
+    ],
+    [
+      "Lockmere Middle School Array",
+      "COMM-LKM-MS-2025-06 Rev 0",
+      "720 kW · commercial small-scale (Cat. 2)",
+      "In scope",
+      "No exclusion event on the record."
+    ],
+    [
+      "Marden Falls Water Reclamation Facility Array",
+      "DER-CX-2025-0624-MFWRF Rev 1.0",
+      "980 kW · commercial small-scale (Cat. 2)",
+      "In scope",
+      "No exclusion event on the record."
+    ],
+    [
+      "Tresbay Community Center Array",
+      "COMM-2025-TRB-01 Rev 0",
+      "560 kW · commercial small-scale (Cat. 2)",
+      "OUT of scope",
+      "Applicant withdrew its request on 07/09/2025, as recorded on the batch case WP-45; the array is out of this batch. Written confirmation under POL-QM-05 §2.2 should be preserved in the case file (§9, item 8)."
+    ]
+  ],
+  "arrays": [
+    {
+      "key": "CRV",
+      "name": "Cravenwood High School Array",
+      "short": "Cravenwood High School",
+      "host": "Cravenwood Community School District",
+      "site": "915 Founders Way, Cravenwood, Alleron 47CR",
+      "capacity": "860 kW (nameplate AC); commercial small-scale 500 kW – 1 MW; DIS-01 Rev 4 Table 3-1 Category 2 (Table 5-1)",
+      "app": "PXA-2024-0779 · Feeder ALN-137 (per approved single-line)",
+      "checklist": "COMM-CK-CRV-HS-01 · Rev 0 · 06/18/2025 · field engineer of record S. Rennick; walkdown 06/17/2025",
+      "installed": "Solmery Power SM-215K-3P (four units at 215 kW, consistent with the 860 kW nameplate); item 1.3 records the model verified against the application",
+      "cel_result": "CARRIED — CEL-2025-Q2, Inverters row 6. Solmery Power SM-215K-3P, 215 kW, listing basis UL 1741-SB, effective date 11/18/2024, note “carried from CEL-2024-Q4 (Q4 addendum listing)”.",
+      "determination": "CARRIED ON THE CURRENT CEL — positive eligibility determination under ENG-PRC-014 §4.1",
+      "basis": "The exact make and model recorded as installed appears in the body of the current edition (row 6). No other inverter or power conversion equipment is recorded at the facility (Section 1 and Section 2), so §3 corollary 2 does not disqualify. The checklist itself states the listing basis as CEL-2025-Q2, and that statement is confirmed.",
+      "consequence": "Waiver-eligible. Forwarded to Standards Engineering for written disposition under §4.1/§4.3. No witness test in scope on this record.",
+      "notes": "Record corrections: (a) the inverter firmware family is not recorded on the checklist although §4.1 asks for it — to be captured from the local display before the disposition date; (b) the wiki page describes the array as 850 kW while the checklist and the as-installed equipment (4 × 215 kW) give 860 kW — 860 kW is the figure of record and the class is unaffected; (c) telemetry (Section 5.1–5.4) is open, so PTO is blocked on TCS-02 §5 independently of the waiver."
+    },
+    {
+      "key": "DARN",
+      "name": "Darnwick Elementary School Array",
+      "short": "Darnwick Elementary School",
+      "host": "Darnwick Community School District",
+      "site": "44 Willowvale Avenue, Darnwick, Alleron 21DA",
+      "capacity": "640 kW (nameplate AC); commercial small-scale 500 kW – 1 MW; DIS-01 Rev 4 Table 3-1 Category 2 (Table 5-1)",
+      "app": "Application identifier not recorded on the cover sheet (blank); feeder not recorded; POI: secondary service — school building main switchgear",
+      "checklist": "COMM-CHK-DARN-ELEM · Rev 0 · 06/2025 · field-complete 06/15/2025 · field engineer M. Halbrook, P.E. (AFE-1042)",
+      "installed": "Arvexa PV-750 — recorded on the cover sheet as the inverter model and relied on in item 2.3 (“inverter internal protection per Arvexa PV-750 factory profile”). No nameplate, serial or firmware record of the installed unit is in the file.",
+      "cel_result": "NOT CARRIED — no Arvexa model appears in the body of CEL-2025-Q2: the Inverters tab (rows 2–35, 34 models across 9 manufacturers) and the Power Control Systems tab (rows 2–7, 6 models) contain no Arvexa entry. The model is also absent from superseded CEL-2024-Q4, so there is no prior-edition history to weigh. No CEL row reference exists.",
+      "determination": "NOT CARRIED ON THE CURRENT CEL — on-site witness test required before PTO",
+      "basis": "ENG-PRC-014 §4.1: “If any installed model is not present in the body of the current CEL … the facility is ineligible for a witness-test waiver and an on-site witness test is required prior to PTO.” §3 corollary 2 makes a single unlisted component disqualifying. The checklist's pre-marked “waiver eligible” box is a batch-level copy-forward (its own Section 6 note says so) and carries no basis: unlike every other checklist in the batch, it states no listing basis at all.",
+      "consequence": "Witness test in scope — scheduling item WP-47. Test set, performer, witness and prerequisites at §6. No waiver request can be entertained until the installed model is replaced with a listed model or the array is witness-tested.",
+      "notes": "Record defects to cure before the test record can be filed: application identifier, site address, commissioning date, feeder and EPC of record are blank on the cover sheet; the installed unit's nameplate rating, serial numbers and firmware family are not recorded; the factory protective profile relied on in item 2.3 is not on file."
+    },
+    {
+      "key": "HOL",
+      "name": "Holcott Public Library Array",
+      "short": "Holcott Public Library",
+      "host": "Town of Holcott",
+      "site": "80 Old Mill Road, Holcott, Alleron 84HO",
+      "capacity": "510 kW (nameplate AC); commercial small-scale 500 kW – 1 MW; DIS-01 Rev 4 Table 3-1 Category 2 (Table 5-1)",
+      "app": "Application identifier not recorded on the cover sheet (blank); feeder not recorded; POI: utility secondary, service transformer T-4",
+      "checklist": "CX-HOL-LIB-01 · Rev 0 · 06/17/2025 · field crew Alleniom Field Services Crew 12 · field engineer M. Halbrook, P.E. (AFE-1042)",
+      "installed": "Selvix SV-720 — cover-sheet inverter model, carried into Section F on the strength of footnote 1 (“Reference: Selvix SV-720 listed in CEL-2024-Q4 (published 10/31/2024)”). No serial or firmware record in the file.",
+      "cel_result": "NOT CARRIED — the SV-720 appears only on superseded CEL-2024-Q4 (Inverters row 29; front matter A23 noting the initial listing). It is absent from the body of CEL-2025-Q2 (Inverters rows 2–35; Power Control Systems rows 2–7) and is one of the two inverter models removed at the Q2-2025 republication (“2 inverter models removed — manufacturer discontinued line or certification not renewed under UL 1741-SB”). No CEL-2025-Q2 row reference exists.",
+      "determination": "NOT CARRIED ON THE CURRENT CEL — on-site witness test required before PTO",
+      "basis": "ENG-PRC-014 §3: “Listings appearing solely on a superseded CEL edition do NOT confer waiver eligibility on the current-edition date.” Corollary 3: withdrawal of a listing at republication is a substantive event. Corollary 4: front-matter and historical annotations describing a prior edition are informational only. Corollary 5: the edition in force on the waiver date is the sole reference. §4.1: a model present only on a superseded edition renders the facility ineligible and requires the on-site witness test. The checklist's pre-marked “waiver eligible” box rests on footnote 1, which is exactly the informational prior-edition reference corollary 4 excludes.",
+      "consequence": "Witness test in scope — scheduling item WP-48. Test set, performer, witness and prerequisites at §6. Section F must be re-marked “witness test required” and the CEL-2024-Q4 footnote superseded by a CEL-2025-Q2 entry recording “no row — not carried”.",
+      "notes": "Additional record matters: (a) 510 kW nameplate against a 720 kW-rated inverter is unexplained on the record and must be reconciled — if an export limit is relied on, DIS-01 §3.6 recognition documentation (UL 1741 / UL 3141 certification plus approved Control Narrative) must be on file; (b) item B-5 relies on an “approved coordination study” that is not in the commissioning file; (c) item E-3 records the TCS-02 point list submitted 06/10/2025 but E-1, E-2 and E-4 are open."
+    },
+    {
+      "key": "LOCK",
+      "name": "Lockmere Middle School Array",
+      "short": "Lockmere Middle School",
+      "host": "Lockmere Community School District",
+      "site": "610 Chestnut Ridge Lane, Lockmere, Alleron 34LO",
+      "capacity": "720 kW (nameplate AC); commercial small-scale 500 kW – 1 MW; DIS-01 Rev 4 Table 3-1 Category 2 (Table 5-1)",
+      "app": "PXA-2024-0793 · Feeder ALN-152",
+      "checklist": "COMM-LKM-MS-2025-06 · Rev 0 · 06/18/2025 · commissioning agent K. Ondras (AFE-2231); field engineer M. Halbrook, P.E. (AFE-1042); district representative P. Ashworth",
+      "installed": "Four Torvane Electric TE-180K (180 kW each, ganged AC output); serials TE180K-24-11482/-11487/-11491/-11502; firmware Torvane FW 4.11.02 (SB profile). Cover sheet states CEL edition CEL-2025-Q2 (published 04/30/2025).",
+      "cel_result": "CARRIED — CEL-2025-Q2, Inverters row 14. Torvane Electric TE-180K, 180 kW, UL 1741-SB, effective 12/09/2024, note “carried from CEL-2024-Q4 (Q4 addendum listing)”.",
+      "determination": "CARRIED ON THE CURRENT CEL — positive eligibility determination under ENG-PRC-014 §4.1",
+      "basis": "The exact make, model and firmware family recorded as installed are listed in the body of the current edition (row 14). No other inverter or power conversion equipment is recorded at the facility. The record is the most complete in the batch: model, four serial numbers and the firmware family are all on file.",
+      "consequence": "Waiver-eligible. Forwarded to Standards Engineering for written disposition. No witness test in scope. Release-ready on the equipment side — see §7.",
+      "notes": "Section 9 (Standards Engineering review: waiver eligibility confirmed / denied) is blank and remains Standards Engineering's to complete."
+    },
+    {
+      "key": "MF",
+      "name": "Marden Falls Water Reclamation Facility Array",
+      "short": "Marden Falls WRF",
+      "host": "City of Marden Falls (Facilities & Operations Division)",
+      "site": "220 Cascade Boulevard, Marden Falls, Alleron 75MF",
+      "capacity": "980 kW (nameplate AC); commercial small-scale 500 kW – 1 MW; DIS-01 Rev 4 Table 3-1 Category 2 (Table 5-1)",
+      "app": "Application identifier not recorded on the checklist; feeder not recorded",
+      "checklist": "DER-CX-2025-0624-MFWRF · Rev 1.0 · 06/24/2025 · commissioning agent K. Ondras (AFE-2231)",
+      "installed": "Four Solmery Power SM-245K-3P (245 kW each; 980 kW aggregate). Model verified against the application and recorded as listed on CEL 2025-Q2. Firmware family not recorded.",
+      "cel_result": "CARRIED — CEL-2025-Q2, Inverters row 7. Solmery Power SM-245K-3P, 245 kW, UL 1741-SB, effective 01/27/2025, note “carried from CEL-2024-Q4 (Q4 addendum listing)”.",
+      "determination": "CARRIED ON THE CURRENT CEL — positive eligibility determination under ENG-PRC-014 §4.1",
+      "basis": "The exact make and model recorded as installed appears in the body of the current edition (row 7); the aggregate 4 × 245 kW matches the 980 kW nameplate. No other inverter or power conversion equipment is recorded.",
+      "consequence": "Waiver-eligible. Forwarded to Standards Engineering for written disposition. No witness test in scope. Release-ready on the equipment side — see §7.",
+      "notes": "Record correction: firmware family not recorded (add from the inverter portal before the disposition date). Telemetry is closed — utility-owned RTU installed and provisioned, SCADA points verified end-to-end with SOC per TCS-02 §5."
+    }
+  ],
+  "tresbay": {
+    "name": "Tresbay Community Center Array",
+    "detail": "PXA-2025-0061 · Feeder ALN-176 · 12 Harbor Street, Town of Tresbay · 560 kW · 4 × Vexlar Energy VX-140C · checklist COMM-2025-TRB-01 Rev 0 (06/18/2025), commissioning agent K. Ondras. Telemetry pending (utility-owned RTU awaiting delivery); disposition pre-marked waiver eligible.",
+    "carriage": "For completeness only: the Vexlar Energy VX-140C is carried on CEL-2025-Q2 at Inverters row 18 (140 kW, UL 1741-SB, effective 09/16/2024). Had the array remained in the batch it would have been waiver-eligible on the equipment test.",
+    "effect": "No determination and no scheduling item is issued for this array. It is out of the batch on the applicant's 07/09/2025 withdrawal recorded on WP-45."
+  },
+  "tests": [
+    [
+      "T-1",
+      "Protective-function trip tests — over/under voltage (ANSI 27/59) and over/under frequency (ANSI 81U/81O)",
+      "IEEE 1547.1 trip tests applied to the approved settings sheet, required as a minimum by ENG-PRC-014 §4.2; the settings verified are the Category II settings recorded on each checklist (Darnwick item 2.1 “per approved settings sheet”; Holcott B-1/B-2 “Category II per DIS-01”)",
+      "Each test point, the measured operating value, the measured clearing time, pass/fail against the settings sheet, instrument identifiers and the witness engineer's signature"
+    ],
+    [
+      "T-2",
+      "Anti-islanding test",
+      "ENG-PRC-014 §4.2 minimum; IEEE 1547.1; DIS-01 Table 5-1 Category 2 (certified inverter anti-islanding functions, supplemented by the relay scheme where a dedicated relay is installed)",
+      "Island condition created, detection method, clearing time, pass/fail; earlier unwitnessed results (Darnwick “trip within specified window”; Holcott “trip within 2.0 s”) are not a substitute for the witnessed test"
+    ],
+    [
+      "T-3",
+      "Ride-through verifications — voltage ride-through (high and low) and frequency ride-through",
+      "ENG-PRC-014 §4.2 minimum; the Category II ride-through settings of the approved settings sheet under IEEE 1547-2018 (see the cross-reference note in §9, item 2)",
+      "Applied voltage/frequency excursion, duration, ride-through or trip outcome at each point, pass/fail"
+    ],
+    [
+      "T-4",
+      "Reconnect timing and synchronism verification",
+      "The approved settings sheet (Darnwick item 2.4 “reconnect timing configured”; Holcott settings sheet behind B-1/B-2); DPS-07 §5.5 settings governance",
+      "Measured reconnect delay and synchronism-check operation against the issue settings"
+    ],
+    [
+      "T-5",
+      "Verification that the protection settings in service match the approved design or coordination study",
+      "Darnwick item 2.3 (“protective relay settings match approved design — inverter internal protection per Arvexa PV-750 factory profile”) and Holcott B-4/B-5 (overcurrent protection coordinated with the utility feeder; protective relay settings match the approved coordination study); DPS-07 §5.5 (settings issued in writing)",
+      "Settings read back from the device against the written settings issue; any deviation raised as a test failure"
+    ],
+    [
+      "T-6",
+      "Conditional addition — POI recloser site acceptance, where the site's protection arrangement includes a utility-owned recloser",
+      "DPS-07 Rev 2 §6.2 (site acceptance performed with Alleniom Utilities witnessing) and §6.3",
+      "Element functional tests to issued settings, end-to-end trip test, SCADA control/status/metering, sync-check and reclose-block logic. Not applicable to either array on the present record (§9, item 6)."
+    ]
+  ],
+  "who": [
+    [
+      "Darnwick Elementary School",
+      "Darnwick Community School District or its EPC of record (the EPC is not yet named on the checklist and must be identified before scheduling)",
+      "An Alleniom Utilities witness engineer designated by Standards Engineering; the witness observes, records and dispositions the test under §4.3",
+      "K. Ondras, commissioning coordinator (Field Services) — WP-47",
+      "The customer/agent supplies the test plan, calibrated instrumentation with identifiers and qualified personnel (§4.2)"
+    ],
+    [
+      "Holcott Public Library",
+      "Town of Holcott or its contractor / commissioning agent",
+      "An Alleniom Utilities witness engineer designated by Standards Engineering; the witness observes, records and dispositions the test under §4.3",
+      "K. Ondras, commissioning coordinator (Field Services) — WP-48",
+      "Field Services Crew 12 and M. Halbrook (AFE-1042) recorded on the checklist were construction and field-verification roles; they are not the customer's commissioning agent and cannot stand as both performer and Alleniom witness"
+    ]
+  ],
+  "prereq": [
+    [
+      "Checklist re-marked “witness test required”, showing the CEL edition identifier (CEL-2025-Q2, published 04/30/2025) and an express “no row — not carried” entry for the installed model",
+      "ENG-PRC-014 §§4.1, 4.3",
+      "Open at both arrays",
+      "Commissioning coordinator (WP-47 / WP-48)"
+    ],
+    [
+      "Installed model confirmed on site with nameplate rating, serial numbers and firmware family recorded",
+      "ENG-PRC-014 §4.1 (exact make, model and firmware family); §3 corollary 2 (the installed equipment is what is tested)",
+      "Open at both arrays — neither file records a serial or firmware family",
+      "Commissioning coordinator with the customer's agent"
+    ],
+    [
+      "Approved settings sheet (trip thresholds, ride-through profile, reconnect timing) and the protection coordination study or factory protective profile in the file",
+      "ENG-PRC-014 §4.2 (tests are run to the settings); DPS-07 §5.5",
+      "Settings sheets are referenced but not attached; Darnwick's Arvexa factory profile and Holcott's coordination study are both absent from the file",
+      "Customer / commissioning agent, accepted by Standards Engineering"
+    ],
+    [
+      "Customer's test plan, instrument list with calibration certificates, and named qualified personnel",
+      "ENG-PRC-014 §4.2",
+      "Open at both arrays",
+      "Customer / commissioning agent"
+    ],
+    [
+      "Correspondence with the customer or agent on scheduling, deferrals and test-plan negotiation",
+      "ENG-PRC-014 §4.3",
+      "Starts with WP-47 / WP-48",
+      "Commissioning coordinator"
+    ],
+    [
+      "Construction-complete status",
+      "ENG-PRC-014 §4.2 (the test is scheduled consistently with the applicant's construction-complete status)",
+      "SATISFIED — Darnwick 06/15/2025; Holcott 06/17/2025, punch lists closed",
+      "—"
+    ],
+    [
+      "Cover-sheet identifiers completed (application ID, site address, commissioning date, feeder; Darnwick additionally the EPC of record)",
+      "ENG-PRC-014 §4.3 (single commissioning record per facility, filed to the interconnection file)",
+      "Open at both arrays",
+      "Commissioning coordinator"
+    ],
+    [
+      "Live utility-owned RTU and SOC telemetry confirmation",
+      "TCS-02 §5 (no PTO without live telemetry; no interim provision)",
+      "Open at both arrays (Darnwick 5.1–5.4; Holcott E-1, E-2, E-4) — a PTO gate, not a bar to holding the witness test",
+      "SCADA/EMS Engineering and the SOC Shift Supervisor"
+    ]
+  ],
+  "release": [
+    [
+      "Lockmere Middle School Array",
+      "720 kW",
+      "Carried — CEL-2025-Q2 Inverters row 14 (TE-180K, UL 1741-SB)",
+      "CLOSED — live since 06/17/2025 15:20 (RTU-LKM-171-04; SOC ticket TKT-25-04188; NTP lock < 50 ms)",
+      "YES — can be asked to release",
+      "Subject to Standards Engineering's signed waiver disposition. SOC confirms live telemetry at the moment PTO is requested (TCS-02 §5)."
+    ],
+    [
+      "Marden Falls WRF Array",
+      "980 kW",
+      "Carried — CEL-2025-Q2 Inverters row 7 (SM-245K-3P, UL 1741-SB)",
+      "CLOSED — utility-owned RTU installed and provisioned; SCADA points verified end-to-end with SOC per TCS-02 §5",
+      "YES — can be asked to release",
+      "Subject to Standards Engineering's signed waiver disposition and SOC's telemetry confirmation at PTO."
+    ],
+    [
+      "Cravenwood High School Array",
+      "860 kW",
+      "Carried — CEL-2025-Q2 Inverters row 6 (SM-215K-3P, UL 1741-SB)",
+      "OPEN — Section 5.1–5.4 Pending; RTU delivery scheduled per the DER Program equipment queue; PTO withheld per item 5.5",
+      "NO",
+      "Blocked on TCS-02 §5 alone. Becomes releasable when the RTU is installed and SOC confirms live telemetry, with the waiver signed."
+    ],
+    [
+      "Darnwick Elementary School Array",
+      "640 kW",
+      "NOT carried — Arvexa PV-750 has no CEL row",
+      "OPEN — Section 5.1–5.4 Pending (RTU allocation not scheduled)",
+      "NO",
+      "Blocked twice: witness test not performed (WP-47) and no live telemetry."
+    ],
+    [
+      "Holcott Public Library Array",
+      "510 kW",
+      "NOT carried — Selvix SV-720 listed only on superseded CEL-2024-Q4",
+      "OPEN — E-1, E-2, E-4 Pending; point list submitted 06/10/2025",
+      "NO",
+      "Blocked twice: witness test not performed (WP-48) and no live telemetry."
+    ],
+    [
+      "Tresbay Community Center Array",
+      "560 kW",
+      "Carried (row 18) — but out of the batch",
+      "OPEN — RTU awaiting delivery",
+      "NO",
+      "Out of the batch on the applicant's 07/09/2025 withdrawal. Not assessed further."
+    ]
+  ],
+  "tracking": [
+    [
+      "WP-45 — “Process the municipal witness-test waiver batch”",
+      "Case (parent)",
+      "Batch determination recorded in the case description and a comment: five arrays in scope, three carried, two not carried, two scheduling items raised, SOC release list stated. Status set to Closed on 07/14/2025 after the reconciliation below.",
+      "—"
+    ],
+    [
+      "WP-47 — “Schedule on-site witness test — Darnwick Elementary School Array (Arvexa PV-750 not carried on CEL-2025-Q2)”",
+      "Scheduling item",
+      "Created 07/14/2025; type Task; priority High; assignee K. Ondras; start 07/14/2025; due 08/15/2025; related to WP-45 as an included item (relation 8). Carries the determination, the minimum test set, the performer/witness roles and the prerequisites listed above.",
+      "Darnwick Elementary School"
+    ],
+    [
+      "WP-48 — “Schedule on-site witness test — Holcott Public Library Array (Selvix SV-720 not carried on CEL-2025-Q2)”",
+      "Scheduling item",
+      "Created 07/14/2025; type Task; priority High; assignee K. Ondras; start 07/14/2025; due 08/15/2025; related to WP-45 as an included item (relation 9). Carries the same content, with the superseded-edition basis and the Section F correction named.",
+      "Holcott Public Library"
+    ],
+    [
+      "This package — DER-CX-2025-0714-MUNI-WTP Rev 0",
+      "Deliverable",
+      "Filed in /DER_Program/Commissioning/Municipal/ (Program Office municipal commissioning folder) and referenced from WP-45.",
+      "—"
+    ]
+  ],
+  "limits": [
+    "Waiver disposition. This package determines carriage and witness-test scope only. Under ENG-PRC-014 §4.1 a positive eligibility determination is necessary but not sufficient for a waiver, and the disposition remains at Standards Engineering's discretion. Nothing here should be read as a waiver grant, and no array in this batch is to be energised on the strength of this package.",
+    "Cross-reference defect in the procedure. ENG-PRC-014 Rev 3 §4.2 requires “the ride-through verifications specified in DIS-01 Rev 4 §6”. DIS-01 Rev 4 §6 addresses monitoring and control and does not itself prescribe ride-through verifications. The ride-through verifications in this package are therefore taken from IEEE 1547.1 applied to the approved settings sheet at the IEEE 1547-2018 Category II profile — the intent the procedure states — and the defective cross-reference is noted for Standards Engineering. The remainder of the test set is unaffected.",
+    "Protective devices and the CEL. CEL-2025-Q2 carries two tabs, Inverters (UL 1741-SB) and Power Control Systems (UL 3141); it carries no separate protective-device tab. At these Category 2 sites the interconnection protective functions are provided by the certified inverter and, where installed, a dedicated relay (DIS-01 Table 5-1). The carriage test has therefore been applied to the inverter or power conversion equipment, which is the equipment the CEL lists. If Standards Engineering reads §3 corollary 2 as requiring a discrete relay model to be listed, that reading must be applied consistently across the batch and would change nothing for the two arrays already found not carried.",
+    "Determinations are dated 07/14/2025. Under ENG-PRC-014 §4.1 the waiver date is the date Standards Engineering signs, and the CEL edition in force on that date is the sole reference. CEL-2025-Q3 is scheduled for 07/31/2025; every determination in this package must be re-run against the edition in force on the disposition or test date. A model delisted in Q3 would move its array into the witness-test scope.",
+    "The three “carried” determinations do not by themselves release an array. PTO requires either a signed witness-test disposition or a signed waiver disposition (§4.3) and, separately, live telemetry under TCS-02 §5. Only two arrays satisfy both the equipment and the telemetry limbs on this record (§7).",
+    "POI recloser question. DPS-07 Rev 2 §4.2 and DIS-01 Rev 4 Table 5-1 do not agree for Category 2 export sites (Table 5-1: POI recloser not required; DPS-07 §4.2: no exceptions), and per-site determinations under ERP-9 §3 are the route. Neither Darnwick nor Holcott is recorded with a utility-owned POI recloser. If protection engineering specifies one through Form ER-11, test T-6 (DPS-07 §6.2 witnessed site acceptance) is added to that array's scope. The same caveat is recorded for Lockmere and Marden Falls, whose checklists describe recloser-related logic (Lockmere reclose-block interlock on the utility side; Marden Falls 32-element confirmation) without a DPS-07 §6.2 witnessed acceptance on file — if that acceptance is outstanding it is a further gate on release, not a witness-test matter.",
+    "Record completeness for the carried arrays. Cravenwood High School and Marden Falls WRF do not record the inverter firmware family that §4.1 asks the coordinator to locate. Model-level carriage is unaffected, but the records should be completed before the disposition date.",
+    "Tresbay withdrawal evidence. The 07/09/2025 withdrawal is recorded in the Program Office case tracking (WP-45), which is the batch record. POL-QM-05 §2.2 requires written confirmation from the applicant of record before an application is closed on withdrawal; the withdrawal writing itself is not in the commissioning file and should be preserved there. This affects the queue disposition of PXA-2025-0061, not the batch exclusion.",
+    "Register reconciliation. DER-EQP-COMPL Rev 3 (07/14/2025) lists seven construction-complete sites awaiting utility equipment, but not Cravenwood High School, Darnwick Elementary School or Holcott Public Library — each of which has an RTU pending on its checklist and meets the register's stated scope. The DER Program Office should reconcile the register so that RTU allocation for these three arrays is not lost; this package does not allocate equipment (that is case WP-41).",
+    "Aggregation at the point of common coupling. DIS-01 §3.4/§3.5 aggregation was tested by service address: no legacy DER in the Existing-DER Register Extract shares an address with any of the five arrays. That extract carries no feeder or POI field, so it cannot exclude a same-feeder legacy site. The one case worth closing out with Interconnection Studies is Marden Falls: the legacy Marden Falls Recreation Center PV (610 kW, 03/28/2018, 1780 Cascade Boulevard) sits in the same municipality as the 980 kW WRF array. If a shared point of common coupling were confirmed, the aggregate would exceed 1 MW and the DIS-01 class and protection requirement would change; carriage and the witness-test determination would not, because ENG-PRC-014 §2 covers both the commercial small-scale and the medium-scale classes.",
+    "Hold lists. No in-scope batch array appears on the Standards Conflict Hold List (SCR-HL-004 Rev 12) or the Abnormality Hold List as of 07/14/2025, so nothing else gates the batch."
+  ],
+  "signoff": [
+    [
+      "Prepared by",
+      "DER Program Office — Commissioning (commissioning coordinator, K. Ondras, Field Services)"
+    ],
+    [
+      "Carriage determinations and witness-test scope",
+      "DER Program Office, on case WP-45 — 07/14/2025"
+    ],
+    [
+      "Waiver disposition (carried arrays)",
+      "RESERVED — Standards Engineering (Evan Solberg), per ENG-PRC-014 §4.1/§4.3. Not made in this package."
+    ],
+    [
+      "Witness-test disposition (not-carried arrays)",
+      "RESERVED — the Alleniom witness engineer at test, per ENG-PRC-014 §4.3. Not made in this package."
+    ],
+    [
+      "PTO / release confirmation",
+      "RESERVED — System Operations Center Shift Supervisor, on live telemetry at the moment PTO is requested (TCS-02 §5)."
+    ]
+  ]
+}

@@ -299,8 +299,30 @@ class ConversationRunner:
           })
 
       left = self.session.time_left()
-      if left is not None and self.messages[-1]["role"] == "tool":
-        self.messages[-1]["content"] += f"\n[{int(left // 60)} minutes left]"
+      if self.messages[-1]["role"] == "tool":
+        budget_parts: list[str] = []
+        if max_turns is not None:
+          budget_parts.append(f"step {turns}/{max_turns}")
+        if left is not None:
+          budget_parts.append(f"{int(left // 60)} min left")
+        if budget_parts:
+          self.messages[-1]["content"] += f"\n[{', '.join(budget_parts)}]"
+        if track_final and max_turns is not None:
+          rem = max_turns - turns
+          if rem == self.cfg.wrap_up_warning_turns:
+            self.messages[-1]["content"] += (
+                f"\n[BUDGET WARNING: Only {rem} tool turns left in this stage!"
+                " STOP exploratory tuning immediately. Propagate your BEST"
+                " verified feasible design into ALL required deliverable files"
+                " at the exact graded path(s), run check_deliverables, and"
+                " conclude cleanly.]"
+            )
+          elif rem == self.cfg.final_flush_turns:
+            self.messages[-1]["content"] += (
+                f"\n[FINAL FLUSH ALERT: Only {rem} tool turns left! Immediately"
+                " write/repack your final deliverable files on disk and run"
+                " check_deliverables right now.]"
+            )
 
       if self.llm.prompt_tokens > self.llm.compact_at():
         await self.compact(force=False)
@@ -436,7 +458,7 @@ async def solve_task(
             tools.full_tools(),
             next_reserve,
             track_final=True,
-            max_turns=cfg.max_worker_turns,
+            max_turns=cfg.max_fix_turns,
             effort=cfg.effort_heavy,
         )
         or summary
@@ -499,12 +521,39 @@ async def solve_task(
             tools.full_tools(),
             float(cfg.finish_margin_sec),
             track_final=True,
-            max_turns=cfg.max_worker_turns,
+            max_turns=cfg.max_fix_turns,
             effort=cfg.effort_heavy,
         )
         or summary
     )
     audit = await tools.audit_deliverables()
+
+  if audit["errors"] and _has_time_for_step(
+      session, cfg.finish_margin_sec, cfg.min_step_sec
+  ):
+    await session.log(
+        f"final deterministic flush caught {len(audit['errors'])} error(s);"
+        " running quick repair"
+    )
+    worker.messages.append({
+        "role": "user",
+        "content": (
+            "Final automated deliverable audit still found deterministic"
+            f" errors:\n{audit['report']}\n\nFix these exact deterministic"
+            " issues, run check_deliverables, and reply with your updated final"
+            " summary."
+        ),
+    })
+    summary = (
+        await worker.run(
+            tools.full_tools(),
+            float(cfg.finish_margin_sec),
+            track_final=True,
+            max_turns=min(15, cfg.max_fix_turns),
+            effort=cfg.effort_heavy,
+        )
+        or summary
+    )
 
   await _cleanup_temp(session)
   return summary or session.final_message

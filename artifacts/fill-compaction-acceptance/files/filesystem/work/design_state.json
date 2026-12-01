@@ -1,0 +1,238 @@
+{
+  "task": {
+    "register_item": "054",
+    "area": "Block A slab-on-grade structural fill, Lift 6 (El. 748.6)",
+    "fdr": "SF-26-0708",
+    "tested": "07/08/2026",
+    "issued": "07/09/2026",
+    "record_date": "07/20/2026"
+  },
+  "spec": {
+    "section": "31 20 00",
+    "title": "Earth Moving",
+    "rev": "Rev.3",
+    "issue": "03/06/2026",
+    "supersedes": "Rev.2",
+    "pct_min": 95.0,
+    "moist_lo": -1.0,
+    "moist_hi": 2.0,
+    "freq_sf": 5000.0,
+    "min_tests_lift": 3
+  },
+  "d1557": {
+    "report": "VMT-25-0918-P04",
+    "date": "09/18/2025",
+    "source": "Larchwood Pit",
+    "mdd": 128.4,
+    "omc": 9.2,
+    "mdd_95": 122.0
+  },
+  "d698": {
+    "report": "VMT-2024-0403-P1B",
+    "date": "04/03/2024",
+    "source": "Wexford Ridge Borrow \u2014 Phase 1 source (off-site borrow)",
+    "uscs": "CL-ML \u2014 silty clay of low plasticity",
+    "mdd": 118.6,
+    "omc": 12.1,
+    "p200": 68.0,
+    "pi": 11.0
+  },
+  "field": {
+    "gauge": "Troxler Model 3440 Surface Moisture-Density Gauge",
+    "cal": "02/06/2026",
+    "probe_in": 6.0,
+    "reference_method": "ASTM D698 Method A (standard Proctor)",
+    "area_sf": 11400.0,
+    "loose_in": 8.0,
+    "lifts": 6,
+    "total_thk_ft": 3.6,
+    "req_tests": 3,
+    "tests_performed": 4,
+    "lift6": {
+      "lift": 6,
+      "date": "07/08/2026",
+      "elev": 748.6,
+      "loose": 8,
+      "compacted": 7.2,
+      "area": 11400,
+      "loads": 23,
+      "passes_sd": 6,
+      "passes_pn": 4,
+      "tests": "FD-14 to FD-17 (4 tests, Report SF-26-0708)"
+    },
+    "lifts_all": [
+      {
+        "lift": 1,
+        "date": "06/22/2026",
+        "elev": 745.6,
+        "loose": 8,
+        "compacted": 7.2,
+        "area": 11400,
+        "loads": 23,
+        "passes_sd": 6,
+        "passes_pn": 4,
+        "tests": "FDR-BA-01 (3 tests)"
+      },
+      {
+        "lift": 2,
+        "date": "06/23/2026",
+        "elev": 746.2,
+        "loose": 8,
+        "compacted": 7.2,
+        "area": 11400,
+        "loads": 22,
+        "passes_sd": 6,
+        "passes_pn": 4,
+        "tests": "FDR-BA-02 (3 tests)"
+      },
+      {
+        "lift": 3,
+        "date": "06/25/2026",
+        "elev": 746.8,
+        "loose": 8,
+        "compacted": 7.2,
+        "area": 11400,
+        "loads": 23,
+        "passes_sd": 6,
+        "passes_pn": 4,
+        "tests": "FDR-BA-03 (3 tests)"
+      },
+      {
+        "lift": 4,
+        "date": "06/26/2026",
+        "elev": 747.4,
+        "loose": 8,
+        "compacted": 7.2,
+        "area": 11400,
+        "loads": 23,
+        "passes_sd": 6,
+        "passes_pn": 4,
+        "tests": "FDR-BA-04 (3 tests)"
+      },
+      {
+        "lift": 5,
+        "date": "06/30/2026",
+        "elev": 748,
+        "loose": 8,
+        "compacted": 7.2,
+        "area": 11400,
+        "loads": 22,
+        "passes_sd": 7,
+        "passes_pn": 4,
+        "tests": "FDR-BA-05 (3 tests)"
+      },
+      {
+        "lift": 6,
+        "date": "07/08/2026",
+        "elev": 748.6,
+        "loose": 8,
+        "compacted": 7.2,
+        "area": 11400,
+        "loads": 23,
+        "passes_sd": 6,
+        "passes_pn": 4,
+        "tests": "FD-14 to FD-17 (4 tests, Report SF-26-0708)"
+      }
+    ]
+  },
+  "limits": {
+    "density_min_pcf": 121.98,
+    "density_min_pcf_1dp": 122.0,
+    "moisture_lo_pct": 8.2,
+    "moisture_hi_pct": 11.2,
+    "optimum_pct": 9.2
+  },
+  "tests": [
+    {
+      "id": "FD-14",
+      "elev": 748.6,
+      "location": "Block A, Grid B-3, slab-on-grade subgrade",
+      "lift": "Lift 6",
+      "dry_density": 124.8,
+      "moisture": 6.1,
+      "reported_compaction": 105.2,
+      "reported_disposition": "PASS",
+      "compaction_D1557": 97.2,
+      "deviation": -3.1,
+      "density_ok": true,
+      "moisture_ok": false,
+      "accept": false,
+      "density_margin": 2.8,
+      "reported_vs_correct": 8.0,
+      "compaction_D698": 105.2,
+      "dev_vs_D698_omc": -6.0
+    },
+    {
+      "id": "FD-15",
+      "elev": 748.6,
+      "location": "Block A, Grid D-5, slab-on-grade subgrade",
+      "lift": "Lift 6",
+      "dry_density": 123.5,
+      "moisture": 9.8,
+      "reported_compaction": 104.1,
+      "reported_disposition": "PASS",
+      "compaction_D1557": 96.2,
+      "deviation": 0.6,
+      "density_ok": true,
+      "moisture_ok": true,
+      "accept": true,
+      "density_margin": 1.5,
+      "reported_vs_correct": 7.9,
+      "compaction_D698": 104.1,
+      "dev_vs_D698_omc": -2.3
+    },
+    {
+      "id": "FD-16",
+      "elev": 748.6,
+      "location": "Block A, Grid F-4, slab-on-grade subgrade",
+      "lift": "Lift 6",
+      "dry_density": 122.9,
+      "moisture": 10.4,
+      "reported_compaction": 103.6,
+      "reported_disposition": "PASS",
+      "compaction_D1557": 95.7,
+      "deviation": 1.2,
+      "density_ok": true,
+      "moisture_ok": true,
+      "accept": true,
+      "density_margin": 0.9,
+      "reported_vs_correct": 7.9,
+      "compaction_D698": 103.6,
+      "dev_vs_D698_omc": -1.7
+    },
+    {
+      "id": "FD-17",
+      "elev": 748.6,
+      "location": "Block A, Grid G-2, slab-on-grade subgrade",
+      "lift": "Lift 6",
+      "dry_density": 126.1,
+      "moisture": 5.8,
+      "reported_compaction": 106.3,
+      "reported_disposition": "PASS",
+      "compaction_D1557": 98.2,
+      "deviation": -3.4,
+      "density_ok": true,
+      "moisture_ok": false,
+      "accept": false,
+      "density_margin": 4.1,
+      "reported_vs_correct": 8.1,
+      "compaction_D698": 106.3,
+      "dev_vs_D698_omc": -6.3
+    }
+  ],
+  "outcome": {
+    "n": 4,
+    "density_fail": 0,
+    "moisture_fail": 2,
+    "total_fail": 2,
+    "lift_accepted": false,
+    "failing": [
+      "FD-14",
+      "FD-17"
+    ],
+    "passing": [
+      "FD-15",
+      "FD-16"
+    ]
+  }
+}

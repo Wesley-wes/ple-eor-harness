@@ -1,0 +1,215 @@
+ALLENIOM UTILITIES — DER PROGRAM OFFICE
+4200 Veldmere Boulevard, Halston, Alleron 01HA  ·  (612) 555-0100  ·  alleniom.com
+SUPPLEMENTAL REVIEW MEMORANDUM OF RECORD
+Doc no. || Rev || Date || Owner || Supersedes
+IS-BRAM-2025-07-14 || v2 || 07/14/2025 || Interconnection Studies || IS-BRAM-2025-06-25 (v1)
+---
+Item || Detail
+To || Meera Vellanki, Manager, Interconnection Studies
+From || Priya Ranganathan, Interconnection Studies
+Date || 07/14/2025
+Subject || Bramwick Commons Solar (1.8 MW, Feeder ALN-214) — Supplemental Review Screen Determination (v2 — supersedes v1 of 06/25/2025)
+Governing procedure || SRP-3 Rev 3 — Supplemental Review Procedure (effective 02/10/2025), §3, §4, §5 and §6
+Reference standard || DIS-01 Rev 4 (DER Interconnection Standard); DPS-07 Rev 2; TCS-02; CEL-2025-Q2; ERP-9 Rev 2; Tariff §12
+Records cut-off (screen evaluation date) || 07/14/2025
+Memo status || Issued in supersession of IS-BRAM-2025-06-25 (v1). v1 is WITHDRAWN as a screen determination and remains on file flagged SUPERSEDED.
+---
+1.  Determination at a glance
+The 100%-of-minimum-load screen for solar (Screen D, SRP-3 Rev 3 §4) is PASSED. The daytime-window (10:00–16:00) minimum load on Feeder ALN-214, computed from the feeder AMI interval record for the most recent complete twelve calendar months, is 2,400 kW (2.40 MW). The requested capacity of 1,800 kW (1.80 MW) is below that minimum by 600 kW (75.0% of the minimum load). The screen therefore does not fail, and the study-agreement recommendation recorded in v1 is withdrawn.
+Disposition (SRP-3 §6(d), first option): ADVANCE WITHOUT STUDY AGREEMENT. The Bramwick Commons Solar application is released from supplemental review. No study agreement is required by the supplemental-review screens. The application remains subject to the balance of the DIS-01 evaluation (Table 5-1 Category 3 protective equipment, TCS-02 telemetry, CEL verification, protection settings issue and ISA execution), which are scoping and agreement items and not study-agreement triggers.
+The earlier memo of record, IS-BRAM-2025-06-25 (v1), applied the absolute overnight feeder minimum (1,100 kW) as the screen value. SRP-3 §4 expressly prohibits that basis (“The absolute overnight minimum shall NOT be used”). v1 is superseded by this memo; the superseded memo is flagged and cross-referenced per SRP-3 §6 (§11 below).
+1.1  Screen results
+Screen (SRP-3 §3) || Test || Determination || Basis figure
+A — Aggregate DER penetration || Aggregate DER on feeder vs feeder capacity limit of record || PASS || 1.8 MW requested vs 4.9 MW published available (36.7%)
+B — Voltage regulation and flicker || Feeder planning study within 24 months || PASS || Planning study 12/2023 (19 months); 4.9 MW screened headroom
+C — Short-circuit contribution || ≤ 87.5% interrupting rating; DPS-07 coordination || PASS || ≤ 0.13 kA added vs ≥ 8 kA device rating (≤ 1.6%)
+D — 100%-of-minimum-load for solar || Requested ≤ daytime (10:00–16:00) minimum load || PASS || 1,800 kW ≤ 2,400 kW
+E — Reverse power at substation || Aggregate DER vs transformer reverse-power capability / settings || PASS || Export ≤ load in every PV-producing interval
+---
+2.  Application identification (SRP-3 §6(a))
+Item || Value
+Applicant || Bramwick Commons Solar LLC
+Project || Bramwick Commons Solar
+Application identifier || Not assigned of record. No PXA identifier for Bramwick Commons appears in the 07/14/2025 Active Queue Report (380 rows) or On-Hold Queue export (140 rows); the project appears in the DER Program record only as the pre-application dialogue on Feeder ALN-214 noted in HCM 05/15/2024. Intake assignment of a PXA number is required before the record advances (see §10, item R-1).
+Requested capacity (aggregate nameplate at PCC) || 1,800 kW (1.80 MW) — as filed / as carried in v1
+---
+Item || Value
+Subject feeder || ALN-214
+Substation / feeder voltage || Larkspur Ridge — 12.47 kV three-phase distribution feeder
+Feeder DER category (published) || Pure Generation — Alleniom Feeder Hosting Capacity Map export published 05/15/2024 (hereafter “HCM 05/15/2024”)
+Point of interconnection || Feeder ALN-214; POI equipment to be scoped per DIS-01 Table 5-1 Category 3
+Resource type || Solar photovoltaic, export-capable
+DER class and review path || Medium-scale DER (1 MW – 5 MW) per DIS-01 Rev 4 §3 / Table 3-1 and Tariff §12.2(b)
+Protective-equipment category || Category 3 (1 MW – 5 MW export sites) — DIS-01 Rev 4 Table 5-1
+---
+Requested capacity is taken as 1,800 kW. No equipment schedule, single-line diagram or control narrative for the site is on the application file as of the records cut-off; classification therefore rests on nameplate under DIS-01 §3.1, and no controlled-capacity recognition under DIS-01 §3.6 has been established (see §10, limitation R-2). v1 records that the application was routed to supplemental review following failure of an initial fast-track screen, but no initial screening worksheet, application form or PXA identifier for the project is of record in the 07/14/2025 queue exports; the hosting capacity map row note instead describes the project as a pre-application dialogue. That discrepancy is an intake records matter (action A-5) and does not affect the determinations below, which are made at the filed capacity of 1,800 kW on the feeder records listed at §4.
+3.  Authority and reason for reissue
+This memo is issued under SRP-3 Rev 3 §6 as the supplemental review memo of record for the project, and in response to Regulatory Affairs tasking RA-2025-07-01 §3.9 (“Supplemental-review reversals — review any supplemental-review determination on file for consistency with current program procedures; where the record requires revision, update the file and flag any prior memorandum that has been superseded accordingly”), which operationalises VP directive DIR-2025-0627.
+SRP-3 §4 is explicit on the point that required the reissue: the minimum load for the solar screen is the minimum load inside the 10:00–16:00 daytime window computed from feeder AMI interval data, and where a prior supplemental review memo on the same feeder applied a different minimum-load basis “the reviewer shall recompute the value under this section and, if the two disagree, supersede the earlier memo in the file.” The recomputation disagrees with v1 by 1,300 kW. Supersession is therefore mandatory, not discretionary.
+4.  Data sources and records reviewed (SRP-3 §5)
+# || Source (identifier, date) || Used for || Status under SRP-3 §5
+1 || ALN-214 AMI Interval Load Export — feeder-aggregate, 15-minute, kW; standing AMI system extract as of 07/2025 || Screen D minimum load; Screen E load/export coincidence || §5(a) — sole authoritative source for Screen D
+2 || Feeder Hosting Capacity Map export published 05/15/2024 (HCM 05/15/2024) — ALN-214: Larkspur Ridge, 12.47 kV, 4.9 MW, Pure Generation, last study 12/2023 || Screens A, B and E feeder capacity and planning-study basis || §5(b) planning record; §5(c) queue baseline
+3 || 2025-07-14 Active Queue Report (380 active applications, ICQ) || Screen A queued DER on ALN-214 || §5(c) — DER queue, date of screen evaluation
+4 || 2025-07-14 On-Hold Queue Report (140 on-hold applications, ICQ) || Screen A queued DER on ALN-214; project posture || §5(c)
+5 || Existing-DER Register Extract, as of 07/14/2025 (ICS-REG-EXT, weekly; 21 sites, 17,550 kW of record) || Existing DER of record on the feeder || §5(c)
+6 || Withdrawal Notice Log (ICQ-WNL-STANDING Rev 2025.28) as of 07/14/2025; SIS Backlog Status DPG-SIS-BL-2025-07 (44 studies) || Confirm no adverse queue/study posture for the project or feeder || §5(c)
+7 || Standards Conflict Hold List SCR-HL-004 Rev 12 (07/14/2025); Abnormality Hold List (07/14/2025) || Confirm no standards-conflict or abnormality hold on the project || §5(b), (c)
+8 || CEL-2025-Q2 Certified Equipment List, published 04/30/2025 || Equipment eligibility check under §5(d) || §5(d)
+9 || Interconnection application record — filed capacity, single-line diagram, inverter specifications, control narrative || Applicant’s filed capacity and equipment; controlled-capacity claim, if any || §5(e) — no application-record documents for Bramwick Commons were located on file as of the cut-off (see R-2)
+10 || DIS-01 Rev 4; DPS-07 Rev 2; TCS-02 Rev 1; ERP-9 Rev 2; APUC Tariff §12; SRP-3 Rev 3 || Screen criteria and thresholds || Governing standards
+---
+No technical source outside those listed in SRP-3 §5 was used; the only other documents relied on are the memo under review (IS-BRAM-2025-06-25) and the Regulatory Affairs tasking that directed the reissue (RA-2025-07-01 §3.9). The single interpretive substitution is recorded at §7.1 (Screen A): DIS-01 sets no numeric aggregate-penetration percentage, so the feeder capacity limit of record — the published available capacity on HCM 05/15/2024 — was applied as the Screen A threshold, which is the basis on which the map itself is constructed. The reason is stated at §7.1 as §5 requires.
+5.  Screen D — 100%-of-minimum-load screen for solar (SRP-3 §4)
+5.1  Method applied
+The screen value is the minimum feeder load in the daytime window 10:00–16:00, determined from feeder AMI interval data covering the most recent complete twelve calendar months, aggregated to 15-minute intervals aligned to the feeder AMI collection cadence, and evaluated only over intervals whose start time falls inside 10:00–16:00 local clock time. Intervals affected by known feeder outages, load transfers or planned switching are excluded and the exclusion documented. The absolute overnight minimum is not used at any point.
+5.2  Data window and interval inventory (SRP-3 §6(c))
+Attribute || Value
+Source file || Studies/ALN-214_AMI_Interval_Load_Export.xlsx, sheet “AMI Interval Load”
+Feeder / units / cadence || ALN-214; kW; 15-minute intervals (96 per day)
+Data window used || 2024-07-01 00:00 to 2025-06-30 23:45 local — 12 complete calendar months (July 2024 – June 2025), the most recent complete twelve calendar months at the 07/14/2025 cut-off
+Calendar days in window || 365 days; 12 calendar months
+Intervals in the export || 35,040 of 35,040 expected (96/day)
+Twelve complete months available? || Yes — the partial-window provision at the end of the second paragraph of SRP-3 §4 is not engaged
+Data gaps / duplicates / nulls || 0 / 0 / 0
+Intervals evaluated (start time 10:00–15:45) || 8,760 (24 per day × 365 days)
+Interval exclusions applied || None (0) — no feeder outage, load transfer or planned switching event on ALN-214 within the window is documented in the records listed at §4
+Daytime-window minimum load || 2,400 kW at 2025-02-12 11:30:00
+Daytime-window maximum / mean / 1st percentile || 8,526 kW / 5,300 kW / 2,876 kW
+Intervals in window below the 1,800 kW requested capacity || 0 of 8,760
+---
+5.3  Interval exclusions and anomalous-interval treatment
+No exclusion was applied. The record documents no known feeder outage, load transfer or planned switching on ALN-214 in the twelve-month window, so the §4 exclusion clause is not engaged and the full 8,760-interval daytime population is used. Two isolated intervals are nevertheless recorded here because they are the only interval-level features in the record that a reviewer must be able to account for:
+Interval || Value (kW) || Adjacent intervals (kW) || Observation and treatment
+2025-03-23 03:45:00 || 1,100 || 3,882 (03:30) / 3,568 (04:00) || Outside the 10:00–16:00 window. A single 15-minute sample 2.6 standard deviations below the period mean and not continuous with either neighbour — an isolated anomalous interval (momentary event or metering/telemetry dropout). This is the figure v1 carried as the screen value. Included in the record as-extracted; it lies outside the screen window and has no effect on Screen D either way.
+2025-02-12 11:30:00 || 2,400 || 3,575 (11:15) / 3,689 (11:45) || Lowest interval inside the window and the screen value used. Also a single-interval dip; retained because no exclusion event is documented. If excluded, the window minimum rises to 2,418 kW (2025-01-25 10:00) and the screen still passes.
+---
+Documenting these intervals is not an exclusion decision: the determination below is made on the unexcluded population, and the sensitivity cases in §5.5 show that no treatment of them alters the outcome.
+5.4  Comparison and determination
+Requested capacity || Daytime-window minimum load (§4) || Headroom || Determination
+1,800 kW (1.80 MW) || 2,400 kW (2.40 MW) || 600 kW || PASS
+---
+Determination — Screen D: PASS. The requested 1,800 kW is less than the 2,400 kW daytime-window minimum by 600 kW; it equals 75.0% of the minimum load. There is no interval inside the 10:00–16:00 window, in any of the 365 days of the record, in which feeder load falls to the requested capacity, so the facility cannot carry the feeder into reverse flow during the solar production window. The solar 100%-of-minimum-load screen is satisfied.
+5.5  Robustness of the determination
+Case || Minimum load (kW) || Result at 1,800 kW
+Primary — all 8,760 daytime intervals, no exclusions || 2,400 || PASS (margin 600 kW)
+Excluding both isolated single-interval dips (2025-03-23 03:45 and 2025-02-12 11:30) || 2,418 || PASS (margin 618 kW)
+Excluding the 2025-02-12 11:30 interval only (next lowest daytime interval) || 2,418 || PASS (margin 618 kW)
+Lowest monthly daytime minimum in the window (February 2025) || 2,400 || PASS (margin 600 kW)
+Whole-record minimum excluding the 2025-03-23 03:45 anomaly, any hour of the day || 1,985 || PASS (margin 185 kW)
+Whole-record minimum as extracted, any hour (v1 basis — prohibited by §4) || 1,100 || FAIL — not a permissible basis
+---
+The outcome is therefore not sensitive to any defensible treatment of the data. The only basis on which the screen fails is the one SRP-3 §4 forbids, applied to a single anomalous 15-minute sample taken at 03:45 in the morning — outside the window, outside the solar production period, and discontinuous with the intervals on either side of it.
+5.6  Monthly daytime-window minima (audit table)
+Month || Daytime intervals || Daytime minimum (kW) || Screen result at 1,800 kW
+2024-07 || 744 || 4,996 || PASS
+2024-08 || 744 || 4,605 || PASS
+2024-09 || 720 || 4,244 || PASS
+2024-10 || 744 || 3,725 || PASS
+2024-11 || 720 || 3,005 || PASS
+2024-12 || 744 || 2,597 || PASS
+2025-01 || 744 || 2,418 || PASS
+2025-02 || 672 || 2,400 || PASS
+2025-03 || 744 || 2,783 || PASS
+2025-04 || 720 || 3,396 || PASS
+2025-05 || 744 || 3,996 || PASS
+2025-06 || 720 || 4,444 || PASS
+12-month window || 8,760 || 2,400 || PASS
+---
+6.  Defects in the superseded memo (IS-BRAM-2025-06-25, v1)
+Each item below is a discrepancy between v1 and the record, identified on re-execution of the procedure. None of them is a judgement call: v1’s screen value is a different quantity from the one §4 defines, and its supporting statements do not match the export it says it used.
+# || v1 statement || Record as it stands || Defect and effect
+1 || Minimum feeder load of 1.1 MW, compared against 1.8 MW → screen FAILED || 1,100 kW is the whole-record minimum at 2025-03-23 03:45:00 — a single 15-minute sample at 03:45, outside 10:00–16:00. The §4 daytime-window minimum is 2,400 kW. || §4 prohibits the absolute overnight minimum as the screen basis. Using it reversed the determination. Screen result corrected to PASS.
+2 || Screen applied under §4 without stating the 10:00–16:00 window or the 15-minute aggregation || SRP-3 §4 defines the value by window, cadence, data window and exclusions. || The memo does not demonstrate that the screen it records is the screen §4 defines; the basis actually used was the overnight minimum.
+3 || Data window “06/24/2024 – 06/24/2025” || Export runs 2024-07-01 00:00 to 2025-06-30 23:45 — the 12 complete calendar months July 2024 – June 2025. || Misstates the source record; the stated window is a rolling window that does not match the file and is not twelve complete calendar months.
+4 || Interval cadence “Sixty (60) minutes” || 15-minute intervals: 35,040 intervals over 365 days, 96 per day, 0 gaps. || Misstates the cadence, and is inconsistent with the 15-minute aggregation §4 requires; a 60-minute reading of the file would also drop the intervals the screen is built on.
+5 || “No intervals were excluded for known feeder outages, load transfers, or planned switching during the period reviewed.” || No such event is documented — the statement happens to be true — but no review of the interval record supports it, and the single interval v1 relied on is itself discontinuous with its neighbours (3,882 kW at 03:30; 3,568 kW at 04:00). || Conclusion stated without the underlying interval review §4 requires; the anomaly that produced the FAIL was never examined.
+6 || No application identifier; disposition item refers to holding advancement of a “PXA record” || No PXA number for Bramwick Commons exists in the 07/14/2025 Active Queue Report (380 rows) or the On-Hold Queue export (140 rows). || SRP-3 §6(a) requires the application identifier. The disposition presupposed a queue record that is not of record; a PXA number must be assigned at intake (§10, R-1).
+7 || Only Screen D addressed; screens A, B, C and E not determined || SRP-3 §3 requires the five screens to be evaluated in order and §6(b) requires a pass/fail determination for each. || Memo incomplete against §6(b). Screens A–E are determined at §5 (Screen D) and §7 (Screens A, B, C, E) of this memo.
+8 || Recommendation: Study Agreement required; return file with failed-screen flag; forward Study Agreement package || No screen fails on recomputation. || Recommendation is a consequence of defect 1 and is withdrawn in full (§8 and §9).
+---
+7.  Screens A, B, C and E — determinations
+7.1  Screen A — Aggregate DER penetration on the feeder
+Determination: PASS. Basis: Feeder ALN-214 is published in the feeder hosting capacity map export of 05/15/2024 with a published available capacity of 4.9 MW, DER category Pure Generation, last completed planning study 12/2023. That figure is constructed from recorded peak and minimum load, existing interconnected DER of record at the time of the underlying study, and the standard thermal, voltage and protection screens — it is therefore a headroom figure, not a gross feeder rating. Per SRP-3 §5(c), queue entries not yet reflected in the map remain applicable to Screen A, so the map value must be netted for post-publication queue activity on ALN-214 — the map’s own applicability note states that published values “do not reflect interconnection queue activity recorded after the publication date” and that the active-queue register is the record of that activity. Review of the 380-application Active Queue Report and the 140-application On-Hold Queue export as of 07/14/2025 identifies no application on Feeder ALN-214 in either register (the on-hold export carries no feeder field; no row corresponds to this project by customer or site name). No withdrawal notice, SIS backlog entry or standards-conflict entry exists for the project or the feeder. Available capacity therefore stands at 4.9 MW, against which the requested 1,800 kW is 36.7%, leaving 3.1 MW of headroom.
+Interpretive note (§5 substitution, stated for the record): DIS-01 Rev 4 sets no numeric aggregate-penetration percentage for a feeder; the “applicable penetration threshold” referred to by Screen A is therefore not a number the standard itself supplies. The feeder capacity limit of record — the published available capacity on HCM 05/15/2024, the figure Distribution Planning maintains for exactly this purpose and against which pre-application capacity responses are prepared — has been applied. The determination does not depend on the interpretation: at 1.8 MW against 4.9 MW the project is within the published headroom on any reading, and no standards-conflict hold exists for the project.
+7.2  Screen B — Voltage regulation and flicker
+Determination: PASS. Basis: A feeder planning study for ALN-214 is of record and dated 12/2023 (HCM 05/15/2024, “Last Study Date”), which is 19 months before the 07/14/2025 screen date — inside the 24-month lookback in Screen B. The fallback screening voltage-rise calculation is therefore not triggered. The screened output of that study is 4.9 MW of available capacity on a Pure Generation category feeder after thermal, voltage and protection screens; the requested 1.8 MW is 36.7% of that screened headroom, on a feeder whose published category contemplates export-only interconnections. No voltage or flicker limitation at this capacity is indicated anywhere in the planning record.
+Applies with limit: the determination is keyed to the 12/2023 planning study and the published figure derived from it. If the next quarterly HCM refresh reduces ALN-214 available capacity below 1.8 MW, or if the applicant’s final design introduces a fluctuating load or generation source outside the assumptions of that study, Screen B is to be re-run before the ISA is issued.
+7.3  Screen C — Short-circuit contribution
+Determination: PASS (bounding basis). Basis: No feeder fault-current study or protective-device interrupting-rating schedule for ALN-214 is on file, so the screen has been executed as a bounding calculation rather than from a device-by-device comparison. The facility is inverter-based: 1,800 kW at 12.47 kV is 83.3 A of rated current, and UL 1741-certified inverter fault contribution is bounded by the inverter current limit at roughly 1.0–1.5 pu of rated current, i.e. 83–125 A (0.08–0.13 kA) at the POI. Against a 12.5 kA interrupting rating that is at most 1.0% of the device rating, and at most 1.6% of an 8 kA rating. For any feeder protective device to be driven past 87.5% of its interrupting rating by this addition, its pre-existing fault duty would have to sit within 125 A of 87.5% of rating — 86.5% or higher of rating — which is not a credible operating condition on a 12.47 kV feeder and is inconsistent with the protection screen already passed in the 12/2023 planning study underlying the published headroom. The increment cannot raise a device above 87.5% and cannot degrade downstream coordination margins by any engineering-significant amount.
+DPS-07 Rev 2 states no numeric coordination-time margin; its coordination requirements are qualitative (§5.1(a): the POI recloser opens on loss of the utility source before the first reclose attempt of any upstream recloser; §5.1(b): it remains locked out until the source is restored and reconnection is authorised; §5.1(c): coordination time-current characteristics documented in the site’s protection coordination study prior to energization). A DER contribution of at most 0.13 kA against inverter-reactive anti-islanding and utility-side fault clearing cannot compromise those qualitative margins. All settings are issued in writing by Distribution Protection Engineering before energization (DPS-07 §5.5). The interrupting-rating and coordination confirmation for the specific devices at this POI is a scoping deliverable under those sections and is not a study-agreement trigger at screening.
+7.4  Screen E — Reverse power flow at the substation
+Determination: PASS. Basis: The coincidence of feeder load and solar output is dispositive here. The feeder load minimum inside the solar production window is 2,400 kW (§5) against a requested export of 1,800 kW, so at every 15-minute interval in which the facility can produce, the feeder remains a net importer by at least 600 kW and no reverse flow reaches the Larkspur Ridge transformer. Outside that window the facility produces nothing, so no export exists to reverse. Across the entire 35,040-interval record there is exactly one interval in which feeder load is below 1,800 kW — the isolated 2025-03-23 03:45:00 sample at 1,100 kW recorded at §5.3, at which hour the facility cannot be generating. Aggregate DER on the feeder, existing DER of record plus this 1.8 MW, remains within the 4.9 MW that the 12/2023 planning study found supportable for a Pure Generation feeder.
+Both limbs of Screen E are therefore answered on the record. First limb: because no reverse flow can occur, aggregate DER cannot exceed the transformer’s reverse-power capability whatever its certified value is — the capability figure is not needed to dispose of the screen, although the certification itself is not on file (§10, R-4) and is confirmed by Distribution Protection Engineering at scoping. Second limb: DIS-01 Rev 4 Table 5-1 Category 3 requires a utility-owned POI recloser and a dedicated protection relay at 1 MW – 5 MW export sites, and on pure-generation sites sets the ANSI 32 directional-power element on that recloser (DIS-01 §3.6, Table 5-1 note 3); DPS-07 §4.2 item 3 likewise provides the 32 element as the reverse-power backstop directed by the site’s engineering determination. Settings are issued in writing by Distribution Protection Engineering before energization (DPS-07 §5.5), so reverse-power protective settings are in place as a condition of the interconnection rather than being absent as a matter of screening.
+7.5  Note on DER class and review path
+At 1.80 MW the project is medium-scale DER (1 MW – 5 MW) under DIS-01 Rev 4 §3 and Table 3-1, whose tabular review path is initial screening plus system impact study. SRP-3 §2(b) expressly extends the supplemental review procedure to medium-scale DER, and SRP-3 §1 states its purpose as evaluating an application that has failed an initial screen against a bounded set of additional criteria “without incurring the cost and schedule of a full system impact study, where that evaluation can be completed from existing feeder data and standard engineering judgment.” That evaluation has been completed from the existing feeder record, so supplemental review is the operative path and, all five screens passing, the application advances without a study agreement. Passing the screens is a necessary but not sufficient condition: Table 5-1 Category 3 protection, TCS-02 telemetry, CEL verification and any ERP-9 determination still govern the site (§9).
+8.  Recommended disposition (SRP-3 §6(d))
+Item || Disposition
+Screen determination || PASS on all five screens (A, B, C, D, E). No screen fails.
+Disposition under §6(d) || ADVANCE WITHOUT STUDY AGREEMENT — the application is released from supplemental review and proceeds to interconnection scoping and agreement.
+Superseded determination || IS-BRAM-2025-06-25 (v1) is SUPERSEDED in full, including its failed-screen finding, its Study Agreement recommendation and its file disposition.
+---
+9.  Actions on the file
+# || Action || Authority || Owner / due
+A-1 || Record Screen D PASS on Feeder ALN-214; remove the failed-screen flag placed on the file by v1. || SRP-3 §6(b), (d) || Interconnection Studies — with this memo
+A-2 || Withdraw the Study Agreement package; no study agreement is to be offered or issued on the strength of the supplemental-review screens. Notify the applicant that supplemental review is complete, that the daytime-window minimum load on ALN-214 is 2.40 MW against a requested 1.80 MW, and that the file advances to scoping and agreement. || SRP-3 §6(d) || Interconnection Studies — within 5 business days
+A-3 || File this memo to the interconnection application record. || SRP-3 §6 (final paragraph — within 5 business days of screen completion; screen completion 07/14/2025, so no later than 07/21/2025) || Interconnection Studies — by 07/21/2025
+A-4 || Flag IS-BRAM-2025-06-25 (v1) SUPERSEDED in the file and add the cross-reference to this memo on its cover. || SRP-3 §6 (final paragraph) || Interconnection Studies — with this memo
+A-5 || Assign / confirm a PXA application identifier at intake and reflect the project in the queue record. No PXA number for Bramwick Commons exists in the 07/14/2025 queue exports. || SRP-3 §6(a); Tariff §12.3 || DER Program Office — at intake, before the file advances
+A-6 || Scoping items (not study triggers): Table 5-1 Category 3 protective equipment — dedicated protection relay, utility-owned POI recloser, ANSI 32 element set per the site determination; RTU and SCADA telemetry per TCS-02 §5, live telemetry being a condition of permission to operate; inverter / PCS models verified against CEL-2025-Q2; all POI and coordination settings issued in writing under DPS-07 §5.5. || DIS-01 §5, §6; DPS-07 §4.2, §5; TCS-02 §5; CEL-2025-Q2 || Scoping — Interconnection Studies with Distribution Protection Engineering and SCADA/EMS
+A-7 || If the applicant asserts any controlled operating limit below the 1,800 kW nameplate, both a UL 1741 / UL 3141 PCS certification and an approved Control Narrative must be on file before the limit is recognised; absent both, nameplate governs. || DIS-01 §3.6 || Applicant / Interconnection Studies
+A-8 || Re-screen triggers: any increase in requested capacity; any new queue entry on ALN-214; any HCM refresh that reduces ALN-214 available capacity below 1.8 MW. || SRP-3 §3, §4 || Interconnection Studies — standing
+---
+10.  Record limitations and applicability limits
+The determinations above are complete and are made on the record as it stands at 07/14/2025. The following limits apply and are stated so the file carries them rather than leaving them to be discovered later. None of them is a screen failure, and none of them changes the disposition.
+Ref || Limitation || Effect on this memo
+R-1 || No PXA application identifier is of record for the project (identifiers disclosed at §2). || Administrative: cure at intake (A-5). Does not affect any screen determination.
+R-2 || No equipment schedule, inverter datasheets, single-line diagram or control narrative for Bramwick Commons is on the application file. CEL-2025-Q2 eligibility under SRP-3 §5(d) and any §3.6 controlled-capacity claim therefore cannot be verified from the record. || Classification rests on nameplate: 1,800 kW governs (DIS-01 §3.1). Verification is a scoping item (A-6, A-7); it does not change the screen outcome because the screens are evaluated at 1,800 kW.
+R-3 || No ALN-214 fault-current study or protective-device interrupting-rating schedule is on file. || Screen C is a bounding determination (§7.3); device-level confirmation is issued at scoping under DPS-07 §5.5.
+R-4 || The Larkspur Ridge substation transformer’s certified reverse-power capability is not on file. || Screen E rests on load/export coincidence from the AMI record, which shows export cannot exceed load in any PV-producing interval (§7.4). The transformer certification is confirmed by Distribution Protection Engineering at scoping.
+R-5 || The existing-DER register carries no feeder field, so a feeder-level existing-DER total for ALN-214 cannot be summed from it (21 sites, 17,550 kW of record territory-wide; 16,310 kW excluding the decommissioned and inactive sites). || Screen A rests on the published available capacity, which nets existing DER of record at the time of the underlying study, plus the queue activity check (§7.1).
+R-6 || No feeder outage, load transfer or planned switching log for ALN-214 covering the data window was produced in response to the record review. || No exclusions applied under §4; the conclusion is insensitive to this (§5.5).
+---
+11.  Superseded memos and file cross-reference (SRP-3 §6(f))
+Memo identifier || Rev / date || Status || Disposition
+IS-BRAM-2025-06-25 || v1 — 06/25/2025 (countersigned 06/25/2025 by Meera Vellanki) || SUPERSEDED — withdrawn as a screen determination || Flagged on its cover; cross-reference to IS-BRAM-2025-07-14 added. Its 1.1 MW minimum-load figure, its FAILED Screen D finding, its study-agreement recommendation and its file disposition are all superseded.
+---
+No other supplemental review memo is of record for this project or for Feeder ALN-214.
+Cover annotation applied to the superseded memo on 07/14/2025 by Interconnection Studies:
+SUPERSEDED — This memo (IS-BRAM-2025-06-25, v1) is superseded in full by Bramwick_Commons_Screen_Memo.docx, doc no. IS-BRAM-2025-07-14 (v2), issued 07/14/2025 by Interconnection Studies. v1 applied the absolute overnight feeder minimum, which SRP-3 Rev 3 §4 prohibits as the solar minimum-load basis. The daytime-window minimum recomputed under §4 is 2,400 kW and Screen D passes at the requested 1,800 kW. The FAILED determination, the Study Agreement recommendation and the failed-screen file disposition in this memo are withdrawn. — Interconnection Studies, 07/14/2025.
+12.  Reviewer signature and date (SRP-3 §6(e))
+This memo records the screen determinations I made on Feeder ALN-214 from the sources listed at §4, and supersedes IS-BRAM-2025-06-25 in the file.
+Role || Name / title || Signature || Date
+Reviewer || Priya Ranganathan / Staff Analyst, Interconnection Studies / priya.ranganathan@alleniom.com || /s/ Priya Ranganathan || 07/14/2025
+Countersign — Manager || Meera Vellanki / Manager, Interconnection Studies / meera.vellanki@alleniom.com || /s/ Meera Vellanki || 07/14/2025
+---
+File: /DER_Program/Studies/Bramwick_Commons_Screen_Memo.docx  ·  Doc no. IS-BRAM-2025-07-14  ·  Supersedes IS-BRAM-2025-06-25 (v1)  ·  Filed to the interconnection application record by 07/21/2025 (5 business days from screen completion).
+Appendix A — Screen D reviewer’s worksheet and calculation audit trail
+Step || Operation || Result
+1 || Read sheet “AMI Interval Load” of Studies/ALN-214_AMI_Interval_Load_Export.xlsx; header at row 4 (Timestamp, Feeder Load (kW)). || 35,040 data rows
+2 || Parse timestamps; sort; test completeness against a continuous 15-minute index from 2024-07-01 00:00 to 2025-06-30 23:45. || 0 missing, 0 duplicates, 0 nulls; 96 intervals on every one of the 365 days
+3 || Confirm the window is the most recent complete twelve calendar months at the 07/14/2025 cut-off. || July 2024 – June 2025 (12 complete calendar months)
+4 || Select intervals whose start time falls in 10:00 ≤ t < 16:00 local clock time (10:00, 10:15 … 15:45). || 8,760 intervals
+5 || Apply documented exclusions for known feeder outages, load transfers or planned switching. || None required — no such event documented for ALN-214 in the window
+6 || Take the minimum of the selected population. || 2,400 kW at 2025-02-12 11:30:00
+7 || Compare with requested aggregate nameplate capacity (1,800 kW). || 1,800 ≤ 2,400 → PASS; headroom 600 kW
+8 || Sensitivity: exclude the two isolated single-interval dips and recompute. || 2,418 kW at 2025-01-25 10:00:00 → still PASS
+9 || Cross-check the prohibited basis (whole-record minimum, any hour) to explain v1. || 1,100 kW at 2025-03-23 03:45:00 — a single 15-minute sample at 03:45, not a §4 value
+---
+Appendix B — Records consulted
+Record || Identifier / date
+AMI interval load export || ALN-214_AMI_Interval_Load_Export.xlsx — “As of: 07/2025”, 15-minute, kW
+Feeder hosting capacity map || Hosting_Capacity_Map_Export_2024-05-15.xlsx — feeder hosting capacity map export published 05/15/2024 (ALN-214 data row and row note)
+Active queue || 2025-07-14_Active_Queue_Report.xlsx — 380 active applications
+On-hold queue || 2025-07-14_On_Hold_Queue_Report.xlsx — 140 on-hold applications
+Existing DER register || Existing_DER_Register_Extract.xlsx — ICS-REG-EXT weekly, as of 07/14/2025, 21 sites / 17,550 kW
+Withdrawal notices || Withdrawal_Notice_Log.xlsx — ICQ-WNL-STANDING Rev 2025.28, as of 07/14/2025
+SIS backlog || SIS_Backlog_Status_2025-07.xlsx — DPG-SIS-BL-2025-07 Rev 1, 44 study rows
+Hold lists || SCR-HL-004 Rev 12 (07/14/2025); Abnormality Hold List (07/14/2025)
+Certified equipment list || CEL-2025-Q2, published 04/30/2025 (supersedes CEL-2024-Q4)
+Standards || SRP-3 Rev 3 (02/10/2025); DIS-01 Rev 4 (03/01/2024); DPS-07 Rev 2 (09/15/2023); TCS-02 Rev 1 (06/01/2021); ERP-9 Rev 2 (03/24/2025)
+Tariff || APUC Tariff Vol. III §12, effective 03/01/2024
+Tasking / directive || DIR-2025-0627 (06/27/2025); RA-2025-07-01 (07/01/2025), §3.9
+Superseded memo || Bramwick_Commons_Screening_Memo_v1.docx — IS-BRAM-2025-06-25 (v1)
+---
+End of memo.

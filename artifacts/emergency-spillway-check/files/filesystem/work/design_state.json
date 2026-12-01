@@ -1,0 +1,26 @@
+{
+  "memo": {
+    "to": "Callaway Land Partners \u2014 Attention: Garrett Nokes, Vice President \u2014 Land Development",
+    "cc": "Lee Chastain, Callaway Land Partners; Max Braddock, PM, Sundial Engineering & Survey; Priya Sarwal, Sundial Engineering & Survey; Project File P:/2201-03 Desert Sage Ranch Ph 3",
+    "from": "Jonathan R. Kessler, PE \u2014 Principal-in-Charge and Engineer of Record, Nevada PE No. 14203",
+    "date": "October 31, 2026",
+    "subject": "Sheet C-9 emergency spillway \u2014 adequacy as drawn, response to Public Works Comment G-4, and the revised spillway detail and basin notes"
+  },
+  "site": {
+    "z_bottom": 2851.0,
+    "z_wse": 2857.91,
+    "z_crest": 2858.5,
+    "z_tob": 2859.2,
+    "z_grade": 2853.0,
+    "z_outfall_invert": 2850.75,
+    "z_tob_rev": 2859.7,
+    "z_grade_outfall_stub": 2850.75,
+    "q_in": 88.4,
+    "q_out_crest": 41.5,
+    "q_out_wse": 27.9,
+    "l_weir": 20.0,
+    "b_weir": 6.0,
+    "l_weir_rev": 40.0,
+    "alloc_acft": 6.4
+  }
+}

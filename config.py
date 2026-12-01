@@ -13,7 +13,8 @@ import re
 # =====================================================================
 # 1. 模式与模型推理参数（在此集中调参）
 # =====================================================================
-DEFAULT_ECONOMY_MODE = True  # "1" 开启省额度模式，"0" 开启全配冲榜模式
+DEFAULT_ECONOMY_MODE = True  # "1" 开启省额度/免费层模式，"0" 开启全配冲榜模式
+DEFAULT_ECONOMY_EFFORT_HEAVY = "high"  # v4: 主求解保持 high 推理深度，避免省思考损伤 G=1 可行性与约束召回
 DEFAULT_MAX_OUTPUT_TOKENS = 32_768
 DEFAULT_MIN_OUTPUT_TOKENS = 1_024
 DEFAULT_REASONING_LIGHT = "low"  # 摘要压缩 / 超时收尾等轻任务推理强度
@@ -29,22 +30,25 @@ DEFAULT_FINISH_MARGIN_SEC = 180  # 最后 3 分钟强制收尾交付，避免硬
 DEFAULT_WRAP_UP_SEC = 180  # 收尾总结调用的最大等待秒数
 DEFAULT_MIN_STEP_SEC = 120  # 开启下一轮复核/修复至少需要的剩余秒数
 DEFAULT_MAX_EMPTY_NUDGES = 2  # 连续空回复最多追问次数
-DEFAULT_MAX_WORKER_TURNS = 160  # 单轮求解安全上限（避免死循环烧额度）
+DEFAULT_MAX_WORKER_TURNS = 120  # v3: 主求解单轮上限（留足余量并在结束前 10/3 轮强制提醒落盘）
+DEFAULT_MAX_FIX_TURNS = 50  # v3: 前置门控/总工复核后的定向修复轮次上限
+DEFAULT_WRAP_UP_WARNING_TURNS = 10  # v3: 距上限 10 轮停止探索，转入最优方案写盘
+DEFAULT_FINAL_FLUSH_TURNS = 3  # v3: 距上限 3 轮触发紧急落盘与 check_deliverables 校验
 
-# 省额度模式与全配冲榜模式差异化预设
+# 省额度/高缓存模式与全配冲榜模式差异化预设（v3 防频繁摘要破坏前缀缓存；v2 原值见注释）
 ECONOMY_PRESET = {
-    "compact_at_tokens": 100_000,
-    "tool_result_chars": 16_000,
-    "keep_recent_results": 8,
+    "compact_at_tokens": 120_000,   # v3: 提高至 120k，避免百轮求解中途反复摘要打断 90%+ 前缀缓存（v2: 64_000）
+    "tool_result_chars": 16_000,    # v4: 放宽单次工具输出裁剪阈值（v3: 14_000）
+    "keep_recent_results": 8,       # v3: 保留最近 8 条工具输出（v2: 6）
     "keep_recent_images": 2,
     "default_pdf_dpi": 150,
     "max_image_side_px": 1280,
-    "max_verify_turns": 6,
-    "max_fix_rounds": 1,
+    "max_verify_turns": 18,         # v4.2: 给足独立总工运行整合验证脚本、IFC/CAD 核查与跨文件数值对账的轮次（v4: 12）
+    "max_fix_rounds": 2,            # v4: PASS 时立即退出；允许首轮修复后再复验防回归（v3: 1）
 }
 
 FULL_PRESET = {
-    "compact_at_tokens": 160_000,
+    "compact_at_tokens": 180_000,
     "tool_result_chars": 30_000,
     "keep_recent_results": 12,
     "keep_recent_images": 3,
@@ -65,7 +69,8 @@ DEFAULT_MAX_IMAGE_BYTES = 4 * 1024 * 1024
 DEFAULT_DIRECT_MCP_CHARS = 40_000
 DEFAULT_MAX_TOOLS = 128
 DEFAULT_REQUEST_TIMEOUT_SEC = 900
-DEFAULT_RETRY_WAITS = (5, 15, 30, 60, 120)
+# v2: 延长 429/503 退避序列至 ~16 分钟总窗口（v1: (5, 15, 30, 60, 120)），受剩余任务时间保护不卡死短任务
+DEFAULT_RETRY_WAITS = (8, 15, 30, 45, 60, 90, 120, 120, 120, 120, 120, 120)
 DEFAULT_TMP_GLOB = "/tmp/.ple_*"
 
 # OpenAI/Claude/Gemini/vLLM 常见错误正则
@@ -156,6 +161,9 @@ class HarnessConfig:
   min_step_sec: int
   max_empty_nudges: int
   max_worker_turns: int
+  max_fix_turns: int
+  wrap_up_warning_turns: int
+  final_flush_turns: int
   compact_at_tokens: int
   context_margin_tokens: int
   tool_result_chars: int
@@ -184,11 +192,12 @@ def load_config() -> HarnessConfig:
   model_name = os.environ.get("MODEL_NAME", "")
   economy_mode = _env_bool("ECONOMY_MODE", DEFAULT_ECONOMY_MODE)
   preset = ECONOMY_PRESET if economy_mode else FULL_PRESET
-  default_heavy = (
-      "max"
-      if any(m in model_name.lower() for m in MAX_EFFORT_MODELS)
-      else "high"
-  )
+  if economy_mode:
+    default_heavy = DEFAULT_ECONOMY_EFFORT_HEAVY
+  elif any(m in model_name.lower() for m in MAX_EFFORT_MODELS):
+    default_heavy = "max"
+  else:
+    default_heavy = "high"
   effort_heavy = os.environ.get("REASONING_EFFORT") or default_heavy
   effort_light = os.environ.get("REASONING_EFFORT_LIGHT") or (
       DEFAULT_REASONING_LIGHT
@@ -221,6 +230,13 @@ def load_config() -> HarnessConfig:
       min_step_sec=_env_int("MIN_STEP_SEC", DEFAULT_MIN_STEP_SEC),
       max_empty_nudges=DEFAULT_MAX_EMPTY_NUDGES,
       max_worker_turns=_env_int("MAX_WORKER_TURNS", DEFAULT_MAX_WORKER_TURNS),
+      max_fix_turns=_env_int("MAX_FIX_TURNS", DEFAULT_MAX_FIX_TURNS),
+      wrap_up_warning_turns=_env_int(
+          "WRAP_UP_WARNING_TURNS", DEFAULT_WRAP_UP_WARNING_TURNS
+      ),
+      final_flush_turns=_env_int(
+          "FINAL_FLUSH_TURNS", DEFAULT_FINAL_FLUSH_TURNS
+      ),
       compact_at_tokens=_env_int(
           "COMPACT_AT_TOKENS", preset["compact_at_tokens"]
       ),

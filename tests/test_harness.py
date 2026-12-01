@@ -110,8 +110,17 @@ def test_config_presets_and_model_detection(monkeypatch: pytest.MonkeyPatch) -> 
   assert cfg_eco.effort_heavy == "high"
   assert cfg_eco.effort_light == "low"
   assert cfg_eco.cache_mark is False
-  assert cfg_eco.max_verify_turns == 6
-  assert cfg_eco.max_fix_rounds == 1
+  assert cfg_eco.compact_at_tokens == 120_000
+  assert cfg_eco.max_verify_turns == 18
+  assert cfg_eco.max_worker_turns == 120
+  assert cfg_eco.max_fix_turns == 50
+  assert cfg_eco.wrap_up_warning_turns == 10
+  assert cfg_eco.final_flush_turns == 3
+  assert cfg_eco.max_fix_rounds == 2
+
+  monkeypatch.setenv("MODEL_NAME", "gemini-3.8-flash")
+  monkeypatch.setenv("ECONOMY_MODE", "0")
+  assert config.load_config().effort_heavy == "high"
 
   monkeypatch.setenv("MODEL_NAME", "claude-opus-5-5")
   monkeypatch.setenv("ECONOMY_MODE", "0")
@@ -222,32 +231,75 @@ def _make_docx(path: Path, text: str) -> None:
 
 
 def test_deliverable_audit_script_detects_xlsx_docx_zip_issues(tmp_path: Path) -> None:
-  """验证确定性审计脚本能检出 Excel 报错/未缓存公式、空 Word 及 Zip 内嵌损坏文件。"""
+  """验证确定性审计脚本能检出 Excel 报错/未缓存公式、空 Word、NaN JSON/CSV、Py 语法错及 Zip 内截断 DXF。"""
   ok_xlsx = tmp_path / "ok.xlsx"
   err_xlsx = tmp_path / "err.xlsx"
   uncached_xlsx = tmp_path / "uncached.xlsx"
   empty_docx = tmp_path / "empty.docx"
+  bad_json = tmp_path / "bad.json"
+  bad_py = tmp_path / "bad.py"
+  bad_csv = tmp_path / "bad.csv"
+  bad_dxf = tmp_path / "bad.dxf"
+  bad_ifc = tmp_path / "bad_unit.ifc"
+  ok_ifc = tmp_path / "ok.ifc"
   pkg_zip = tmp_path / "submission.zip"
 
   _make_xlsx(ok_xlsx)
   _make_xlsx(err_xlsx, error_cell=True)
   _make_xlsx(uncached_xlsx, uncached=True)
   _make_docx(empty_docx, "")
+  bad_json.write_text('{"cost": NaN}', encoding="utf-8")
+  bad_py.write_text("def f(:\n  pass\n", encoding="utf-8")
+  bad_csv.write_text("col\nInfinity\n", encoding="utf-8")
+  bad_dxf.write_text("0\nSECTION\n2\nENTITIES\n0\nENDSEC\n", encoding="utf-8")
+  bad_ifc.write_text(
+      "ISO-10303-21;\nDATA;\n"
+      "#1=IFCSIUNIT(*,.LENGTHUNIT.,.MILLI.,.METRE.);\n"
+      "#2=IFCCARTESIANPOINT((0.0,0.0,0.0));\n"
+      "#3=IFCCARTESIANPOINT((40.0,20.0,4.0));\n"
+      "ENDSEC;\nEND-ISO-10303-21;\n",
+      encoding="utf-8",
+  )
+  ok_ifc.write_text(
+      "ISO-10303-21;\nDATA;\n"
+      "#1=IFCSIUNIT(*,.LENGTHUNIT.,.MILLI.,.METRE.);\n"
+      "#2=IFCCARTESIANPOINT((0.0,0.0,0.0));\n"
+      "#3=IFCCARTESIANPOINT((40000.0,20000.0,4000.0));\n"
+      "ENDSEC;\nEND-ISO-10303-21;\n",
+      encoding="utf-8",
+  )
   with zipfile.ZipFile(pkg_zip, "w") as zf:
     zf.write(err_xlsx, arcname="nested/calc.xlsx")
+    zf.write(bad_dxf, arcname="drawings/bad.dxf")
 
-  targets = [str(ok_xlsx), str(err_xlsx), str(uncached_xlsx), str(empty_docx), str(pkg_zip)]
+  targets = [
+      str(ok_xlsx),
+      str(err_xlsx),
+      str(uncached_xlsx),
+      str(empty_docx),
+      str(bad_json),
+      str(bad_py),
+      str(bad_csv),
+      str(bad_ifc),
+      str(ok_ifc),
+      str(pkg_zip),
+  ]
   proc = subprocess.run(
       [sys.executable, "-c", tools.DELIVERABLE_AUDIT_SCRIPT, json.dumps(targets)],
       capture_output=True, text=True, check=True,
   )
   res = json.loads(proc.stdout.strip())
   errs = "\n".join(res["errors"])
-  warns = "\n".join(res["warnings"])
   assert "err.xlsx" in errs and "#DIV/0!" in errs
   assert "submission.zip!nested/calc.xlsx" in errs
+  assert "submission.zip!drawings/bad.dxf" in errs and "EOF" in errs
   assert "empty.docx" in errs
-  assert "uncached.xlsx" in warns and "lack cached <v>" in warns
+  assert "uncached.xlsx" in errs and "lack cached <v>" in errs
+  assert "bad.json" in errs
+  assert "bad.py" in errs and "SyntaxError" in errs
+  assert "bad.csv" in errs and "NaN/Infinity" in errs
+  assert "bad_unit.ifc" in errs and "unit mismatch" in errs
+  assert "ok.ifc" not in errs
 
 
 def test_solve_task_fast_path_and_multistage_gate(monkeypatch: pytest.MonkeyPatch) -> None:
@@ -296,7 +348,7 @@ def test_solve_task_fast_path_and_multistage_gate(monkeypatch: pytest.MonkeyPatc
 
   # 2. 长任务 (6h) 验证：
   #    Worker 写占位 -> 确定性门控拦截 0 字节文件并零 Verifier 消耗打回 -> Worker 修复
-  #    -> 独立 Verifier 发现缺陷 -> Worker 修复 -> 独立 Verifier? (max_fix_rounds=1 停止)
+  #    -> 独立 Verifier 发现缺陷 -> Worker 修复 -> 独立 Verifier 第 2 轮 PASS 收口
   long_session = FakeSession(time_left_sec=21600.0)
   long_session.audit_mode = "fail_once_then_ok"
   scripted_long = [
@@ -306,10 +358,12 @@ def test_solve_task_fast_path_and_multistage_gate(monkeypatch: pytest.MonkeyPatc
       # 确定性门控拦截后直接打回 Worker 修复（不消耗 Verifier）
       _reply(calls=[("write_file", {"path": "/app/out/report.md", "content": "OK report"})]),
       _reply(text="Fixed empty report"),
-      # 独立 Verifier 审查并提出 1 条缺陷
+      # 独立 Verifier 第 1 轮审查并提出 1 条缺陷
       _reply(text="1. Missing shear safety factor check in /app/out/report.md"),
       # Worker 定向修复缺陷
       _reply(text="Updated /app/out/report.md with shear safety factor check = 2.1"),
+      # 独立 Verifier 第 2 轮复检通过
+      _reply(text="PASS"),
   ]
   long_llm = ScriptedLLM(long_session, cfg, scripted_long)
   out_long = asyncio.run(
@@ -318,4 +372,118 @@ def test_solve_task_fast_path_and_multistage_gate(monkeypatch: pytest.MonkeyPatc
   assert "shear safety factor" in out_long
   assert "<environment_snapshot>" in long_llm.calls_seen[0]["user0"]
   assert any("deterministic gate" in log for log in long_session.logs)
-  assert len(long_llm.calls_seen) == 6
+  assert len(long_llm.calls_seen) == 7
+
+
+def test_extract_expected_deliverables_and_missing_gate(tmp_path: Path) -> None:
+  """验证能从提示词自动提取目标交付路径，并在仅生成临时脚本时零成本拦截缺失交付物。"""
+  instruction = (
+      "Read /filesystem/case1/task.md, /filesystem/case1/library/code.pdf and"
+      " /filesystem/case1/templates/tpl.xlsx first; write your deliverable to"
+      " `/filesystem/case1/output/submission.zip` and submit"
+      " /app/out/report.md."
+  )
+  extracted = tools.extract_expected_deliverables(instruction)
+  assert extracted == [
+      "/filesystem/case1/output/submission.zip",
+      "/app/out/report.md",
+  ]
+
+  scratch_script = tmp_path / "scratch.py"
+  scratch_script.write_text("print(1)\n", encoding="utf-8")
+  missing_zip = "/filesystem/case1/output/missing_submission.zip"
+
+  class AuditSession(FakeSession):
+    def __init__(self) -> None:
+      super().__init__()
+      self.instruction = f"Save final package to `{missing_zip}`."
+
+    async def exec(self, command: str, timeout_sec: int = 120) -> dict:
+      if "baseline =" in command:
+        return {"exit_code": 0, "output": json.dumps([str(scratch_script)])}
+      if "ERR_TOKENS" in command:
+        import shlex
+
+        passed_targets_json = shlex.split(command)[-1]
+        proc = subprocess.run(
+            [
+                sys.executable,
+                "-c",
+                tools.DELIVERABLE_AUDIT_SCRIPT,
+                passed_targets_json,
+            ],
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        return {"exit_code": 0, "output": proc.stdout.strip()}
+      return await super().exec(command, timeout_sec)
+
+  cfg = config.load_config()
+  reg = tools.ToolRegistry(AuditSession(), cfg)
+  reg.baseline_files = {"/app/init": {"size": 1, "mtime_ns": 1}}
+  audit = asyncio.run(reg.audit_deliverables())
+  assert missing_zip in audit["targets"]
+  assert any("missing" in err and missing_zip in err for err in audit["errors"])
+
+
+def test_runner_injects_budget_warnings_before_turn_cap(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+  """验证 ConversationRunner 在距步数上限 2 轮/1 轮时注入预算告警并优雅收尾。"""
+  import dataclasses
+
+  monkeypatch.setenv("MODEL_NAME", "gemini-3.8-flash")
+  monkeypatch.setenv("ECONOMY_MODE", "1")
+  cfg = dataclasses.replace(
+      config.load_config(),
+      wrap_up_warning_turns=2,
+      final_flush_turns=1,
+  )
+
+  class LoopLLM(llm_client.LLMClient):
+    def __init__(self, session, cfg):
+      super().__init__(session, cfg, client=object())
+      self.seen_tool_msgs: list[str] = []
+      self.step = 0
+
+    async def complete(self, messages, tools_schema, **kwargs):
+      self.seen_tool_msgs = [
+          m["content"] for m in messages if m.get("role") == "tool"
+      ]
+      r = llm_client.Reply()
+      if self.step < 4:
+        r.finish = "tool_calls"
+        r.calls[0] = {
+            "id": f"call_{self.step}",
+            "name": "bash",
+            "arguments": json.dumps({"command": "echo hi"}),
+            "extra": {},
+            "function_extra": {},
+        }
+        self.step += 1
+        return r
+      r.finish = "stop"
+      r.text = "Flushed final package cleanly."
+      return r
+
+  session = FakeSession(time_left_sec=1800.0)
+  llm = LoopLLM(session, cfg)
+  reg = tools.ToolRegistry(session, cfg)
+  runner = orchestrator.ConversationRunner(
+      session,
+      cfg,
+      llm,
+      reg,
+      [
+          {"role": "system", "content": "sys"},
+          {"role": "user", "content": "solve"},
+      ],
+  )
+  out = asyncio.run(
+      runner.run(reg.full_tools(), 180.0, track_final=True, max_turns=4)
+  )
+  assert out == "Flushed final package cleanly."
+  assert any("[step 1/4, 30 min left]" in m for m in llm.seen_tool_msgs)
+  assert any("[BUDGET WARNING: Only 2 tool turns left" in m for m in llm.seen_tool_msgs)
+  assert any("[FINAL FLUSH ALERT: Only 1 tool turns left" in m for m in llm.seen_tool_msgs)

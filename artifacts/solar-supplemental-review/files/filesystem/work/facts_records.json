@@ -1,0 +1,190 @@
+{
+ "active_total": 380,
+ "active_ALN214": [],
+ "active_max_capacity_MW": "970 kW",
+ "active_distinct_feeders": 53,
+ "onhold_total": 140,
+ "onhold_has_feeder_col": false,
+ "onhold_bramwick": [
+  [
+   "PXA-2024-0327",
+   "Bramwell Timber Products Inc.",
+   "Bramwell Sawmill Rooftop PV",
+   "560",
+   "non-payment >90 days",
+   "2025-06-22 00:00:00"
+  ]
+ ],
+ "onhold_by_reason": {
+  "non-payment >90 days": 5,
+  "awaiting customer information": 38,
+  "construction scheduling": 35,
+  "standards clarification pending": 12,
+  "awaiting utility equipment": 15,
+  "protection settings review pending": 8,
+  "study queue backlog": 7,
+  "SCADA integration pending": 5,
+  "planning study pending": 7,
+  "affected system operator coordination": 3,
+  "commissioning documentation review": 5
+ },
+ "register_header": [
+  "Service Address",
+  "premise address of record from the customer information system.",
+  null,
+  null,
+  null,
+  null
+ ],
+ "register_n": 21,
+ "register_sites": [
+  [
+   "Kettle Ridge Rooftop PV",
+   640,
+   "telemetry: none \u2014 pre-TCS-02"
+  ],
+  [
+   "Foundry Street PV",
+   520,
+   "telemetry: none \u2014 pre-TCS-02; site inactive per SOC 03/2024"
+  ],
+  [
+   "Prairie Loop Rooftop Array",
+   900,
+   "telemetry: none \u2014 pre-TCS-02"
+  ],
+  [
+   "Riverbend Hospital PV",
+   1150,
+   "telemetry: legacy analog only \u2014 pre-TCS-02"
+  ],
+  [
+   "Old Depot Grain Elevator PV",
+   720,
+   "telemetry: none \u2014 pre-TCS-02"
+  ],
+  [
+   "Merrow Creamery Legacy PV",
+   800,
+   "telemetry: none \u2014 pre-TCS-02"
+  ],
+  [
+   "Larkspur Warehouse PV",
+   550,
+   "telemetry: none \u2014 pre-TCS-02"
+  ],
+  [
+   "Marden Falls Recreation Center PV",
+   610,
+   "telemetry: legacy dial-up only \u2014 pre-TCS-02"
+  ],
+  [
+   "Tresbay Airport Hangar PV",
+   780,
+   "telemetry: none \u2014 pre-TCS-02"
+  ],
+  [
+   "Sawmill Road Ground-Mount PV",
+   1450,
+   "telemetry: legacy modem \u2014 pre-TCS-02"
+  ],
+  [
+   "Holcott Vineyards PV",
+   500,
+   "telemetry: none \u2014 pre-TCS-02"
+  ],
+  [
+   "Lockmere Booster Station PV",
+   560,
+   "telemetry: SCADA (pre-TCS-02 arrangement, city-owned)"
+  ],
+  [
+   "Interstate Fleet Depot PV",
+   970,
+   "operational; telemetry: RTU installed 04/2022 (post-TCS-02 retrofit)"
+  ],
+  [
+   "Farm Bureau Office PV",
+   510,
+   "telemetry: none \u2014 pre-TCS-02"
+  ],
+  [
+   "Junction Parkway DC PV",
+   1250,
+   "operational; telemetry: RTU (TCS-02 compliant)"
+  ],
+  [
+   "Ridgewood Campus PV",
+   650,
+   "telemetry: none \u2014 pre-TCS-02"
+  ],
+  [
+   "Foundry Ridge DC Rooftop PV",
+   1820,
+   "operational; telemetry: RTU (TCS-02 compliant)"
+  ],
+  [
+   "Old Quarry Site PV",
+   720,
+   "decommissioned 02/2024 \u2014 equipment removed; service inactive"
+  ],
+  [
+   "Hillcrest Community Solar",
+   540,
+   "operational; telemetry: RTU (TCS-02 compliant)"
+  ],
+  [
+   "Copperline MRF PV",
+   880,
+   "operational; telemetry: RTU (TCS-02 compliant)"
+  ],
+  [
+   "Bramble Court Business Park PV",
+   1030,
+   "operational; telemetry: RTU (TCS-02 compliant)"
+  ]
+ ],
+ "register_total_kw": 17550,
+ "register_has_feeder_col": false,
+ "register_bramwick": [
+  [
+   "1315 Bramble Court, Darnwick, Alleron 21DA",
+   "Bramble Court Business Park LLC",
+   "Bramble Court Business Park PV",
+   "1030",
+   "10/24/2022",
+   "operational; telemetry: RTU (TCS-02 compliant)"
+  ]
+ ],
+ "register_total_kw_active": 16310,
+ "hcm_ALN205": {
+  "substation": "Larkspur Ridge",
+  "kv": "12.47 kV",
+  "available_MW": 3.7,
+  "category": "Net Metering",
+  "last_study": "12/2023"
+ },
+ "hcm_ALN214": {
+  "substation": "Larkspur Ridge",
+  "kv": "12.47 kV",
+  "available_MW": 4.9,
+  "category": "Pure Generation",
+  "last_study": "12/2023"
+ },
+ "noiw_projects": [
+  "PXA-2024-0161",
+  "PXA-2024-0182",
+  "PXA-2024-0224",
+  "PXA-2024-0267",
+  "PXA-2024-0301",
+  "PXA-2024-0388",
+  "PXA-2024-0447",
+  "PXA-2024-0512",
+  "PXA-2025-0033",
+  "PXA-2025-0074",
+  "PXA-2025-0092",
+  "PXA-2025-0119"
+ ],
+ "sis_bramwick": [],
+ "sis_total": 44
+}
